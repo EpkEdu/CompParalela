@@ -1,0 +1,408 @@
+### job=41823 nos=atlantica[01,03] data=2026-11-02T20:12:01-03:00
+### NQ=16 DEPTH=4 G=8 NREP=10 PROCS='2 4 8 16 32' GP=32
+### gcc (Ubuntu 9.4.0-1ubuntu1~20.04.1) 9.4.0 | OPT    ?= -O3
+### CPU(s):                          16
+### Thread(s) per core:              2
+### Core(s) per socket:              4
+### Socket(s):                       2
+### Model name:                      Intel(R) Xeon(R) CPU           E5520  @ 2.27GHz
+### forte P=2 rep=1
+N = 16 | processos = 2 (1 mestre + 1 escravos) | profundidade = 4 | granularidade = 8 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=1 ranks=0..0
+PLACEMENT host=atlantica03 procs=1 ranks=1..1
+Tarefas: 19688 por replica, 19688 no total, em 2461 mensagens de trabalho
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo paralelo: 17.454850 s
+RESULT version=mpi tag=forte n=16 reps=1 procs=2 depth=4 g=8 ntasks=19688 nsub=19688 nchunks=2461 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=17.454850 verbose=0
+### forte P=2 rep=2
+N = 16 | processos = 2 (1 mestre + 1 escravos) | profundidade = 4 | granularidade = 8 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=1 ranks=0..0
+PLACEMENT host=atlantica03 procs=1 ranks=1..1
+Tarefas: 19688 por replica, 19688 no total, em 2461 mensagens de trabalho
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo paralelo: 17.385840 s
+RESULT version=mpi tag=forte n=16 reps=1 procs=2 depth=4 g=8 ntasks=19688 nsub=19688 nchunks=2461 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=17.385840 verbose=0
+### forte P=2 rep=3
+N = 16 | processos = 2 (1 mestre + 1 escravos) | profundidade = 4 | granularidade = 8 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=1 ranks=0..0
+PLACEMENT host=atlantica03 procs=1 ranks=1..1
+Tarefas: 19688 por replica, 19688 no total, em 2461 mensagens de trabalho
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo paralelo: 17.459058 s
+RESULT version=mpi tag=forte n=16 reps=1 procs=2 depth=4 g=8 ntasks=19688 nsub=19688 nchunks=2461 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=17.459058 verbose=0
+### forte P=2 rep=4
+N = 16 | processos = 2 (1 mestre + 1 escravos) | profundidade = 4 | granularidade = 8 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=1 ranks=0..0
+PLACEMENT host=atlantica03 procs=1 ranks=1..1
+Tarefas: 19688 por replica, 19688 no total, em 2461 mensagens de trabalho
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo paralelo: 17.478254 s
+RESULT version=mpi tag=forte n=16 reps=1 procs=2 depth=4 g=8 ntasks=19688 nsub=19688 nchunks=2461 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=17.478254 verbose=0
+### forte P=2 rep=5
+N = 16 | processos = 2 (1 mestre + 1 escravos) | profundidade = 4 | granularidade = 8 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=1 ranks=0..0
+PLACEMENT host=atlantica03 procs=1 ranks=1..1
+Tarefas: 19688 por replica, 19688 no total, em 2461 mensagens de trabalho
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo paralelo: 17.413123 s
+RESULT version=mpi tag=forte n=16 reps=1 procs=2 depth=4 g=8 ntasks=19688 nsub=19688 nchunks=2461 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=17.413123 verbose=0
+### forte P=2 rep=6
+N = 16 | processos = 2 (1 mestre + 1 escravos) | profundidade = 4 | granularidade = 8 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=1 ranks=0..0
+PLACEMENT host=atlantica03 procs=1 ranks=1..1
+Tarefas: 19688 por replica, 19688 no total, em 2461 mensagens de trabalho
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo paralelo: 17.365156 s
+RESULT version=mpi tag=forte n=16 reps=1 procs=2 depth=4 g=8 ntasks=19688 nsub=19688 nchunks=2461 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=17.365156 verbose=0
+### forte P=2 rep=7
+N = 16 | processos = 2 (1 mestre + 1 escravos) | profundidade = 4 | granularidade = 8 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=1 ranks=0..0
+PLACEMENT host=atlantica03 procs=1 ranks=1..1
+Tarefas: 19688 por replica, 19688 no total, em 2461 mensagens de trabalho
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo paralelo: 17.482402 s
+RESULT version=mpi tag=forte n=16 reps=1 procs=2 depth=4 g=8 ntasks=19688 nsub=19688 nchunks=2461 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=17.482402 verbose=0
+### forte P=2 rep=8
+N = 16 | processos = 2 (1 mestre + 1 escravos) | profundidade = 4 | granularidade = 8 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=1 ranks=0..0
+PLACEMENT host=atlantica03 procs=1 ranks=1..1
+Tarefas: 19688 por replica, 19688 no total, em 2461 mensagens de trabalho
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo paralelo: 17.407576 s
+RESULT version=mpi tag=forte n=16 reps=1 procs=2 depth=4 g=8 ntasks=19688 nsub=19688 nchunks=2461 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=17.407576 verbose=0
+### forte P=2 rep=9
+N = 16 | processos = 2 (1 mestre + 1 escravos) | profundidade = 4 | granularidade = 8 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=1 ranks=0..0
+PLACEMENT host=atlantica03 procs=1 ranks=1..1
+Tarefas: 19688 por replica, 19688 no total, em 2461 mensagens de trabalho
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo paralelo: 17.517692 s
+RESULT version=mpi tag=forte n=16 reps=1 procs=2 depth=4 g=8 ntasks=19688 nsub=19688 nchunks=2461 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=17.517692 verbose=0
+### forte P=2 rep=10
+N = 16 | processos = 2 (1 mestre + 1 escravos) | profundidade = 4 | granularidade = 8 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=1 ranks=0..0
+PLACEMENT host=atlantica03 procs=1 ranks=1..1
+Tarefas: 19688 por replica, 19688 no total, em 2461 mensagens de trabalho
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo paralelo: 17.501194 s
+RESULT version=mpi tag=forte n=16 reps=1 procs=2 depth=4 g=8 ntasks=19688 nsub=19688 nchunks=2461 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=17.501194 verbose=0
+### forte P=4 rep=1
+N = 16 | processos = 4 (1 mestre + 3 escravos) | profundidade = 4 | granularidade = 8 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=2 ranks=0..1
+PLACEMENT host=atlantica03 procs=2 ranks=2..3
+Tarefas: 19688 por replica, 19688 no total, em 2461 mensagens de trabalho
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo paralelo: 5.780244 s
+RESULT version=mpi tag=forte n=16 reps=1 procs=4 depth=4 g=8 ntasks=19688 nsub=19688 nchunks=2461 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=5.780244 verbose=0
+### forte P=4 rep=2
+N = 16 | processos = 4 (1 mestre + 3 escravos) | profundidade = 4 | granularidade = 8 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=2 ranks=0..1
+PLACEMENT host=atlantica03 procs=2 ranks=2..3
+Tarefas: 19688 por replica, 19688 no total, em 2461 mensagens de trabalho
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo paralelo: 5.827779 s
+RESULT version=mpi tag=forte n=16 reps=1 procs=4 depth=4 g=8 ntasks=19688 nsub=19688 nchunks=2461 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=5.827779 verbose=0
+### forte P=4 rep=3
+N = 16 | processos = 4 (1 mestre + 3 escravos) | profundidade = 4 | granularidade = 8 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=2 ranks=0..1
+PLACEMENT host=atlantica03 procs=2 ranks=2..3
+Tarefas: 19688 por replica, 19688 no total, em 2461 mensagens de trabalho
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo paralelo: 5.771267 s
+RESULT version=mpi tag=forte n=16 reps=1 procs=4 depth=4 g=8 ntasks=19688 nsub=19688 nchunks=2461 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=5.771267 verbose=0
+### forte P=4 rep=4
+N = 16 | processos = 4 (1 mestre + 3 escravos) | profundidade = 4 | granularidade = 8 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=2 ranks=0..1
+PLACEMENT host=atlantica03 procs=2 ranks=2..3
+Tarefas: 19688 por replica, 19688 no total, em 2461 mensagens de trabalho
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo paralelo: 5.790281 s
+RESULT version=mpi tag=forte n=16 reps=1 procs=4 depth=4 g=8 ntasks=19688 nsub=19688 nchunks=2461 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=5.790281 verbose=0
+### forte P=4 rep=5
+N = 16 | processos = 4 (1 mestre + 3 escravos) | profundidade = 4 | granularidade = 8 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=2 ranks=0..1
+PLACEMENT host=atlantica03 procs=2 ranks=2..3
+Tarefas: 19688 por replica, 19688 no total, em 2461 mensagens de trabalho
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo paralelo: 5.799745 s
+RESULT version=mpi tag=forte n=16 reps=1 procs=4 depth=4 g=8 ntasks=19688 nsub=19688 nchunks=2461 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=5.799745 verbose=0
+### forte P=4 rep=6
+N = 16 | processos = 4 (1 mestre + 3 escravos) | profundidade = 4 | granularidade = 8 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=2 ranks=0..1
+PLACEMENT host=atlantica03 procs=2 ranks=2..3
+Tarefas: 19688 por replica, 19688 no total, em 2461 mensagens de trabalho
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo paralelo: 5.823979 s
+RESULT version=mpi tag=forte n=16 reps=1 procs=4 depth=4 g=8 ntasks=19688 nsub=19688 nchunks=2461 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=5.823979 verbose=0
+### forte P=4 rep=7
+N = 16 | processos = 4 (1 mestre + 3 escravos) | profundidade = 4 | granularidade = 8 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=2 ranks=0..1
+PLACEMENT host=atlantica03 procs=2 ranks=2..3
+Tarefas: 19688 por replica, 19688 no total, em 2461 mensagens de trabalho
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo paralelo: 5.768884 s
+RESULT version=mpi tag=forte n=16 reps=1 procs=4 depth=4 g=8 ntasks=19688 nsub=19688 nchunks=2461 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=5.768884 verbose=0
+### forte P=4 rep=8
+N = 16 | processos = 4 (1 mestre + 3 escravos) | profundidade = 4 | granularidade = 8 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=2 ranks=0..1
+PLACEMENT host=atlantica03 procs=2 ranks=2..3
+Tarefas: 19688 por replica, 19688 no total, em 2461 mensagens de trabalho
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo paralelo: 5.813508 s
+RESULT version=mpi tag=forte n=16 reps=1 procs=4 depth=4 g=8 ntasks=19688 nsub=19688 nchunks=2461 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=5.813508 verbose=0
+### forte P=4 rep=9
+N = 16 | processos = 4 (1 mestre + 3 escravos) | profundidade = 4 | granularidade = 8 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=2 ranks=0..1
+PLACEMENT host=atlantica03 procs=2 ranks=2..3
+Tarefas: 19688 por replica, 19688 no total, em 2461 mensagens de trabalho
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo paralelo: 5.797109 s
+RESULT version=mpi tag=forte n=16 reps=1 procs=4 depth=4 g=8 ntasks=19688 nsub=19688 nchunks=2461 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=5.797109 verbose=0
+### forte P=4 rep=10
+N = 16 | processos = 4 (1 mestre + 3 escravos) | profundidade = 4 | granularidade = 8 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=2 ranks=0..1
+PLACEMENT host=atlantica03 procs=2 ranks=2..3
+Tarefas: 19688 por replica, 19688 no total, em 2461 mensagens de trabalho
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo paralelo: 5.830489 s
+RESULT version=mpi tag=forte n=16 reps=1 procs=4 depth=4 g=8 ntasks=19688 nsub=19688 nchunks=2461 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=5.830489 verbose=0
+### forte P=8 rep=1
+N = 16 | processos = 8 (1 mestre + 7 escravos) | profundidade = 4 | granularidade = 8 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=4 ranks=0..3
+PLACEMENT host=atlantica03 procs=4 ranks=4..7
+Tarefas: 19688 por replica, 19688 no total, em 2461 mensagens de trabalho
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo paralelo: 2.593494 s
+RESULT version=mpi tag=forte n=16 reps=1 procs=8 depth=4 g=8 ntasks=19688 nsub=19688 nchunks=2461 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=2.593494 verbose=0
+### forte P=8 rep=2
+N = 16 | processos = 8 (1 mestre + 7 escravos) | profundidade = 4 | granularidade = 8 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=4 ranks=0..3
+PLACEMENT host=atlantica03 procs=4 ranks=4..7
+Tarefas: 19688 por replica, 19688 no total, em 2461 mensagens de trabalho
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo paralelo: 2.595017 s
+RESULT version=mpi tag=forte n=16 reps=1 procs=8 depth=4 g=8 ntasks=19688 nsub=19688 nchunks=2461 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=2.595017 verbose=0
+### forte P=8 rep=3
+N = 16 | processos = 8 (1 mestre + 7 escravos) | profundidade = 4 | granularidade = 8 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=4 ranks=0..3
+PLACEMENT host=atlantica03 procs=4 ranks=4..7
+Tarefas: 19688 por replica, 19688 no total, em 2461 mensagens de trabalho
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo paralelo: 2.587515 s
+RESULT version=mpi tag=forte n=16 reps=1 procs=8 depth=4 g=8 ntasks=19688 nsub=19688 nchunks=2461 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=2.587515 verbose=0
+### forte P=8 rep=4
+N = 16 | processos = 8 (1 mestre + 7 escravos) | profundidade = 4 | granularidade = 8 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=4 ranks=0..3
+PLACEMENT host=atlantica03 procs=4 ranks=4..7
+Tarefas: 19688 por replica, 19688 no total, em 2461 mensagens de trabalho
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo paralelo: 2.587238 s
+RESULT version=mpi tag=forte n=16 reps=1 procs=8 depth=4 g=8 ntasks=19688 nsub=19688 nchunks=2461 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=2.587238 verbose=0
+### forte P=8 rep=5
+N = 16 | processos = 8 (1 mestre + 7 escravos) | profundidade = 4 | granularidade = 8 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=4 ranks=0..3
+PLACEMENT host=atlantica03 procs=4 ranks=4..7
+Tarefas: 19688 por replica, 19688 no total, em 2461 mensagens de trabalho
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo paralelo: 2.596346 s
+RESULT version=mpi tag=forte n=16 reps=1 procs=8 depth=4 g=8 ntasks=19688 nsub=19688 nchunks=2461 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=2.596346 verbose=0
+### forte P=8 rep=6
+N = 16 | processos = 8 (1 mestre + 7 escravos) | profundidade = 4 | granularidade = 8 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=4 ranks=0..3
+PLACEMENT host=atlantica03 procs=4 ranks=4..7
+Tarefas: 19688 por replica, 19688 no total, em 2461 mensagens de trabalho
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo paralelo: 2.589971 s
+RESULT version=mpi tag=forte n=16 reps=1 procs=8 depth=4 g=8 ntasks=19688 nsub=19688 nchunks=2461 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=2.589971 verbose=0
+### forte P=8 rep=7
+N = 16 | processos = 8 (1 mestre + 7 escravos) | profundidade = 4 | granularidade = 8 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=4 ranks=0..3
+PLACEMENT host=atlantica03 procs=4 ranks=4..7
+Tarefas: 19688 por replica, 19688 no total, em 2461 mensagens de trabalho
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo paralelo: 2.594879 s
+RESULT version=mpi tag=forte n=16 reps=1 procs=8 depth=4 g=8 ntasks=19688 nsub=19688 nchunks=2461 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=2.594879 verbose=0
+### forte P=8 rep=8
+N = 16 | processos = 8 (1 mestre + 7 escravos) | profundidade = 4 | granularidade = 8 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=4 ranks=0..3
+PLACEMENT host=atlantica03 procs=4 ranks=4..7
+Tarefas: 19688 por replica, 19688 no total, em 2461 mensagens de trabalho
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo paralelo: 2.591653 s
+RESULT version=mpi tag=forte n=16 reps=1 procs=8 depth=4 g=8 ntasks=19688 nsub=19688 nchunks=2461 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=2.591653 verbose=0
+### forte P=8 rep=9
+N = 16 | processos = 8 (1 mestre + 7 escravos) | profundidade = 4 | granularidade = 8 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=4 ranks=0..3
+PLACEMENT host=atlantica03 procs=4 ranks=4..7
+Tarefas: 19688 por replica, 19688 no total, em 2461 mensagens de trabalho
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo paralelo: 2.587344 s
+RESULT version=mpi tag=forte n=16 reps=1 procs=8 depth=4 g=8 ntasks=19688 nsub=19688 nchunks=2461 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=2.587344 verbose=0
+### forte P=8 rep=10
+N = 16 | processos = 8 (1 mestre + 7 escravos) | profundidade = 4 | granularidade = 8 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=4 ranks=0..3
+PLACEMENT host=atlantica03 procs=4 ranks=4..7
+Tarefas: 19688 por replica, 19688 no total, em 2461 mensagens de trabalho
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo paralelo: 2.598746 s
+RESULT version=mpi tag=forte n=16 reps=1 procs=8 depth=4 g=8 ntasks=19688 nsub=19688 nchunks=2461 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=2.598746 verbose=0
+### forte P=16 rep=1
+N = 16 | processos = 16 (1 mestre + 15 escravos) | profundidade = 4 | granularidade = 8 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=8 ranks=0..7
+PLACEMENT host=atlantica03 procs=8 ranks=8..15
+Tarefas: 19688 por replica, 19688 no total, em 2461 mensagens de trabalho
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo paralelo: 1.219005 s
+RESULT version=mpi tag=forte n=16 reps=1 procs=16 depth=4 g=8 ntasks=19688 nsub=19688 nchunks=2461 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=1.219005 verbose=0
+### forte P=16 rep=2
+N = 16 | processos = 16 (1 mestre + 15 escravos) | profundidade = 4 | granularidade = 8 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=8 ranks=0..7
+PLACEMENT host=atlantica03 procs=8 ranks=8..15
+Tarefas: 19688 por replica, 19688 no total, em 2461 mensagens de trabalho
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo paralelo: 1.216222 s
+RESULT version=mpi tag=forte n=16 reps=1 procs=16 depth=4 g=8 ntasks=19688 nsub=19688 nchunks=2461 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=1.216222 verbose=0
+### forte P=16 rep=3
+N = 16 | processos = 16 (1 mestre + 15 escravos) | profundidade = 4 | granularidade = 8 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=8 ranks=0..7
+PLACEMENT host=atlantica03 procs=8 ranks=8..15
+Tarefas: 19688 por replica, 19688 no total, em 2461 mensagens de trabalho
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo paralelo: 1.213473 s
+RESULT version=mpi tag=forte n=16 reps=1 procs=16 depth=4 g=8 ntasks=19688 nsub=19688 nchunks=2461 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=1.213473 verbose=0
+### forte P=16 rep=4
+N = 16 | processos = 16 (1 mestre + 15 escravos) | profundidade = 4 | granularidade = 8 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=8 ranks=0..7
+PLACEMENT host=atlantica03 procs=8 ranks=8..15
+Tarefas: 19688 por replica, 19688 no total, em 2461 mensagens de trabalho
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo paralelo: 1.212942 s
+RESULT version=mpi tag=forte n=16 reps=1 procs=16 depth=4 g=8 ntasks=19688 nsub=19688 nchunks=2461 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=1.212942 verbose=0
+### forte P=16 rep=5
+N = 16 | processos = 16 (1 mestre + 15 escravos) | profundidade = 4 | granularidade = 8 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=8 ranks=0..7
+PLACEMENT host=atlantica03 procs=8 ranks=8..15
+Tarefas: 19688 por replica, 19688 no total, em 2461 mensagens de trabalho
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo paralelo: 1.217040 s
+RESULT version=mpi tag=forte n=16 reps=1 procs=16 depth=4 g=8 ntasks=19688 nsub=19688 nchunks=2461 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=1.217040 verbose=0
+### forte P=16 rep=6
+N = 16 | processos = 16 (1 mestre + 15 escravos) | profundidade = 4 | granularidade = 8 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=8 ranks=0..7
+PLACEMENT host=atlantica03 procs=8 ranks=8..15
+Tarefas: 19688 por replica, 19688 no total, em 2461 mensagens de trabalho
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo paralelo: 1.220998 s
+RESULT version=mpi tag=forte n=16 reps=1 procs=16 depth=4 g=8 ntasks=19688 nsub=19688 nchunks=2461 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=1.220998 verbose=0
+### forte P=16 rep=7
+N = 16 | processos = 16 (1 mestre + 15 escravos) | profundidade = 4 | granularidade = 8 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=8 ranks=0..7
+PLACEMENT host=atlantica03 procs=8 ranks=8..15
+Tarefas: 19688 por replica, 19688 no total, em 2461 mensagens de trabalho
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo paralelo: 1.213935 s
+RESULT version=mpi tag=forte n=16 reps=1 procs=16 depth=4 g=8 ntasks=19688 nsub=19688 nchunks=2461 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=1.213935 verbose=0
+### forte P=16 rep=8
+N = 16 | processos = 16 (1 mestre + 15 escravos) | profundidade = 4 | granularidade = 8 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=8 ranks=0..7
+PLACEMENT host=atlantica03 procs=8 ranks=8..15
+Tarefas: 19688 por replica, 19688 no total, em 2461 mensagens de trabalho
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo paralelo: 1.214479 s
+RESULT version=mpi tag=forte n=16 reps=1 procs=16 depth=4 g=8 ntasks=19688 nsub=19688 nchunks=2461 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=1.214479 verbose=0
+### forte P=16 rep=9
+N = 16 | processos = 16 (1 mestre + 15 escravos) | profundidade = 4 | granularidade = 8 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=8 ranks=0..7
+PLACEMENT host=atlantica03 procs=8 ranks=8..15
+Tarefas: 19688 por replica, 19688 no total, em 2461 mensagens de trabalho
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo paralelo: 1.213070 s
+RESULT version=mpi tag=forte n=16 reps=1 procs=16 depth=4 g=8 ntasks=19688 nsub=19688 nchunks=2461 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=1.213070 verbose=0
+### forte P=16 rep=10
+N = 16 | processos = 16 (1 mestre + 15 escravos) | profundidade = 4 | granularidade = 8 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=8 ranks=0..7
+PLACEMENT host=atlantica03 procs=8 ranks=8..15
+Tarefas: 19688 por replica, 19688 no total, em 2461 mensagens de trabalho
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo paralelo: 1.214819 s
+RESULT version=mpi tag=forte n=16 reps=1 procs=16 depth=4 g=8 ntasks=19688 nsub=19688 nchunks=2461 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=1.214819 verbose=0
+### forte P=32 rep=1
+N = 16 | processos = 32 (1 mestre + 31 escravos) | profundidade = 4 | granularidade = 8 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=16 ranks=0..15
+PLACEMENT host=atlantica03 procs=16 ranks=16..31
+Tarefas: 19688 por replica, 19688 no total, em 2461 mensagens de trabalho
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo paralelo: 0.857887 s
+RESULT version=mpi tag=forte n=16 reps=1 procs=32 depth=4 g=8 ntasks=19688 nsub=19688 nchunks=2461 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=0.857887 verbose=0
+### forte P=32 rep=2
+N = 16 | processos = 32 (1 mestre + 31 escravos) | profundidade = 4 | granularidade = 8 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=16 ranks=0..15
+PLACEMENT host=atlantica03 procs=16 ranks=16..31
+Tarefas: 19688 por replica, 19688 no total, em 2461 mensagens de trabalho
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo paralelo: 0.859850 s
+RESULT version=mpi tag=forte n=16 reps=1 procs=32 depth=4 g=8 ntasks=19688 nsub=19688 nchunks=2461 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=0.859850 verbose=0
+### forte P=32 rep=3
+N = 16 | processos = 32 (1 mestre + 31 escravos) | profundidade = 4 | granularidade = 8 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=16 ranks=0..15
+PLACEMENT host=atlantica03 procs=16 ranks=16..31
+Tarefas: 19688 por replica, 19688 no total, em 2461 mensagens de trabalho
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo paralelo: 0.858429 s
+RESULT version=mpi tag=forte n=16 reps=1 procs=32 depth=4 g=8 ntasks=19688 nsub=19688 nchunks=2461 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=0.858429 verbose=0
+### forte P=32 rep=4
+N = 16 | processos = 32 (1 mestre + 31 escravos) | profundidade = 4 | granularidade = 8 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=16 ranks=0..15
+PLACEMENT host=atlantica03 procs=16 ranks=16..31
+Tarefas: 19688 por replica, 19688 no total, em 2461 mensagens de trabalho
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo paralelo: 0.858687 s
+RESULT version=mpi tag=forte n=16 reps=1 procs=32 depth=4 g=8 ntasks=19688 nsub=19688 nchunks=2461 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=0.858687 verbose=0
+### forte P=32 rep=5
+N = 16 | processos = 32 (1 mestre + 31 escravos) | profundidade = 4 | granularidade = 8 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=16 ranks=0..15
+PLACEMENT host=atlantica03 procs=16 ranks=16..31
+Tarefas: 19688 por replica, 19688 no total, em 2461 mensagens de trabalho
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo paralelo: 0.862707 s
+RESULT version=mpi tag=forte n=16 reps=1 procs=32 depth=4 g=8 ntasks=19688 nsub=19688 nchunks=2461 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=0.862707 verbose=0
+### forte P=32 rep=6
+N = 16 | processos = 32 (1 mestre + 31 escravos) | profundidade = 4 | granularidade = 8 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=16 ranks=0..15
+PLACEMENT host=atlantica03 procs=16 ranks=16..31
+Tarefas: 19688 por replica, 19688 no total, em 2461 mensagens de trabalho
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo paralelo: 0.858198 s
+RESULT version=mpi tag=forte n=16 reps=1 procs=32 depth=4 g=8 ntasks=19688 nsub=19688 nchunks=2461 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=0.858198 verbose=0
+### forte P=32 rep=7
+N = 16 | processos = 32 (1 mestre + 31 escravos) | profundidade = 4 | granularidade = 8 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=16 ranks=0..15
+PLACEMENT host=atlantica03 procs=16 ranks=16..31
+Tarefas: 19688 por replica, 19688 no total, em 2461 mensagens de trabalho
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo paralelo: 0.862274 s
+RESULT version=mpi tag=forte n=16 reps=1 procs=32 depth=4 g=8 ntasks=19688 nsub=19688 nchunks=2461 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=0.862274 verbose=0
+### forte P=32 rep=8
+N = 16 | processos = 32 (1 mestre + 31 escravos) | profundidade = 4 | granularidade = 8 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=16 ranks=0..15
+PLACEMENT host=atlantica03 procs=16 ranks=16..31
+Tarefas: 19688 por replica, 19688 no total, em 2461 mensagens de trabalho
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo paralelo: 0.860642 s
+RESULT version=mpi tag=forte n=16 reps=1 procs=32 depth=4 g=8 ntasks=19688 nsub=19688 nchunks=2461 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=0.860642 verbose=0
+### forte P=32 rep=9
+N = 16 | processos = 32 (1 mestre + 31 escravos) | profundidade = 4 | granularidade = 8 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=16 ranks=0..15
+PLACEMENT host=atlantica03 procs=16 ranks=16..31
+Tarefas: 19688 por replica, 19688 no total, em 2461 mensagens de trabalho
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo paralelo: 0.858595 s
+RESULT version=mpi tag=forte n=16 reps=1 procs=32 depth=4 g=8 ntasks=19688 nsub=19688 nchunks=2461 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=0.858595 verbose=0
+### forte P=32 rep=10
+N = 16 | processos = 32 (1 mestre + 31 escravos) | profundidade = 4 | granularidade = 8 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=16 ranks=0..15
+PLACEMENT host=atlantica03 procs=16 ranks=16..31
+Tarefas: 19688 por replica, 19688 no total, em 2461 mensagens de trabalho
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo paralelo: 0.858348 s
+RESULT version=mpi tag=forte n=16 reps=1 procs=32 depth=4 g=8 ntasks=19688 nsub=19688 nchunks=2461 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=0.858348 verbose=0

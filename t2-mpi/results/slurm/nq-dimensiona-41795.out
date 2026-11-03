@@ -1,0 +1,18 @@
+### job=41795 nos=atlantica01 data=2026-11-02T10:36:24-03:00
+### NQ=18 DEPTH=4 G=8 NREP=10 PROCS='2 4 8 16 32 64' GP=32
+### gcc (Ubuntu 9.4.0-1ubuntu1~20.04.1) 9.4.0 | OPT    ?= -O3
+### CPU(s):                          16
+### Thread(s) per core:              2
+### Core(s) per socket:              4
+### Socket(s):                       2
+### Model name:                      Intel(R) Xeon(R) CPU           E5520  @ 2.27GHz
+N = 16 | profundidade = 4 | replicas = 1
+Tempo sequencial (T1): 16.242085 s
+RESULT version=seq tag=dimensiona n=16 reps=1 procs=1 depth=4 g=- ntasks=19688 nsub=19688 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=16.242085 timed=0
+N = 17 | profundidade = 4 | replicas = 1
+Tempo sequencial (T1): 113.900973 s
+RESULT version=seq tag=dimensiona n=17 reps=1 procs=1 depth=4 g=- ntasks=27020 nsub=27020 solutions=95815104 early=0 sumcnt1=95815104 poscheck=1294509962592 known=ok time=113.900973 timed=0
+slurmstepd-atlantica01: error: *** STEP 41795.3 ON atlantica01 CANCELLED AT 2026-11-02T10:49:28 ***
+slurmstepd-atlantica01: error: *** JOB 41795 ON atlantica01 CANCELLED AT 2026-11-02T10:49:28 ***
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+srun: error: atlantica01: task 0: Terminated

@@ -1,0 +1,75 @@
+### job=41805 nos=atlantica01 data=2026-11-02T12:13:10-03:00
+### NQ=16 DEPTH=4 G=8 NREP=10 PROCS='2 4 8 16 32' GP=32
+### gcc (Ubuntu 9.4.0-1ubuntu1~20.04.1) 9.4.0 | OPT    ?= -O3
+### CPU(s):                          16
+### Thread(s) per core:              2
+### Core(s) per socket:              4
+### Socket(s):                       2
+### Model name:                      Intel(R) Xeon(R) CPU           E5520  @ 2.27GHz
+### serial rep=1
+N = 16 | profundidade = 4 | replicas = 1
+Tarefas (subarvores): 19688 por replica, 19688 no total
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo sequencial (T1): 16.239693 s
+RESULT version=seq tag=serial n=16 reps=1 procs=1 depth=4 g=- ntasks=19688 nsub=19688 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=16.239693 timed=0
+### serial rep=2
+N = 16 | profundidade = 4 | replicas = 1
+Tarefas (subarvores): 19688 por replica, 19688 no total
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo sequencial (T1): 16.245133 s
+RESULT version=seq tag=serial n=16 reps=1 procs=1 depth=4 g=- ntasks=19688 nsub=19688 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=16.245133 timed=0
+### serial rep=3
+N = 16 | profundidade = 4 | replicas = 1
+Tarefas (subarvores): 19688 por replica, 19688 no total
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo sequencial (T1): 16.241175 s
+RESULT version=seq tag=serial n=16 reps=1 procs=1 depth=4 g=- ntasks=19688 nsub=19688 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=16.241175 timed=0
+### serial rep=4
+N = 16 | profundidade = 4 | replicas = 1
+Tarefas (subarvores): 19688 por replica, 19688 no total
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo sequencial (T1): 16.243217 s
+RESULT version=seq tag=serial n=16 reps=1 procs=1 depth=4 g=- ntasks=19688 nsub=19688 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=16.243217 timed=0
+### serial rep=5
+N = 16 | profundidade = 4 | replicas = 1
+Tarefas (subarvores): 19688 por replica, 19688 no total
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo sequencial (T1): 16.239828 s
+RESULT version=seq tag=serial n=16 reps=1 procs=1 depth=4 g=- ntasks=19688 nsub=19688 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=16.239828 timed=0
+### serial rep=6
+N = 16 | profundidade = 4 | replicas = 1
+Tarefas (subarvores): 19688 por replica, 19688 no total
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo sequencial (T1): 16.241175 s
+RESULT version=seq tag=serial n=16 reps=1 procs=1 depth=4 g=- ntasks=19688 nsub=19688 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=16.241175 timed=0
+### serial rep=7
+N = 16 | profundidade = 4 | replicas = 1
+Tarefas (subarvores): 19688 por replica, 19688 no total
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo sequencial (T1): 16.239305 s
+RESULT version=seq tag=serial n=16 reps=1 procs=1 depth=4 g=- ntasks=19688 nsub=19688 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=16.239305 timed=0
+### serial rep=8
+N = 16 | profundidade = 4 | replicas = 1
+Tarefas (subarvores): 19688 por replica, 19688 no total
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo sequencial (T1): 16.239612 s
+RESULT version=seq tag=serial n=16 reps=1 procs=1 depth=4 g=- ntasks=19688 nsub=19688 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=16.239612 timed=0
+### serial rep=9
+N = 16 | profundidade = 4 | replicas = 1
+Tarefas (subarvores): 19688 por replica, 19688 no total
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo sequencial (T1): 16.241733 s
+RESULT version=seq tag=serial n=16 reps=1 procs=1 depth=4 g=- ntasks=19688 nsub=19688 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=16.241733 timed=0
+### serial rep=10
+N = 16 | profundidade = 4 | replicas = 1
+Tarefas (subarvores): 19688 por replica, 19688 no total
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo sequencial (T1): 16.239694 s
+RESULT version=seq tag=serial n=16 reps=1 procs=1 depth=4 g=- ntasks=19688 nsub=19688 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=16.239694 timed=0
+### serial com tempo por tarefa
+N = 16 | profundidade = 4 | replicas = 1
+Tarefas (subarvores): 19688 por replica, 19688 no total
+Solucoes encontradas: 14772512 (conferencia com valor conhecido: ok)
+Tempo sequencial (T1): 16.241616 s  [com timer por tarefa: nao usar como T1]
+TASKTIME nsub=19688 mean=0.000824916 min=0.000165920 max=0.001875906 max_over_mean=2.27
+RESULT version=seq tag=serial_v n=16 reps=1 procs=1 depth=4 g=- ntasks=19688 nsub=19688 solutions=14772512 early=0 sumcnt1=14772512 poscheck=145427994384 known=ok time=16.241616 timed=1

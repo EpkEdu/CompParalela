@@ -1,0 +1,8 @@
+### nodes=atlantica[01,03]
+N = 12 | processos = 2 (1 mestre + 1 escravos) | profundidade = 3 | granularidade = 4 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=1 ranks=0..0
+PLACEMENT host=atlantica03 procs=1 ranks=1..1
+Tarefas: 756 por replica, 756 no total, em 189 mensagens de trabalho
+Solucoes encontradas: 14200 (conferencia com valor conhecido: ok)
+Tempo paralelo: 0.044013 s
+RESULT version=mpi tag=- n=12 reps=1 procs=2 depth=3 g=4 ntasks=756 nsub=756 nchunks=189 solutions=14200 early=0 sumcnt1=14200 poscheck=5374700 known=ok time=0.044013 verbose=0

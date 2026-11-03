@@ -1,0 +1,16 @@
+### TESTE P=16
+N = 12 | processos = 16 (1 mestre + 15 escravos) | profundidade = 3 | granularidade = 4 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=8 ranks=0..7
+PLACEMENT host=atlantica03 procs=8 ranks=8..15
+Tarefas: 756 por replica, 756 no total, em 189 mensagens de trabalho
+Solucoes encontradas: 14200 (conferencia com valor conhecido: ok)
+Tempo paralelo: 0.012153 s
+RESULT version=mpi tag=- n=12 reps=1 procs=16 depth=3 g=4 ntasks=756 nsub=756 nchunks=189 solutions=14200 early=0 sumcnt1=14200 poscheck=5374700 known=ok time=0.012153 verbose=0
+### TESTE P=32
+N = 12 | processos = 32 (1 mestre + 31 escravos) | profundidade = 3 | granularidade = 4 tarefa(s)/mensagem | replicas = 1
+PLACEMENT host=atlantica01 procs=16 ranks=0..15
+PLACEMENT host=atlantica03 procs=16 ranks=16..31
+Tarefas: 756 por replica, 756 no total, em 189 mensagens de trabalho
+Solucoes encontradas: 14200 (conferencia com valor conhecido: ok)
+Tempo paralelo: 0.006016 s
+RESULT version=mpi tag=- n=12 reps=1 procs=32 depth=3 g=4 ntasks=756 nsub=756 nchunks=189 solutions=14200 early=0 sumcnt1=14200 poscheck=5374700 known=ok time=0.006016 verbose=0
