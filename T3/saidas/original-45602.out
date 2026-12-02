@@ -1,0 +1,304 @@
+0: Architecture:                    x86_64
+0: CPU op-mode(s):                  32-bit, 64-bit
+0: Byte Order:                      Little Endian
+0: Address sizes:                   40 bits physical, 48 bits virtual
+0: CPU(s):                          16
+0: On-line CPU(s) list:             0-15
+0: Thread(s) per core:              2
+0: Core(s) per socket:              4
+0: Socket(s):                       2
+0: NUMA node(s):                    2
+0: Vendor ID:                       GenuineIntel
+0: CPU family:                      6
+0: Model:                           26
+0: Model name:                      Intel(R) Xeon(R) CPU           E5530  @ 2.40GHz
+0: Stepping:                        5
+0: Frequency boost:                 enabled
+0: CPU MHz:                         1596.053
+0: CPU max MHz:                     2395.0000
+0: CPU min MHz:                     1596.0000
+0: BogoMIPS:                        4788.05
+0: Virtualization:                  VT-x
+0: L1d cache:                       256 KiB
+0: L1i cache:                       256 KiB
+0: L2 cache:                        2 MiB
+0: L3 cache:                        16 MiB
+0: NUMA node0 CPU(s):               0,2,4,6,8,10,12,14
+0: NUMA node1 CPU(s):               1,3,5,7,9,11,13,15
+0: Vulnerability Itlb multihit:     KVM: Mitigation: Split huge pages
+0: Vulnerability L1tf:              Mitigation; PTE Inversion; VMX conditional cache flushes, SMT vulnerable
+0: Vulnerability Mds:               Vulnerable: Clear CPU buffers attempted, no microcode; SMT vulnerable
+0: Vulnerability Meltdown:          Mitigation; PTI
+0: Vulnerability Mmio stale data:   Unknown: No mitigations
+0: Vulnerability Retbleed:          Not affected
+0: Vulnerability Spec store bypass: Mitigation; Speculative Store Bypass disabled via prctl and seccomp
+0: Vulnerability Spectre v1:        Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+0: Vulnerability Spectre v2:        Mitigation; Retpolines, IBPB conditional, IBRS_FW, STIBP conditional, RSB filling, PBRSB-eIBRS Not affected
+0: Vulnerability Srbds:             Not affected
+0: Vulnerability Tsx async abort:   Not affected
+0: Flags:                           fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ht tm pbe syscall nx rdtscp lm constant_tsc arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf pni dtes64 monitor ds_cpl vmx est tm2 ssse3 cx16 xtpr pdcm dca sse4_1 sse4_2 popcnt lahf_lm pti ssbd ibrs ibpb stibp tpr_shadow vnmi flexpriority ept vpid dtherm ida flush_l1d
+1: Architecture:                    x86_64
+1: CPU op-mode(s):                  32-bit, 64-bit
+1: Byte Order:                      Little Endian
+1: Address sizes:                   40 bits physical, 48 bits virtual
+1: CPU(s):                          16
+1: On-line CPU(s) list:             0-15
+1: Thread(s) per core:              2
+1: Core(s) per socket:              4
+1: Socket(s):                       2
+1: NUMA node(s):                    2
+1: Vendor ID:                       GenuineIntel
+1: CPU family:                      6
+1: Model:                           26
+1: Model name:                      Intel(R) Xeon(R) CPU           E5530  @ 2.40GHz
+1: Stepping:                        5
+1: Frequency boost:                 enabled
+1: CPU MHz:                         1596.060
+1: CPU max MHz:                     2395.0000
+1: CPU min MHz:                     1596.0000
+1: BogoMIPS:                        4788.18
+1: Virtualization:                  VT-x
+1: L1d cache:                       256 KiB
+1: L1i cache:                       256 KiB
+1: L2 cache:                        2 MiB
+1: L3 cache:                        16 MiB
+1: NUMA node0 CPU(s):               0,2,4,6,8,10,12,14
+1: NUMA node1 CPU(s):               1,3,5,7,9,11,13,15
+1: Vulnerability Itlb multihit:     KVM: Mitigation: Split huge pages
+1: Vulnerability L1tf:              Mitigation; PTE Inversion; VMX conditional cache flushes, SMT vulnerable
+1: Vulnerability Mds:               Vulnerable: Clear CPU buffers attempted, no microcode; SMT vulnerable
+1: Vulnerability Meltdown:          Mitigation; PTI
+1: Vulnerability Mmio stale data:   Unknown: No mitigations
+1: Vulnerability Retbleed:          Not affected
+1: Vulnerability Spec store bypass: Mitigation; Speculative Store Bypass disabled via prctl and seccomp
+1: Vulnerability Spectre v1:        Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+1: Vulnerability Spectre v2:        Mitigation; Retpolines, IBPB conditional, IBRS_FW, STIBP conditional, RSB filling, PBRSB-eIBRS Not affected
+1: Vulnerability Srbds:             Not affected
+1: Vulnerability Tsx async abort:   Not affected
+1: Flags:                           fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ht tm pbe syscall nx rdtscp lm constant_tsc arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf pni dtes64 monitor ds_cpl vmx est tm2 ssse3 cx16 xtpr pdcm dca sse4_1 sse4_2 popcnt lahf_lm pti ssbd ibrs ibpb stibp tpr_shadow vnmi flexpriority ept vpid dtherm ida flush_l1d
+            MCA mpi base: parameter "mpi_yield_when_idle" (current value: "false", data source: default, level: 5 tuner/detail, type: bool)
+== P=1 delta=200000, processos por nó:
+srun: Warning: can't run 1 processes on 2 nodes, setting nnodes to 1
+      1 atlantica16
+srun: Warning: can't run 1 processes on 2 nodes, setting nnodes to 1
+versao=original P=1 n=200000 delta=200000 tempo=37.920614 verificacao=OK
+nivel=0 processos=1 tam=200000 ocupado_min=37.920612 ocupado_med=37.920612 ocupado_max=37.920612
+srun: Warning: can't run 1 processes on 2 nodes, setting nnodes to 1
+versao=original P=1 n=200000 delta=200000 tempo=37.915034 verificacao=OK
+nivel=0 processos=1 tam=200000 ocupado_min=37.915032 ocupado_med=37.915032 ocupado_max=37.915032
+srun: Warning: can't run 1 processes on 2 nodes, setting nnodes to 1
+versao=original P=1 n=200000 delta=200000 tempo=37.992981 verificacao=OK
+nivel=0 processos=1 tam=200000 ocupado_min=37.992979 ocupado_med=37.992979 ocupado_max=37.992979
+srun: Warning: can't run 1 processes on 2 nodes, setting nnodes to 1
+versao=original P=1 n=200000 delta=200000 tempo=37.933142 verificacao=OK
+nivel=0 processos=1 tam=200000 ocupado_min=37.933140 ocupado_med=37.933140 ocupado_max=37.933140
+srun: Warning: can't run 1 processes on 2 nodes, setting nnodes to 1
+versao=original P=1 n=200000 delta=200000 tempo=37.887673 verificacao=OK
+nivel=0 processos=1 tam=200000 ocupado_min=37.887671 ocupado_med=37.887671 ocupado_max=37.887671
+srun: Warning: can't run 1 processes on 2 nodes, setting nnodes to 1
+versao=original P=1 n=200000 delta=200000 tempo=37.909856 verificacao=OK
+nivel=0 processos=1 tam=200000 ocupado_min=37.909854 ocupado_med=37.909854 ocupado_max=37.909854
+srun: Warning: can't run 1 processes on 2 nodes, setting nnodes to 1
+versao=original P=1 n=200000 delta=200000 tempo=37.911411 verificacao=OK
+nivel=0 processos=1 tam=200000 ocupado_min=37.911409 ocupado_med=37.911409 ocupado_max=37.911409
+srun: Warning: can't run 1 processes on 2 nodes, setting nnodes to 1
+versao=original P=1 n=200000 delta=200000 tempo=37.938617 verificacao=OK
+nivel=0 processos=1 tam=200000 ocupado_min=37.938615 ocupado_med=37.938615 ocupado_max=37.938615
+srun: Warning: can't run 1 processes on 2 nodes, setting nnodes to 1
+versao=original P=1 n=200000 delta=200000 tempo=37.909872 verificacao=OK
+nivel=0 processos=1 tam=200000 ocupado_min=37.909870 ocupado_med=37.909870 ocupado_max=37.909870
+srun: Warning: can't run 1 processes on 2 nodes, setting nnodes to 1
+versao=original P=1 n=200000 delta=200000 tempo=37.916517 verificacao=OK
+nivel=0 processos=1 tam=200000 ocupado_min=37.916516 ocupado_med=37.916516 ocupado_max=37.916516
+== P=3 delta=100000, processos por nó:
+      2 atlantica15
+      1 atlantica16
+versao=original P=3 n=200000 delta=100000 tempo=9.513446 verificacao=OK
+nivel=0 processos=1 tam=200000 ocupado_min=0.000776 ocupado_med=0.000776 ocupado_max=0.000776
+nivel=1 processos=2 tam=100000 ocupado_min=9.459900 ocupado_med=9.474085 ocupado_max=9.488270
+versao=original P=3 n=200000 delta=100000 tempo=9.511714 verificacao=OK
+nivel=0 processos=1 tam=200000 ocupado_min=0.000833 ocupado_med=0.000833 ocupado_max=0.000833
+nivel=1 processos=2 tam=100000 ocupado_min=9.461910 ocupado_med=9.474277 ocupado_max=9.486645
+versao=original P=3 n=200000 delta=100000 tempo=9.501075 verificacao=OK
+nivel=0 processos=1 tam=200000 ocupado_min=0.000947 ocupado_med=0.000947 ocupado_max=0.000947
+nivel=1 processos=2 tam=100000 ocupado_min=9.456136 ocupado_med=9.465826 ocupado_max=9.475516
+versao=original P=3 n=200000 delta=100000 tempo=9.509437 verificacao=OK
+nivel=0 processos=1 tam=200000 ocupado_min=0.000825 ocupado_med=0.000825 ocupado_max=0.000825
+nivel=1 processos=2 tam=100000 ocupado_min=9.458860 ocupado_med=9.471472 ocupado_max=9.484084
+versao=original P=3 n=200000 delta=100000 tempo=9.510305 verificacao=OK
+nivel=0 processos=1 tam=200000 ocupado_min=0.000757 ocupado_med=0.000757 ocupado_max=0.000757
+nivel=1 processos=2 tam=100000 ocupado_min=9.466106 ocupado_med=9.475697 ocupado_max=9.485289
+versao=original P=3 n=200000 delta=100000 tempo=9.501228 verificacao=OK
+nivel=0 processos=1 tam=200000 ocupado_min=0.000829 ocupado_med=0.000829 ocupado_max=0.000829
+nivel=1 processos=2 tam=100000 ocupado_min=9.457259 ocupado_med=9.466779 ocupado_max=9.476300
+versao=original P=3 n=200000 delta=100000 tempo=9.506952 verificacao=OK
+nivel=0 processos=1 tam=200000 ocupado_min=0.001009 ocupado_med=0.001009 ocupado_max=0.001009
+nivel=1 processos=2 tam=100000 ocupado_min=9.459491 ocupado_med=9.470492 ocupado_max=9.481492
+versao=original P=3 n=200000 delta=100000 tempo=9.514938 verificacao=OK
+nivel=0 processos=1 tam=200000 ocupado_min=0.000874 ocupado_med=0.000874 ocupado_max=0.000874
+nivel=1 processos=2 tam=100000 ocupado_min=9.467844 ocupado_med=9.479120 ocupado_max=9.490397
+versao=original P=3 n=200000 delta=100000 tempo=9.503230 verificacao=OK
+nivel=0 processos=1 tam=200000 ocupado_min=0.000759 ocupado_med=0.000759 ocupado_max=0.000759
+nivel=1 processos=2 tam=100000 ocupado_min=9.470975 ocupado_med=9.474705 ocupado_max=9.478434
+versao=original P=3 n=200000 delta=100000 tempo=9.503497 verificacao=OK
+nivel=0 processos=1 tam=200000 ocupado_min=0.000868 ocupado_med=0.000868 ocupado_max=0.000868
+nivel=1 processos=2 tam=100000 ocupado_min=9.459181 ocupado_med=9.468956 ocupado_max=9.478731
+== P=7 delta=50000, processos por nó:
+      4 atlantica15
+      3 atlantica16
+versao=original P=7 n=200000 delta=50000 tempo=2.520310 verificacao=OK
+nivel=0 processos=1 tam=200000 ocupado_min=0.000814 ocupado_med=0.000814 ocupado_max=0.000814
+nivel=1 processos=2 tam=100000 ocupado_min=0.000372 ocupado_med=0.000392 ocupado_max=0.000412
+nivel=2 processos=4 tam=50000 ocupado_min=2.476675 ocupado_med=2.482872 ocupado_max=2.487203
+versao=original P=7 n=200000 delta=50000 tempo=2.527958 verificacao=OK
+nivel=0 processos=1 tam=200000 ocupado_min=0.000751 ocupado_med=0.000751 ocupado_max=0.000751
+nivel=1 processos=2 tam=100000 ocupado_min=0.000344 ocupado_med=0.000355 ocupado_max=0.000366
+nivel=2 processos=4 tam=50000 ocupado_min=2.479443 ocupado_med=2.486451 ocupado_max=2.493576
+versao=original P=7 n=200000 delta=50000 tempo=2.523517 verificacao=OK
+nivel=0 processos=1 tam=200000 ocupado_min=0.000800 ocupado_med=0.000800 ocupado_max=0.000800
+nivel=1 processos=2 tam=100000 ocupado_min=0.000360 ocupado_med=0.000361 ocupado_max=0.000362
+nivel=2 processos=4 tam=50000 ocupado_min=2.476566 ocupado_med=2.484637 ocupado_max=2.492734
+versao=original P=7 n=200000 delta=50000 tempo=2.427305 verificacao=OK
+nivel=0 processos=1 tam=200000 ocupado_min=0.001239 ocupado_med=0.001239 ocupado_max=0.001239
+nivel=1 processos=2 tam=100000 ocupado_min=0.000353 ocupado_med=0.000364 ocupado_max=0.000374
+nivel=2 processos=4 tam=50000 ocupado_min=2.356821 ocupado_med=2.377363 ocupado_max=2.390001
+versao=original P=7 n=200000 delta=50000 tempo=2.538961 verificacao=OK
+nivel=0 processos=1 tam=200000 ocupado_min=0.000788 ocupado_med=0.000788 ocupado_max=0.000788
+nivel=1 processos=2 tam=100000 ocupado_min=0.000345 ocupado_med=0.000370 ocupado_max=0.000394
+nivel=2 processos=4 tam=50000 ocupado_min=2.364493 ocupado_med=2.437419 ocupado_max=2.506318
+versao=original P=7 n=200000 delta=50000 tempo=2.539199 verificacao=OK
+nivel=0 processos=1 tam=200000 ocupado_min=0.000846 ocupado_med=0.000846 ocupado_max=0.000846
+nivel=1 processos=2 tam=100000 ocupado_min=0.000363 ocupado_med=0.000363 ocupado_max=0.000363
+nivel=2 processos=4 tam=50000 ocupado_min=2.357546 ocupado_med=2.432653 ocupado_max=2.494607
+versao=original P=7 n=200000 delta=50000 tempo=2.549450 verificacao=OK
+nivel=0 processos=1 tam=200000 ocupado_min=0.000801 ocupado_med=0.000801 ocupado_max=0.000801
+nivel=1 processos=2 tam=100000 ocupado_min=0.000361 ocupado_med=0.000371 ocupado_max=0.000381
+nivel=2 processos=4 tam=50000 ocupado_min=2.387802 ocupado_med=2.460332 ocupado_max=2.514788
+versao=original P=7 n=200000 delta=50000 tempo=2.550921 verificacao=OK
+nivel=0 processos=1 tam=200000 ocupado_min=0.000803 ocupado_med=0.000803 ocupado_max=0.000803
+nivel=1 processos=2 tam=100000 ocupado_min=0.000364 ocupado_med=0.000372 ocupado_max=0.000381
+nivel=2 processos=4 tam=50000 ocupado_min=2.476516 ocupado_med=2.490529 ocupado_max=2.507529
+versao=original P=7 n=200000 delta=50000 tempo=2.525878 verificacao=OK
+nivel=0 processos=1 tam=200000 ocupado_min=0.000816 ocupado_med=0.000816 ocupado_max=0.000816
+nivel=1 processos=2 tam=100000 ocupado_min=0.000361 ocupado_med=0.000374 ocupado_max=0.000387
+nivel=2 processos=4 tam=50000 ocupado_min=2.354328 ocupado_med=2.426258 ocupado_max=2.492761
+versao=original P=7 n=200000 delta=50000 tempo=2.418428 verificacao=OK
+nivel=0 processos=1 tam=200000 ocupado_min=0.000747 ocupado_med=0.000747 ocupado_max=0.000747
+nivel=1 processos=2 tam=100000 ocupado_min=0.000359 ocupado_med=0.000370 ocupado_max=0.000381
+nivel=2 processos=4 tam=50000 ocupado_min=2.357903 ocupado_med=2.371854 ocupado_max=2.385657
+== P=15 delta=25000, processos por nó:
+      8 atlantica15
+      7 atlantica16
+versao=original P=15 n=200000 delta=25000 tempo=1.022895 verificacao=OK
+nivel=0 processos=1 tam=200000 ocupado_min=0.001823 ocupado_med=0.001823 ocupado_max=0.001823
+nivel=1 processos=2 tam=100000 ocupado_min=0.000380 ocupado_med=0.000385 ocupado_max=0.000390
+nivel=2 processos=4 tam=50000 ocupado_min=0.000179 ocupado_med=0.000182 ocupado_max=0.000191
+nivel=3 processos=8 tam=25000 ocupado_min=0.611667 ocupado_med=0.705855 ocupado_max=0.984395
+versao=original P=15 n=200000 delta=25000 tempo=0.750250 verificacao=OK
+nivel=0 processos=1 tam=200000 ocupado_min=0.001626 ocupado_med=0.001626 ocupado_max=0.001626
+nivel=1 processos=2 tam=100000 ocupado_min=0.000358 ocupado_med=0.000375 ocupado_max=0.000392
+nivel=2 processos=4 tam=50000 ocupado_min=0.000180 ocupado_med=0.000215 ocupado_max=0.000303
+nivel=3 processos=8 tam=25000 ocupado_min=0.609449 ocupado_med=0.624084 ocupado_max=0.702175
+versao=original P=15 n=200000 delta=25000 tempo=0.669428 verificacao=OK
+nivel=0 processos=1 tam=200000 ocupado_min=0.002192 ocupado_med=0.002192 ocupado_max=0.002192
+nivel=1 processos=2 tam=100000 ocupado_min=0.000382 ocupado_med=0.000382 ocupado_max=0.000382
+nivel=2 processos=4 tam=50000 ocupado_min=0.000176 ocupado_med=0.000179 ocupado_max=0.000180
+nivel=3 processos=8 tam=25000 ocupado_min=0.614170 ocupado_med=0.617639 ocupado_max=0.626485
+versao=original P=15 n=200000 delta=25000 tempo=0.680342 verificacao=OK
+nivel=0 processos=1 tam=200000 ocupado_min=0.001695 ocupado_med=0.001695 ocupado_max=0.001695
+nivel=1 processos=2 tam=100000 ocupado_min=0.000359 ocupado_med=0.000360 ocupado_max=0.000361
+nivel=2 processos=4 tam=50000 ocupado_min=0.000176 ocupado_med=0.000180 ocupado_max=0.000187
+nivel=3 processos=8 tam=25000 ocupado_min=0.609918 ocupado_med=0.616827 ocupado_max=0.627447
+versao=original P=15 n=200000 delta=25000 tempo=0.679868 verificacao=OK
+nivel=0 processos=1 tam=200000 ocupado_min=0.002578 ocupado_med=0.002578 ocupado_max=0.002578
+nivel=1 processos=2 tam=100000 ocupado_min=0.000359 ocupado_med=0.000362 ocupado_max=0.000366
+nivel=2 processos=4 tam=50000 ocupado_min=0.000176 ocupado_med=0.000185 ocupado_max=0.000200
+nivel=3 processos=8 tam=25000 ocupado_min=0.613137 ocupado_med=0.617542 ocupado_max=0.626457
+versao=original P=15 n=200000 delta=25000 tempo=0.669524 verificacao=OK
+nivel=0 processos=1 tam=200000 ocupado_min=0.001573 ocupado_med=0.001573 ocupado_max=0.001573
+nivel=1 processos=2 tam=100000 ocupado_min=0.000366 ocupado_med=0.000366 ocupado_max=0.000367
+nivel=2 processos=4 tam=50000 ocupado_min=0.000178 ocupado_med=0.000207 ocupado_max=0.000275
+nivel=3 processos=8 tam=25000 ocupado_min=0.612993 ocupado_med=0.615907 ocupado_max=0.624064
+versao=original P=15 n=200000 delta=25000 tempo=0.778521 verificacao=OK
+nivel=0 processos=1 tam=200000 ocupado_min=0.003400 ocupado_med=0.003400 ocupado_max=0.003400
+nivel=1 processos=2 tam=100000 ocupado_min=0.000365 ocupado_med=0.000489 ocupado_max=0.000613
+nivel=2 processos=4 tam=50000 ocupado_min=0.000177 ocupado_med=0.000184 ocupado_max=0.000189
+nivel=3 processos=8 tam=25000 ocupado_min=0.612188 ocupado_med=0.628818 ocupado_max=0.720525
+versao=original P=15 n=200000 delta=25000 tempo=0.683135 verificacao=OK
+nivel=0 processos=1 tam=200000 ocupado_min=0.003449 ocupado_med=0.003449 ocupado_max=0.003449
+nivel=1 processos=2 tam=100000 ocupado_min=0.000363 ocupado_med=0.000375 ocupado_max=0.000387
+nivel=2 processos=4 tam=50000 ocupado_min=0.000179 ocupado_med=0.000187 ocupado_max=0.000202
+nivel=3 processos=8 tam=25000 ocupado_min=0.610569 ocupado_med=0.613551 ocupado_max=0.616497
+versao=original P=15 n=200000 delta=25000 tempo=0.763821 verificacao=OK
+nivel=0 processos=1 tam=200000 ocupado_min=0.002179 ocupado_med=0.002179 ocupado_max=0.002179
+nivel=1 processos=2 tam=100000 ocupado_min=0.000365 ocupado_med=0.000381 ocupado_max=0.000397
+nivel=2 processos=4 tam=50000 ocupado_min=0.000176 ocupado_med=0.000210 ocupado_max=0.000291
+nivel=3 processos=8 tam=25000 ocupado_min=0.612913 ocupado_med=0.630044 ocupado_max=0.734674
+versao=original P=15 n=200000 delta=25000 tempo=0.663364 verificacao=OK
+nivel=0 processos=1 tam=200000 ocupado_min=0.003079 ocupado_med=0.003079 ocupado_max=0.003079
+nivel=1 processos=2 tam=100000 ocupado_min=0.000365 ocupado_med=0.000391 ocupado_max=0.000418
+nivel=2 processos=4 tam=50000 ocupado_min=0.000179 ocupado_med=0.000181 ocupado_max=0.000183
+nivel=3 processos=8 tam=25000 ocupado_min=0.610094 ocupado_med=0.614875 ocupado_max=0.618132
+== P=31 delta=12500, processos por nó:
+     16 atlantica15
+     15 atlantica16
+versao=original P=31 n=200000 delta=12500 tempo=0.310563 verificacao=OK
+nivel=0 processos=1 tam=200000 ocupado_min=0.004400 ocupado_med=0.004400 ocupado_max=0.004400
+nivel=1 processos=2 tam=100000 ocupado_min=0.000407 ocupado_med=0.000410 ocupado_max=0.000412
+nivel=2 processos=4 tam=50000 ocupado_min=0.000253 ocupado_med=0.000280 ocupado_max=0.000353
+nivel=3 processos=8 tam=25000 ocupado_min=0.000090 ocupado_med=0.000113 ocupado_max=0.000130
+nivel=4 processos=16 tam=12500 ocupado_min=0.146927 ocupado_med=0.226712 ocupado_max=0.248015
+versao=original P=31 n=200000 delta=12500 tempo=0.306204 verificacao=OK
+nivel=0 processos=1 tam=200000 ocupado_min=0.002446 ocupado_med=0.002446 ocupado_max=0.002446
+nivel=1 processos=2 tam=100000 ocupado_min=0.000414 ocupado_med=0.000442 ocupado_max=0.000470
+nivel=2 processos=4 tam=50000 ocupado_min=0.000231 ocupado_med=0.000245 ocupado_max=0.000254
+nivel=3 processos=8 tam=25000 ocupado_min=0.000090 ocupado_med=0.000122 ocupado_max=0.000148
+nivel=4 processos=16 tam=12500 ocupado_min=0.148644 ocupado_med=0.228466 ocupado_max=0.247833
+versao=original P=31 n=200000 delta=12500 tempo=0.312211 verificacao=OK
+nivel=0 processos=1 tam=200000 ocupado_min=0.003524 ocupado_med=0.003524 ocupado_max=0.003524
+nivel=1 processos=2 tam=100000 ocupado_min=0.000428 ocupado_med=0.000430 ocupado_max=0.000432
+nivel=2 processos=4 tam=50000 ocupado_min=0.000187 ocupado_med=0.000232 ocupado_max=0.000300
+nivel=3 processos=8 tam=25000 ocupado_min=0.000091 ocupado_med=0.000137 ocupado_max=0.000245
+nivel=4 processos=16 tam=12500 ocupado_min=0.147433 ocupado_med=0.227582 ocupado_max=0.247861
+versao=original P=31 n=200000 delta=12500 tempo=0.305840 verificacao=OK
+nivel=0 processos=1 tam=200000 ocupado_min=0.002816 ocupado_med=0.002816 ocupado_max=0.002816
+nivel=1 processos=2 tam=100000 ocupado_min=0.000393 ocupado_med=0.000400 ocupado_max=0.000406
+nivel=2 processos=4 tam=50000 ocupado_min=0.000188 ocupado_med=0.000243 ocupado_max=0.000299
+nivel=3 processos=8 tam=25000 ocupado_min=0.000087 ocupado_med=0.000110 ocupado_max=0.000127
+nivel=4 processos=16 tam=12500 ocupado_min=0.147467 ocupado_med=0.218575 ocupado_max=0.249600
+versao=original P=31 n=200000 delta=12500 tempo=0.319055 verificacao=OK
+nivel=0 processos=1 tam=200000 ocupado_min=0.003849 ocupado_med=0.003849 ocupado_max=0.003849
+nivel=1 processos=2 tam=100000 ocupado_min=0.000376 ocupado_med=0.000387 ocupado_max=0.000399
+nivel=2 processos=4 tam=50000 ocupado_min=0.000225 ocupado_med=0.000273 ocupado_max=0.000313
+nivel=3 processos=8 tam=25000 ocupado_min=0.000088 ocupado_med=0.000116 ocupado_max=0.000130
+nivel=4 processos=16 tam=12500 ocupado_min=0.150325 ocupado_med=0.226193 ocupado_max=0.247380
+versao=original P=31 n=200000 delta=12500 tempo=0.310421 verificacao=OK
+nivel=0 processos=1 tam=200000 ocupado_min=0.001823 ocupado_med=0.001823 ocupado_max=0.001823
+nivel=1 processos=2 tam=100000 ocupado_min=0.000403 ocupado_med=0.000409 ocupado_max=0.000416
+nivel=2 processos=4 tam=50000 ocupado_min=0.000199 ocupado_med=0.000232 ocupado_max=0.000274
+nivel=3 processos=8 tam=25000 ocupado_min=0.000095 ocupado_med=0.000117 ocupado_max=0.000134
+nivel=4 processos=16 tam=12500 ocupado_min=0.178554 ocupado_med=0.237486 ocupado_max=0.247688
+versao=original P=31 n=200000 delta=12500 tempo=0.304158 verificacao=OK
+nivel=0 processos=1 tam=200000 ocupado_min=0.002166 ocupado_med=0.002166 ocupado_max=0.002166
+nivel=1 processos=2 tam=100000 ocupado_min=0.000388 ocupado_med=0.000400 ocupado_max=0.000413
+nivel=2 processos=4 tam=50000 ocupado_min=0.000191 ocupado_med=0.000261 ocupado_max=0.000340
+nivel=3 processos=8 tam=25000 ocupado_min=0.000088 ocupado_med=0.000117 ocupado_max=0.000143
+nivel=4 processos=16 tam=12500 ocupado_min=0.172081 ocupado_med=0.220724 ocupado_max=0.247665
+versao=original P=31 n=200000 delta=12500 tempo=0.306114 verificacao=OK
+nivel=0 processos=1 tam=200000 ocupado_min=0.001590 ocupado_med=0.001590 ocupado_max=0.001590
+nivel=1 processos=2 tam=100000 ocupado_min=0.000400 ocupado_med=0.000404 ocupado_max=0.000408
+nivel=2 processos=4 tam=50000 ocupado_min=0.000189 ocupado_med=0.000223 ocupado_max=0.000254
+nivel=3 processos=8 tam=25000 ocupado_min=0.000093 ocupado_med=0.000120 ocupado_max=0.000133
+nivel=4 processos=16 tam=12500 ocupado_min=0.150459 ocupado_med=0.228435 ocupado_max=0.247820
+versao=original P=31 n=200000 delta=12500 tempo=0.323744 verificacao=OK
+nivel=0 processos=1 tam=200000 ocupado_min=0.003795 ocupado_med=0.003795 ocupado_max=0.003795
+nivel=1 processos=2 tam=100000 ocupado_min=0.000378 ocupado_med=0.000401 ocupado_max=0.000423
+nivel=2 processos=4 tam=50000 ocupado_min=0.000190 ocupado_med=0.000259 ocupado_max=0.000325
+nivel=3 processos=8 tam=25000 ocupado_min=0.000090 ocupado_med=0.000122 ocupado_max=0.000197
+nivel=4 processos=16 tam=12500 ocupado_min=0.148409 ocupado_med=0.209929 ocupado_max=0.247410
+versao=original P=31 n=200000 delta=12500 tempo=0.318122 verificacao=OK
+nivel=0 processos=1 tam=200000 ocupado_min=0.002946 ocupado_med=0.002946 ocupado_max=0.002946
+nivel=1 processos=2 tam=100000 ocupado_min=0.000387 ocupado_med=0.000403 ocupado_max=0.000419
+nivel=2 processos=4 tam=50000 ocupado_min=0.000181 ocupado_med=0.000221 ocupado_max=0.000258
+nivel=3 processos=8 tam=25000 ocupado_min=0.000089 ocupado_med=0.000114 ocupado_max=0.000129
+nivel=4 processos=16 tam=12500 ocupado_min=0.174247 ocupado_med=0.222449 ocupado_max=0.247539

@@ -1,0 +1,1799 @@
+{
+ "n": 200000,
+ "T1": {
+  "med": 37.9354815,
+  "min": 37.923533,
+  "max": 37.955508,
+  "reps": 10
+ },
+ "verificacao": {
+  "OK": 370
+ },
+ "ganho_algoritmo": {
+  "100000": 1.9993539272694503,
+  "50000": 4.018923981325351,
+  "25000": 8.117278800006034,
+  "12500": 16.768156819063343,
+  "6250": 35.79376176480301,
+  "3125": 73.11348780734596,
+  "1563": 138.26874313175549,
+  "782": 263.55248751207114,
+  "391": 491.1441305558073
+ },
+ "original": [
+  {
+   "P": 1,
+   "TP": {
+    "med": 37.915775499999995,
+    "min": 37.887673,
+    "max": 37.992981,
+    "reps": 10
+   },
+   "T1d": {
+    "med": 37.9354815,
+    "min": 37.923533,
+    "max": 37.955508,
+    "reps": 10
+   },
+   "S": 1.0005197308967084,
+   "Sd": 1.0005197308967084,
+   "E": 1.0005197308967084,
+   "delta": 200000,
+   "niveis": [
+    {
+     "nivel": 0,
+     "processos": 1,
+     "tam": 200000,
+     "ocupado_med": 37.915774,
+     "ocupado_max": 37.915774
+    }
+   ]
+  },
+  {
+   "P": 3,
+   "TP": {
+    "med": 9.5081945,
+    "min": 9.501075,
+    "max": 9.514938,
+    "reps": 10
+   },
+   "T1d": {
+    "med": 18.973869999999998,
+    "min": 18.960771,
+    "max": 19.007113,
+    "reps": 10
+   },
+   "S": 3.98976708985076,
+   "Sd": 1.9955281730932195,
+   "E": 0.6651760576977398,
+   "delta": 100000,
+   "niveis": [
+    {
+     "nivel": 0,
+     "processos": 1,
+     "tam": 200000,
+     "ocupado_med": 0.0008309999999999999,
+     "ocupado_max": 0.0008309999999999999
+    },
+    {
+     "nivel": 1,
+     "processos": 2,
+     "tam": 100000,
+     "ocupado_med": 9.4727785,
+     "ocupado_max": 9.482788
+    }
+   ]
+  },
+  {
+   "P": 7,
+   "TP": {
+    "med": 2.526918,
+    "min": 2.418428,
+    "max": 2.550921,
+    "reps": 10
+   },
+   "T1d": {
+    "med": 9.439213500000001,
+    "min": 9.417305,
+    "max": 9.462866,
+    "reps": 10
+   },
+   "S": 15.012549477268356,
+   "Sd": 3.7354649023039133,
+   "E": 0.5336378431862733,
+   "delta": 50000,
+   "niveis": [
+    {
+     "nivel": 0,
+     "processos": 1,
+     "tam": 200000,
+     "ocupado_med": 0.000802,
+     "ocupado_max": 0.000802
+    },
+    {
+     "nivel": 1,
+     "processos": 2,
+     "tam": 100000,
+     "ocupado_med": 0.00037,
+     "ocupado_max": 0.000381
+    },
+    {
+     "nivel": 2,
+     "processos": 4,
+     "tam": 50000,
+     "ocupado_med": 2.4488754999999998,
+     "ocupado_max": 2.4931685
+    }
+   ]
+  },
+  {
+   "P": 15,
+   "TP": {
+    "med": 0.6817385,
+    "min": 0.663364,
+    "max": 1.022895,
+    "reps": 10
+   },
+   "T1d": {
+    "med": 4.6734235,
+    "min": 4.66167,
+    "max": 4.677838,
+    "reps": 10
+   },
+   "S": 55.64520927012337,
+   "Sd": 6.855155605851804,
+   "E": 0.4570103737234536,
+   "delta": 25000,
+   "niveis": [
+    {
+     "nivel": 0,
+     "processos": 1,
+     "tam": 200000,
+     "ocupado_med": 0.0021855,
+     "ocupado_max": 0.0021855
+    },
+    {
+     "nivel": 1,
+     "processos": 2,
+     "tam": 100000,
+     "ocupado_med": 0.00037799999999999997,
+     "ocupado_max": 0.00038849999999999996
+    },
+    {
+     "nivel": 2,
+     "processos": 4,
+     "tam": 50000,
+     "ocupado_med": 0.00018449999999999999,
+     "ocupado_max": 0.0001955
+    },
+    {
+     "nivel": 3,
+     "processos": 8,
+     "tam": 25000,
+     "ocupado_med": 0.6175905,
+     "ocupado_max": 0.6269659999999999
+    }
+   ]
+  },
+  {
+   "P": 31,
+   "TP": {
+    "med": 0.310492,
+    "min": 0.304158,
+    "max": 0.323744,
+    "reps": 10
+   },
+   "T1d": {
+    "med": 2.2623525,
+    "min": 2.25499,
+    "max": 2.269112,
+    "reps": 10
+   },
+   "S": 122.17861168725766,
+   "Sd": 7.286347152261572,
+   "E": 0.23504345652456685,
+   "delta": 12500,
+   "niveis": [
+    {
+     "nivel": 0,
+     "processos": 1,
+     "tam": 200000,
+     "ocupado_med": 0.002881,
+     "ocupado_max": 0.002881
+    },
+    {
+     "nivel": 1,
+     "processos": 2,
+     "tam": 100000,
+     "ocupado_med": 0.0004035,
+     "ocupado_max": 0.0004145
+    },
+    {
+     "nivel": 2,
+     "processos": 4,
+     "tam": 50000,
+     "ocupado_med": 0.000244,
+     "ocupado_max": 0.00029949999999999996
+    },
+    {
+     "nivel": 3,
+     "processos": 8,
+     "tam": 25000,
+     "ocupado_med": 0.000117,
+     "ocupado_max": 0.0001335
+    },
+    {
+     "nivel": 4,
+     "processos": 16,
+     "tam": 12500,
+     "ocupado_med": 0.2264525,
+     "ocupado_max": 0.247754
+    }
+   ]
+  }
+ ],
+ "balanceada": [
+  {
+   "P": 2,
+   "TP": {
+    "med": 9.5159385,
+    "min": 9.505501,
+    "max": 9.527567,
+    "reps": 10
+   },
+   "T1d": {
+    "med": 18.984464000000003,
+    "min": 18.96358,
+    "max": 19.013268,
+    "reps": 10
+   },
+   "S": 3.986520247057082,
+   "Sd": 1.9950175171897129,
+   "E": 0.9975087585948564,
+   "ranks": [
+    {
+     "rank": 0,
+     "conquistou": 100000,
+     "ocupado": 9.4720055
+    },
+    {
+     "rank": 1,
+     "conquistou": 100000,
+     "ocupado": 9.491212
+    }
+   ],
+   "grupos": [
+    {
+     "nivel": 0,
+     "ranks": "0",
+     "conquistou": 100000,
+     "ocupado_min": 9.4720055,
+     "ocupado_max": 9.4720055
+    },
+    {
+     "nivel": 1,
+     "ranks": "1",
+     "conquistou": 100000,
+     "ocupado_min": 9.491212,
+     "ocupado_max": 9.491212
+    }
+   ]
+  },
+  {
+   "P": 4,
+   "TP": {
+    "med": 2.3953854999999997,
+    "min": 2.392018,
+    "max": 2.404433,
+    "reps": 10
+   },
+   "T1d": {
+    "med": 9.431369,
+    "min": 9.412178,
+    "max": 9.445786,
+    "reps": 10
+   },
+   "S": 15.836900365306548,
+   "Sd": 3.9373073770380596,
+   "E": 0.9843268442595149,
+   "ranks": [
+    {
+     "rank": 0,
+     "conquistou": 50000,
+     "ocupado": 2.364517
+    },
+    {
+     "rank": 1,
+     "conquistou": 50000,
+     "ocupado": 2.3685325
+    },
+    {
+     "rank": 2,
+     "conquistou": 50000,
+     "ocupado": 2.351492
+    },
+    {
+     "rank": 3,
+     "conquistou": 50000,
+     "ocupado": 2.3533035
+    }
+   ],
+   "grupos": [
+    {
+     "nivel": 0,
+     "ranks": "0",
+     "conquistou": 50000,
+     "ocupado_min": 2.364517,
+     "ocupado_max": 2.364517
+    },
+    {
+     "nivel": 1,
+     "ranks": "1",
+     "conquistou": 50000,
+     "ocupado_min": 2.3685325,
+     "ocupado_max": 2.3685325
+    },
+    {
+     "nivel": 2,
+     "ranks": "2\u20133",
+     "conquistou": 50000,
+     "ocupado_min": 2.351492,
+     "ocupado_max": 2.3533035
+    }
+   ]
+  },
+  {
+   "P": 8,
+   "TP": {
+    "med": 0.642395,
+    "min": 0.619804,
+    "max": 0.66554,
+    "reps": 10
+   },
+   "T1d": {
+    "med": 4.670605500000001,
+    "min": 4.661377,
+    "max": 4.680589,
+    "reps": 10
+   },
+   "S": 59.05320169054865,
+   "Sd": 7.270613096303676,
+   "E": 0.9088266370379595,
+   "ranks": [
+    {
+     "rank": 0,
+     "conquistou": 25000,
+     "ocupado": 0.604496
+    },
+    {
+     "rank": 1,
+     "conquistou": 25000,
+     "ocupado": 0.5930995
+    },
+    {
+     "rank": 2,
+     "conquistou": 25000,
+     "ocupado": 0.599862
+    },
+    {
+     "rank": 3,
+     "conquistou": 25000,
+     "ocupado": 0.5927125
+    },
+    {
+     "rank": 4,
+     "conquistou": 25000,
+     "ocupado": 0.5987355
+    },
+    {
+     "rank": 5,
+     "conquistou": 25000,
+     "ocupado": 0.5931035
+    },
+    {
+     "rank": 6,
+     "conquistou": 25000,
+     "ocupado": 0.6044795000000001
+    },
+    {
+     "rank": 7,
+     "conquistou": 25000,
+     "ocupado": 0.594967
+    }
+   ],
+   "grupos": [
+    {
+     "nivel": 0,
+     "ranks": "0",
+     "conquistou": 25000,
+     "ocupado_min": 0.604496,
+     "ocupado_max": 0.604496
+    },
+    {
+     "nivel": 1,
+     "ranks": "1",
+     "conquistou": 25000,
+     "ocupado_min": 0.5930995,
+     "ocupado_max": 0.5930995
+    },
+    {
+     "nivel": 2,
+     "ranks": "2\u20133",
+     "conquistou": 25000,
+     "ocupado_min": 0.5927125,
+     "ocupado_max": 0.599862
+    },
+    {
+     "nivel": 3,
+     "ranks": "4\u20137",
+     "conquistou": 25000,
+     "ocupado_min": 0.5931035,
+     "ocupado_max": 0.6044795000000001
+    }
+   ]
+  },
+  {
+   "P": 16,
+   "TP": {
+    "med": 0.1760745,
+    "min": 0.174126,
+    "max": 0.177528,
+    "reps": 10
+   },
+   "T1d": {
+    "med": 2.261333,
+    "min": 2.2557,
+    "max": 2.273815,
+    "reps": 10
+   },
+   "S": 215.4513089629674,
+   "Sd": 12.843046551317766,
+   "E": 0.8026904094573604,
+   "ranks": [
+    {
+     "rank": 0,
+     "conquistou": 12500,
+     "ocupado": 0.14954050000000002
+    },
+    {
+     "rank": 1,
+     "conquistou": 12500,
+     "ocupado": 0.1493145
+    },
+    {
+     "rank": 2,
+     "conquistou": 12500,
+     "ocupado": 0.14940399999999998
+    },
+    {
+     "rank": 3,
+     "conquistou": 12500,
+     "ocupado": 0.1493675
+    },
+    {
+     "rank": 4,
+     "conquistou": 12500,
+     "ocupado": 0.1494425
+    },
+    {
+     "rank": 5,
+     "conquistou": 12500,
+     "ocupado": 0.14982299999999998
+    },
+    {
+     "rank": 6,
+     "conquistou": 12500,
+     "ocupado": 0.14873399999999998
+    },
+    {
+     "rank": 7,
+     "conquistou": 12500,
+     "ocupado": 0.14976899999999999
+    },
+    {
+     "rank": 8,
+     "conquistou": 12500,
+     "ocupado": 0.150194
+    },
+    {
+     "rank": 9,
+     "conquistou": 12500,
+     "ocupado": 0.1488375
+    },
+    {
+     "rank": 10,
+     "conquistou": 12500,
+     "ocupado": 0.1490725
+    },
+    {
+     "rank": 11,
+     "conquistou": 12500,
+     "ocupado": 0.1498295
+    },
+    {
+     "rank": 12,
+     "conquistou": 12500,
+     "ocupado": 0.14972449999999998
+    },
+    {
+     "rank": 13,
+     "conquistou": 12500,
+     "ocupado": 0.1498735
+    },
+    {
+     "rank": 14,
+     "conquistou": 12500,
+     "ocupado": 0.149725
+    },
+    {
+     "rank": 15,
+     "conquistou": 12500,
+     "ocupado": 0.14956350000000002
+    }
+   ],
+   "grupos": [
+    {
+     "nivel": 0,
+     "ranks": "0",
+     "conquistou": 12500,
+     "ocupado_min": 0.14954050000000002,
+     "ocupado_max": 0.14954050000000002
+    },
+    {
+     "nivel": 1,
+     "ranks": "1",
+     "conquistou": 12500,
+     "ocupado_min": 0.1493145,
+     "ocupado_max": 0.1493145
+    },
+    {
+     "nivel": 2,
+     "ranks": "2\u20133",
+     "conquistou": 12500,
+     "ocupado_min": 0.1493675,
+     "ocupado_max": 0.14940399999999998
+    },
+    {
+     "nivel": 3,
+     "ranks": "4\u20137",
+     "conquistou": 12500,
+     "ocupado_min": 0.14873399999999998,
+     "ocupado_max": 0.14982299999999998
+    },
+    {
+     "nivel": 4,
+     "ranks": "8\u201315",
+     "conquistou": 12500,
+     "ocupado_min": 0.1488375,
+     "ocupado_max": 0.150194
+    }
+   ]
+  },
+  {
+   "P": 31,
+   "TP": {
+    "med": 0.205911,
+    "min": 0.177869,
+    "max": 0.239277,
+    "reps": 10
+   },
+   "T1d": {
+    "med": 1.1408844999999999,
+    "min": 1.129535,
+    "max": 1.152941,
+    "reps": 10
+   },
+   "S": 184.23241837492898,
+   "Sd": 5.54066805561626,
+   "E": 0.1787312276005245,
+   "ranks": [
+    {
+     "rank": 0,
+     "conquistou": 6250,
+     "ocupado": 0.064568
+    },
+    {
+     "rank": 1,
+     "conquistou": 6250,
+     "ocupado": 0.06263550000000001
+    },
+    {
+     "rank": 2,
+     "conquistou": 6250,
+     "ocupado": 0.0623545
+    },
+    {
+     "rank": 3,
+     "conquistou": 6250,
+     "ocupado": 0.0622635
+    },
+    {
+     "rank": 4,
+     "conquistou": 6250,
+     "ocupado": 0.062111
+    },
+    {
+     "rank": 5,
+     "conquistou": 6250,
+     "ocupado": 0.0621175
+    },
+    {
+     "rank": 6,
+     "conquistou": 6250,
+     "ocupado": 0.062108
+    },
+    {
+     "rank": 7,
+     "conquistou": 6250,
+     "ocupado": 0.062074000000000004
+    },
+    {
+     "rank": 8,
+     "conquistou": 6250,
+     "ocupado": 0.0619985
+    },
+    {
+     "rank": 9,
+     "conquistou": 6250,
+     "ocupado": 0.061995999999999996
+    },
+    {
+     "rank": 10,
+     "conquistou": 6250,
+     "ocupado": 0.0620205
+    },
+    {
+     "rank": 11,
+     "conquistou": 6250,
+     "ocupado": 0.061994499999999994
+    },
+    {
+     "rank": 12,
+     "conquistou": 6250,
+     "ocupado": 0.062009999999999996
+    },
+    {
+     "rank": 13,
+     "conquistou": 6250,
+     "ocupado": 0.0619985
+    },
+    {
+     "rank": 14,
+     "conquistou": 6250,
+     "ocupado": 0.0619915
+    },
+    {
+     "rank": 15,
+     "conquistou": 12500,
+     "ocupado": 0.18039300000000003
+    },
+    {
+     "rank": 16,
+     "conquistou": 6250,
+     "ocupado": 0.061946
+    },
+    {
+     "rank": 17,
+     "conquistou": 6250,
+     "ocupado": 0.0619285
+    },
+    {
+     "rank": 18,
+     "conquistou": 6250,
+     "ocupado": 0.061929
+    },
+    {
+     "rank": 19,
+     "conquistou": 6250,
+     "ocupado": 0.0619175
+    },
+    {
+     "rank": 20,
+     "conquistou": 6250,
+     "ocupado": 0.061911499999999994
+    },
+    {
+     "rank": 21,
+     "conquistou": 6250,
+     "ocupado": 0.061922500000000005
+    },
+    {
+     "rank": 22,
+     "conquistou": 6250,
+     "ocupado": 0.061971
+    },
+    {
+     "rank": 23,
+     "conquistou": 6250,
+     "ocupado": 0.061926499999999995
+    },
+    {
+     "rank": 24,
+     "conquistou": 6250,
+     "ocupado": 0.061924
+    },
+    {
+     "rank": 25,
+     "conquistou": 6250,
+     "ocupado": 0.061936500000000005
+    },
+    {
+     "rank": 26,
+     "conquistou": 6250,
+     "ocupado": 0.061939499999999995
+    },
+    {
+     "rank": 27,
+     "conquistou": 6250,
+     "ocupado": 0.061931
+    },
+    {
+     "rank": 28,
+     "conquistou": 6250,
+     "ocupado": 0.061958
+    },
+    {
+     "rank": 29,
+     "conquistou": 6250,
+     "ocupado": 0.061925
+    },
+    {
+     "rank": 30,
+     "conquistou": 6250,
+     "ocupado": 0.06194
+    }
+   ],
+   "grupos": [
+    {
+     "nivel": 0,
+     "ranks": "0",
+     "conquistou": 6250,
+     "ocupado_min": 0.064568,
+     "ocupado_max": 0.064568
+    },
+    {
+     "nivel": 1,
+     "ranks": "1",
+     "conquistou": 6250,
+     "ocupado_min": 0.06263550000000001,
+     "ocupado_max": 0.06263550000000001
+    },
+    {
+     "nivel": 2,
+     "ranks": "2\u20133",
+     "conquistou": 6250,
+     "ocupado_min": 0.0622635,
+     "ocupado_max": 0.0623545
+    },
+    {
+     "nivel": 3,
+     "ranks": "4\u20137",
+     "conquistou": 6250,
+     "ocupado_min": 0.062074000000000004,
+     "ocupado_max": 0.0621175
+    },
+    {
+     "nivel": 4,
+     "ranks": "8\u201314",
+     "conquistou": 6250,
+     "ocupado_min": 0.0619915,
+     "ocupado_max": 0.0620205
+    },
+    {
+     "nivel": 4,
+     "ranks": "15",
+     "conquistou": 12500,
+     "ocupado_min": 0.18039300000000003,
+     "ocupado_max": 0.18039300000000003
+    },
+    {
+     "nivel": 5,
+     "ranks": "16\u201330",
+     "conquistou": 6250,
+     "ocupado_min": 0.061911499999999994,
+     "ocupado_max": 0.061971
+    }
+   ]
+  },
+  {
+   "P": 32,
+   "TP": {
+    "med": 0.0870045,
+    "min": 0.080697,
+    "max": 0.087815,
+    "reps": 10
+   },
+   "T1d": {
+    "med": 1.059665,
+    "min": 1.048355,
+    "max": 1.071074,
+    "reps": 10
+   },
+   "S": 436.01746461389934,
+   "Sd": 12.179427500876393,
+   "E": 0.3806071094023873,
+   "ranks": [
+    {
+     "rank": 0,
+     "conquistou": 6250,
+     "ocupado": 0.063837
+    },
+    {
+     "rank": 1,
+     "conquistou": 6250,
+     "ocupado": 0.062807
+    },
+    {
+     "rank": 2,
+     "conquistou": 6250,
+     "ocupado": 0.062345
+    },
+    {
+     "rank": 3,
+     "conquistou": 6250,
+     "ocupado": 0.0623265
+    },
+    {
+     "rank": 4,
+     "conquistou": 6250,
+     "ocupado": 0.0621195
+    },
+    {
+     "rank": 5,
+     "conquistou": 6250,
+     "ocupado": 0.0621135
+    },
+    {
+     "rank": 6,
+     "conquistou": 6250,
+     "ocupado": 0.0621115
+    },
+    {
+     "rank": 7,
+     "conquistou": 6250,
+     "ocupado": 0.0621195
+    },
+    {
+     "rank": 8,
+     "conquistou": 6250,
+     "ocupado": 0.062013
+    },
+    {
+     "rank": 9,
+     "conquistou": 6250,
+     "ocupado": 0.062008999999999995
+    },
+    {
+     "rank": 10,
+     "conquistou": 6250,
+     "ocupado": 0.0620155
+    },
+    {
+     "rank": 11,
+     "conquistou": 6250,
+     "ocupado": 0.0620055
+    },
+    {
+     "rank": 12,
+     "conquistou": 6250,
+     "ocupado": 0.061999
+    },
+    {
+     "rank": 13,
+     "conquistou": 6250,
+     "ocupado": 0.0620115
+    },
+    {
+     "rank": 14,
+     "conquistou": 6250,
+     "ocupado": 0.0620115
+    },
+    {
+     "rank": 15,
+     "conquistou": 6250,
+     "ocupado": 0.0619935
+    },
+    {
+     "rank": 16,
+     "conquistou": 6250,
+     "ocupado": 0.061925
+    },
+    {
+     "rank": 17,
+     "conquistou": 6250,
+     "ocupado": 0.061922
+    },
+    {
+     "rank": 18,
+     "conquistou": 6250,
+     "ocupado": 0.0619545
+    },
+    {
+     "rank": 19,
+     "conquistou": 6250,
+     "ocupado": 0.0619205
+    },
+    {
+     "rank": 20,
+     "conquistou": 6250,
+     "ocupado": 0.0619265
+    },
+    {
+     "rank": 21,
+     "conquistou": 6250,
+     "ocupado": 0.061933
+    },
+    {
+     "rank": 22,
+     "conquistou": 6250,
+     "ocupado": 0.061966499999999994
+    },
+    {
+     "rank": 23,
+     "conquistou": 6250,
+     "ocupado": 0.0619295
+    },
+    {
+     "rank": 24,
+     "conquistou": 6250,
+     "ocupado": 0.061959
+    },
+    {
+     "rank": 25,
+     "conquistou": 6250,
+     "ocupado": 0.0619315
+    },
+    {
+     "rank": 26,
+     "conquistou": 6250,
+     "ocupado": 0.061924999999999994
+    },
+    {
+     "rank": 27,
+     "conquistou": 6250,
+     "ocupado": 0.061918
+    },
+    {
+     "rank": 28,
+     "conquistou": 6250,
+     "ocupado": 0.061948500000000004
+    },
+    {
+     "rank": 29,
+     "conquistou": 6250,
+     "ocupado": 0.061942
+    },
+    {
+     "rank": 30,
+     "conquistou": 6250,
+     "ocupado": 0.061954999999999996
+    },
+    {
+     "rank": 31,
+     "conquistou": 6250,
+     "ocupado": 0.0619325
+    }
+   ],
+   "grupos": [
+    {
+     "nivel": 0,
+     "ranks": "0",
+     "conquistou": 6250,
+     "ocupado_min": 0.063837,
+     "ocupado_max": 0.063837
+    },
+    {
+     "nivel": 1,
+     "ranks": "1",
+     "conquistou": 6250,
+     "ocupado_min": 0.062807,
+     "ocupado_max": 0.062807
+    },
+    {
+     "nivel": 2,
+     "ranks": "2\u20133",
+     "conquistou": 6250,
+     "ocupado_min": 0.0623265,
+     "ocupado_max": 0.062345
+    },
+    {
+     "nivel": 3,
+     "ranks": "4\u20137",
+     "conquistou": 6250,
+     "ocupado_min": 0.0621115,
+     "ocupado_max": 0.0621195
+    },
+    {
+     "nivel": 4,
+     "ranks": "8\u201315",
+     "conquistou": 6250,
+     "ocupado_min": 0.0619935,
+     "ocupado_max": 0.0620155
+    },
+    {
+     "nivel": 5,
+     "ranks": "16\u201331",
+     "conquistou": 6250,
+     "ocupado_min": 0.061918,
+     "ocupado_max": 0.061966499999999994
+    }
+   ]
+  }
+ ],
+ "escalonador": {
+  "0": [
+   {
+    "P": 63,
+    "TP": {
+     "med": 0.308211,
+     "min": 0.277754,
+     "max": 0.347867,
+     "reps": 10
+    },
+    "T1d": {
+     "med": 1.059835,
+     "min": 1.056067,
+     "max": 1.076356,
+     "reps": 10
+    },
+    "S": 123.08282799770288,
+    "Sd": 3.4386670170759643,
+    "E": 0.10745834428362389,
+    "delta": 6250,
+    "niveis": [
+     {
+      "nivel": 0,
+      "processos": 1,
+      "tam": 200000,
+      "ocupado_med": 0.0008749999999999999,
+      "ocupado_max": 0.0008749999999999999
+     },
+     {
+      "nivel": 1,
+      "processos": 2,
+      "tam": 100000,
+      "ocupado_med": 0.00041549999999999996,
+      "ocupado_max": 0.00042849999999999995
+     },
+     {
+      "nivel": 2,
+      "processos": 4,
+      "tam": 50000,
+      "ocupado_med": 0.000242,
+      "ocupado_max": 0.00026849999999999997
+     },
+     {
+      "nivel": 3,
+      "processos": 8,
+      "tam": 25000,
+      "ocupado_med": 0.0001315,
+      "ocupado_max": 0.00015900000000000002
+     },
+     {
+      "nivel": 4,
+      "processos": 16,
+      "tam": 12500,
+      "ocupado_med": 6.3e-05,
+      "ocupado_max": 8.15e-05
+     },
+     {
+      "nivel": 5,
+      "processos": 32,
+      "tam": 6250,
+      "ocupado_med": 0.0968945,
+      "ocupado_max": 0.1590405
+     }
+    ]
+   },
+   {
+    "P": 127,
+    "TP": {
+     "med": 0.4441035,
+     "min": 0.331527,
+     "max": 0.599571,
+     "reps": 10
+    },
+    "T1d": {
+     "med": 0.5188575,
+     "min": 0.515394,
+     "max": 0.522605,
+     "reps": 10
+    },
+    "S": 85.42036146979252,
+    "Sd": 1.1683256267964561,
+    "E": 0.036510175837389254,
+    "delta": 3125,
+    "niveis": [
+     {
+      "nivel": 0,
+      "processos": 1,
+      "tam": 200000,
+      "ocupado_med": 0.000936,
+      "ocupado_max": 0.000936
+     },
+     {
+      "nivel": 1,
+      "processos": 2,
+      "tam": 100000,
+      "ocupado_med": 0.000475,
+      "ocupado_max": 0.0005055
+     },
+     {
+      "nivel": 2,
+      "processos": 4,
+      "tam": 50000,
+      "ocupado_med": 0.000298,
+      "ocupado_max": 0.0004535
+     },
+     {
+      "nivel": 3,
+      "processos": 8,
+      "tam": 25000,
+      "ocupado_med": 0.0001775,
+      "ocupado_max": 0.000421
+     },
+     {
+      "nivel": 4,
+      "processos": 16,
+      "tam": 12500,
+      "ocupado_med": 7.15e-05,
+      "ocupado_max": 0.000186
+     },
+     {
+      "nivel": 5,
+      "processos": 32,
+      "tam": 6250,
+      "ocupado_med": 3.3e-05,
+      "ocupado_max": 6.45e-05
+     },
+     {
+      "nivel": 6,
+      "processos": 64,
+      "tam": 3125,
+      "ocupado_med": 0.041769,
+      "ocupado_max": 0.08214250000000001
+     }
+    ]
+   },
+   {
+    "P": 255,
+    "TP": {
+     "med": 0.61086,
+     "min": 0.564481,
+     "max": 0.724563,
+     "reps": 10
+    },
+    "T1d": {
+     "med": 0.2743605,
+     "min": 0.271287,
+     "max": 0.277102,
+     "reps": 10
+    },
+    "S": 62.101760632550835,
+    "Sd": 0.44913810038306656,
+    "E": 0.01403556563697083,
+    "delta": 1563,
+    "niveis": [
+     {
+      "nivel": 0,
+      "processos": 1,
+      "tam": 200000,
+      "ocupado_med": 0.0010435,
+      "ocupado_max": 0.0010435
+     },
+     {
+      "nivel": 1,
+      "processos": 2,
+      "tam": 100000,
+      "ocupado_med": 0.0005105,
+      "ocupado_max": 0.0005369999999999999
+     },
+     {
+      "nivel": 2,
+      "processos": 4,
+      "tam": 50000,
+      "ocupado_med": 0.000473,
+      "ocupado_max": 0.001051
+     },
+     {
+      "nivel": 3,
+      "processos": 8,
+      "tam": 25000,
+      "ocupado_med": 0.00038750000000000004,
+      "ocupado_max": 0.0008979999999999999
+     },
+     {
+      "nivel": 4,
+      "processos": 16,
+      "tam": 12500,
+      "ocupado_med": 0.000146,
+      "ocupado_max": 0.0006115000000000001
+     },
+     {
+      "nivel": 5,
+      "processos": 32,
+      "tam": 6250,
+      "ocupado_med": 6e-05,
+      "ocupado_max": 0.000511
+     },
+     {
+      "nivel": 6,
+      "processos": 64,
+      "tam": 3125,
+      "ocupado_med": 1.9e-05,
+      "ocupado_max": 0.00021099999999999998
+     },
+     {
+      "nivel": 7,
+      "processos": 128,
+      "tam": 1562,
+      "ocupado_med": 0.009193,
+      "ocupado_max": 0.0404555
+     }
+    ]
+   },
+   {
+    "P": 511,
+    "TP": {
+     "med": 1.7407715000000001,
+     "min": 1.466973,
+     "max": 2.130191,
+     "reps": 10
+    },
+    "T1d": {
+     "med": 0.14393899999999998,
+     "min": 0.142223,
+     "max": 0.147023,
+     "reps": 10
+    },
+    "S": 21.792338339638487,
+    "Sd": 0.08268690060700096,
+    "E": 0.00258396564396878,
+    "delta": 782,
+    "niveis": [
+     {
+      "nivel": 0,
+      "processos": 1,
+      "tam": 200000,
+      "ocupado_med": 0.0077835000000000005,
+      "ocupado_max": 0.0077835000000000005
+     },
+     {
+      "nivel": 1,
+      "processos": 2,
+      "tam": 100000,
+      "ocupado_med": 0.017501,
+      "ocupado_max": 0.031034
+     },
+     {
+      "nivel": 2,
+      "processos": 4,
+      "tam": 50000,
+      "ocupado_med": 0.010364,
+      "ocupado_max": 0.025083
+     },
+     {
+      "nivel": 3,
+      "processos": 8,
+      "tam": 25000,
+      "ocupado_med": 0.0047345,
+      "ocupado_max": 0.016156499999999997
+     },
+     {
+      "nivel": 4,
+      "processos": 16,
+      "tam": 12500,
+      "ocupado_med": 0.001541,
+      "ocupado_max": 0.0084345
+     },
+     {
+      "nivel": 5,
+      "processos": 32,
+      "tam": 6250,
+      "ocupado_med": 0.00042449999999999996,
+      "ocupado_max": 0.0043645
+     },
+     {
+      "nivel": 6,
+      "processos": 64,
+      "tam": 3125,
+      "ocupado_med": 0.000115,
+      "ocupado_max": 0.002157
+     },
+     {
+      "nivel": 7,
+      "processos": 128,
+      "tam": 1562,
+      "ocupado_med": 3.7e-05,
+      "ocupado_max": 0.0012975
+     },
+     {
+      "nivel": 8,
+      "processos": 256,
+      "tam": 781,
+      "ocupado_med": 0.002734,
+      "ocupado_max": 0.06666
+     }
+    ]
+   },
+   {
+    "P": 1023,
+    "TP": {
+     "med": 5.1034355,
+     "min": 4.968119,
+     "max": 5.656777,
+     "reps": 10
+    },
+    "T1d": {
+     "med": 0.077239,
+     "min": 0.072245,
+     "max": 0.078532,
+     "reps": 10
+    },
+    "S": 7.433322415851048,
+    "Sd": 0.015134706806816703,
+    "E": 0.000472959587713022,
+    "delta": 391,
+    "niveis": [
+     {
+      "nivel": 0,
+      "processos": 1,
+      "tam": 200000,
+      "ocupado_med": 0.0012165000000000001,
+      "ocupado_max": 0.0012165000000000001
+     },
+     {
+      "nivel": 1,
+      "processos": 2,
+      "tam": 100000,
+      "ocupado_med": 0.000567,
+      "ocupado_max": 0.000575
+     },
+     {
+      "nivel": 2,
+      "processos": 4,
+      "tam": 50000,
+      "ocupado_med": 0.00028450000000000003,
+      "ocupado_max": 0.0002925
+     },
+     {
+      "nivel": 3,
+      "processos": 8,
+      "tam": 25000,
+      "ocupado_med": 0.000146,
+      "ocupado_max": 0.0001965
+     },
+     {
+      "nivel": 4,
+      "processos": 16,
+      "tam": 12500,
+      "ocupado_med": 7.549999999999999e-05,
+      "ocupado_max": 0.00011850000000000001
+     },
+     {
+      "nivel": 5,
+      "processos": 32,
+      "tam": 6250,
+      "ocupado_med": 4.1e-05,
+      "ocupado_max": 9.05e-05
+     },
+     {
+      "nivel": 6,
+      "processos": 64,
+      "tam": 3125,
+      "ocupado_med": 2.3e-05,
+      "ocupado_max": 0.000157
+     },
+     {
+      "nivel": 7,
+      "processos": 128,
+      "tam": 1562,
+      "ocupado_med": 1.35e-05,
+      "ocupado_max": 0.0009165
+     },
+     {
+      "nivel": 8,
+      "processos": 256,
+      "tam": 781,
+      "ocupado_med": 5.5e-06,
+      "ocupado_max": 0.0006245000000000001
+     },
+     {
+      "nivel": 9,
+      "processos": 512,
+      "tam": 390,
+      "ocupado_med": 0.0009055000000000001,
+      "ocupado_max": 0.142126
+     }
+    ]
+   }
+  ],
+  "1": [
+   {
+    "P": 63,
+    "TP": {
+     "med": 0.206763,
+     "min": 0.184533,
+     "max": 0.239886,
+     "reps": 10
+    },
+    "T1d": {
+     "med": 1.059835,
+     "min": 1.056067,
+     "max": 1.076356,
+     "reps": 10
+    },
+    "S": 183.47325923883866,
+    "Sd": 5.125844566000687,
+    "E": 0.16018264268752147,
+    "delta": 6250,
+    "niveis": [
+     {
+      "nivel": 0,
+      "processos": 1,
+      "tam": 200000,
+      "ocupado_med": 0.0008784999999999999,
+      "ocupado_max": 0.0008784999999999999
+     },
+     {
+      "nivel": 1,
+      "processos": 2,
+      "tam": 100000,
+      "ocupado_med": 0.000408,
+      "ocupado_max": 0.00042199999999999996
+     },
+     {
+      "nivel": 2,
+      "processos": 4,
+      "tam": 50000,
+      "ocupado_med": 0.000244,
+      "ocupado_max": 0.0002825
+     },
+     {
+      "nivel": 3,
+      "processos": 8,
+      "tam": 25000,
+      "ocupado_med": 0.000127,
+      "ocupado_max": 0.000154
+     },
+     {
+      "nivel": 4,
+      "processos": 16,
+      "tam": 12500,
+      "ocupado_med": 6.5e-05,
+      "ocupado_max": 7.999999999999999e-05
+     },
+     {
+      "nivel": 5,
+      "processos": 32,
+      "tam": 6250,
+      "ocupado_med": 0.0950855,
+      "ocupado_max": 0.1548045
+     }
+    ]
+   },
+   {
+    "P": 127,
+    "TP": {
+     "med": 0.1582285,
+     "min": 0.144071,
+     "max": 0.172041,
+     "reps": 10
+    },
+    "T1d": {
+     "med": 0.5188575,
+     "min": 0.515394,
+     "max": 0.522605,
+     "reps": 10
+    },
+    "S": 239.75125530482816,
+    "Sd": 3.2791658898365337,
+    "E": 0.10247393405739168,
+    "delta": 3125,
+    "niveis": [
+     {
+      "nivel": 0,
+      "processos": 1,
+      "tam": 200000,
+      "ocupado_med": 0.000975,
+      "ocupado_max": 0.000975
+     },
+     {
+      "nivel": 1,
+      "processos": 2,
+      "tam": 100000,
+      "ocupado_med": 0.0004505,
+      "ocupado_max": 0.0004695
+     },
+     {
+      "nivel": 2,
+      "processos": 4,
+      "tam": 50000,
+      "ocupado_med": 0.000261,
+      "ocupado_max": 0.000289
+     },
+     {
+      "nivel": 3,
+      "processos": 8,
+      "tam": 25000,
+      "ocupado_med": 0.000134,
+      "ocupado_max": 0.00016
+     },
+     {
+      "nivel": 4,
+      "processos": 16,
+      "tam": 12500,
+      "ocupado_med": 6.75e-05,
+      "ocupado_max": 0.000101
+     },
+     {
+      "nivel": 5,
+      "processos": 32,
+      "tam": 6250,
+      "ocupado_med": 3.35e-05,
+      "ocupado_max": 5.25e-05
+     },
+     {
+      "nivel": 6,
+      "processos": 64,
+      "tam": 3125,
+      "ocupado_med": 0.0449585,
+      "ocupado_max": 0.0832595
+     }
+    ]
+   },
+   {
+    "P": 255,
+    "TP": {
+     "med": 0.140869,
+     "min": 0.126009,
+     "max": 0.154923,
+     "reps": 10
+    },
+    "T1d": {
+     "med": 0.2743605,
+     "min": 0.271287,
+     "max": 0.277102,
+     "reps": 10
+    },
+    "S": 269.2961652315272,
+    "Sd": 1.9476286478927232,
+    "E": 0.0608633952466476,
+    "delta": 1563,
+    "niveis": [
+     {
+      "nivel": 0,
+      "processos": 1,
+      "tam": 200000,
+      "ocupado_med": 0.0011305,
+      "ocupado_max": 0.0011305
+     },
+     {
+      "nivel": 1,
+      "processos": 2,
+      "tam": 100000,
+      "ocupado_med": 0.0005505,
+      "ocupado_max": 0.0005629999999999999
+     },
+     {
+      "nivel": 2,
+      "processos": 4,
+      "tam": 50000,
+      "ocupado_med": 0.0002925,
+      "ocupado_max": 0.000342
+     },
+     {
+      "nivel": 3,
+      "processos": 8,
+      "tam": 25000,
+      "ocupado_med": 0.0001675,
+      "ocupado_max": 0.000299
+     },
+     {
+      "nivel": 4,
+      "processos": 16,
+      "tam": 12500,
+      "ocupado_med": 7.950000000000001e-05,
+      "ocupado_max": 0.000169
+     },
+     {
+      "nivel": 5,
+      "processos": 32,
+      "tam": 6250,
+      "ocupado_med": 3.8e-05,
+      "ocupado_max": 0.00010899999999999999
+     },
+     {
+      "nivel": 6,
+      "processos": 64,
+      "tam": 3125,
+      "ocupado_med": 1.75e-05,
+      "ocupado_max": 8.549999999999999e-05
+     },
+     {
+      "nivel": 7,
+      "processos": 128,
+      "tam": 1562,
+      "ocupado_med": 0.006892499999999999,
+      "ocupado_max": 0.036479
+     }
+    ]
+   },
+   {
+    "P": 511,
+    "TP": {
+     "med": 0.2183585,
+     "min": 0.180384,
+     "max": 0.301096,
+     "reps": 10
+    },
+    "T1d": {
+     "med": 0.14393899999999998,
+     "min": 0.142223,
+     "max": 0.147023,
+     "reps": 10
+    },
+    "S": 173.730271548852,
+    "Sd": 0.6591866128408098,
+    "E": 0.020599581651275307,
+    "delta": 782,
+    "niveis": [
+     {
+      "nivel": 0,
+      "processos": 1,
+      "tam": 200000,
+      "ocupado_med": 0.0011740000000000001,
+      "ocupado_max": 0.0011740000000000001
+     },
+     {
+      "nivel": 1,
+      "processos": 2,
+      "tam": 100000,
+      "ocupado_med": 0.0005675000000000001,
+      "ocupado_max": 0.000577
+     },
+     {
+      "nivel": 2,
+      "processos": 4,
+      "tam": 50000,
+      "ocupado_med": 0.0003015,
+      "ocupado_max": 0.000324
+     },
+     {
+      "nivel": 3,
+      "processos": 8,
+      "tam": 25000,
+      "ocupado_med": 0.00015549999999999999,
+      "ocupado_max": 0.0001915
+     },
+     {
+      "nivel": 4,
+      "processos": 16,
+      "tam": 12500,
+      "ocupado_med": 8.25e-05,
+      "ocupado_max": 0.00011750000000000001
+     },
+     {
+      "nivel": 5,
+      "processos": 32,
+      "tam": 6250,
+      "ocupado_med": 4.1e-05,
+      "ocupado_max": 7.649999999999999e-05
+     },
+     {
+      "nivel": 6,
+      "processos": 64,
+      "tam": 3125,
+      "ocupado_med": 1.8500000000000002e-05,
+      "ocupado_max": 4.35e-05
+     },
+     {
+      "nivel": 7,
+      "processos": 128,
+      "tam": 1562,
+      "ocupado_med": 8e-06,
+      "ocupado_max": 8.25e-05
+     },
+     {
+      "nivel": 8,
+      "processos": 256,
+      "tam": 781,
+      "ocupado_med": 0.000995,
+      "ocupado_max": 0.01313
+     }
+    ]
+   },
+   {
+    "P": 1023,
+    "TP": {
+     "med": 0.508331,
+     "min": 0.462892,
+     "max": 0.521161,
+     "reps": 10
+    },
+    "T1d": {
+     "med": 0.077239,
+     "min": 0.072245,
+     "max": 0.078532,
+     "reps": 10
+    },
+    "S": 74.62751927385897,
+    "Sd": 0.15194627122878598,
+    "E": 0.004748320975899562,
+    "delta": 391,
+    "niveis": [
+     {
+      "nivel": 0,
+      "processos": 1,
+      "tam": 200000,
+      "ocupado_med": 0.0012195,
+      "ocupado_max": 0.0012195
+     },
+     {
+      "nivel": 1,
+      "processos": 2,
+      "tam": 100000,
+      "ocupado_med": 0.000582,
+      "ocupado_max": 0.0006050000000000001
+     },
+     {
+      "nivel": 2,
+      "processos": 4,
+      "tam": 50000,
+      "ocupado_med": 0.0003015,
+      "ocupado_max": 0.00033
+     },
+     {
+      "nivel": 3,
+      "processos": 8,
+      "tam": 25000,
+      "ocupado_med": 0.000156,
+      "ocupado_max": 0.000193
+     },
+     {
+      "nivel": 4,
+      "processos": 16,
+      "tam": 12500,
+      "ocupado_med": 8.400000000000001e-05,
+      "ocupado_max": 0.0001205
+     },
+     {
+      "nivel": 5,
+      "processos": 32,
+      "tam": 6250,
+      "ocupado_med": 3.9e-05,
+      "ocupado_max": 6.05e-05
+     },
+     {
+      "nivel": 6,
+      "processos": 64,
+      "tam": 3125,
+      "ocupado_med": 1.8e-05,
+      "ocupado_max": 4.35e-05
+     },
+     {
+      "nivel": 7,
+      "processos": 128,
+      "tam": 1562,
+      "ocupado_med": 6e-06,
+      "ocupado_max": 2.8e-05
+     },
+     {
+      "nivel": 8,
+      "processos": 256,
+      "tam": 781,
+      "ocupado_med": 3e-06,
+      "ocupado_max": 2.7e-05
+     },
+     {
+      "nivel": 9,
+      "processos": 512,
+      "tam": 390,
+      "ocupado_med": 0.000233,
+      "ocupado_max": 0.005922500000000001
+     }
+    ]
+   }
+  ]
+ }
+}
