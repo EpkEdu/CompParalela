@@ -1,0 +1,38 @@
+### job=48702 nos=atlantica03 data=2026-11-30T02:20:22-03:00
+### N=2048 WMAX=9 SEED=12345 NREP=10 PROCS='1 2 4 8 16 32 64'
+### gcc (Ubuntu 9.4.0-1ubuntu1~20.04.1) 9.4.0 | CFLAGS ?= $(OPT) -Wall -Wextra -std=gnu11
+### CPU(s):                          16
+### Thread(s) per core:              2
+### Core(s) per socket:              4
+### Socket(s):                       2
+### Model name:                      Intel(R) Xeon(R) CPU           E5520  @ 2.27GHz
+### serial rep=1
+TIME impl=serial total=38.184586 setup=0.085909 loop=38.081873 final=0.016804
+RESULT impl=serial R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### serial rep=2
+TIME impl=serial total=38.138915 setup=0.085964 loop=38.036166 final=0.016784
+RESULT impl=serial R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### serial rep=3
+TIME impl=serial total=38.120927 setup=0.085715 loop=38.018457 final=0.016755
+RESULT impl=serial R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### serial rep=4
+TIME impl=serial total=38.129918 setup=0.085244 loop=38.027920 final=0.016755
+RESULT impl=serial R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### serial rep=5
+TIME impl=serial total=38.142736 setup=0.085650 loop=38.040317 final=0.016769
+RESULT impl=serial R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### serial rep=6
+TIME impl=serial total=38.118234 setup=0.086336 loop=38.015143 final=0.016754
+RESULT impl=serial R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### serial rep=7
+TIME impl=serial total=38.132287 setup=0.085591 loop=38.029947 final=0.016748
+RESULT impl=serial R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### serial rep=8
+TIME impl=serial total=38.119641 setup=0.087490 loop=38.015393 final=0.016759
+RESULT impl=serial R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### serial rep=9
+TIME impl=serial total=38.126788 setup=0.085765 loop=38.024266 final=0.016756
+RESULT impl=serial R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### serial rep=10
+TIME impl=serial total=38.140779 setup=0.085811 loop=38.038198 final=0.016770
+RESULT impl=serial R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651

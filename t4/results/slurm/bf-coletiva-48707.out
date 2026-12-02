@@ -1,0 +1,552 @@
+### job=48707 nos=atlantica[01,03,05-06] data=2026-11-30T03:33:00-03:00
+### N=2048 WMAX=9 SEED=12345 NREP=10 PROCS='1 2 4 8 16 32 64'
+### gcc (Ubuntu 9.4.0-1ubuntu1~20.04.1) 9.4.0 | CFLAGS ?= $(OPT) -Wall -Wextra -std=gnu11
+### CPU(s):                          16
+### Thread(s) per core:              2
+### Core(s) per socket:              4
+### Socket(s):                       2
+### Model name:                      Intel(R) Xeon(R) CPU           E5520  @ 2.27GHz
+### coletiva P=2 c=allreduce rep=1
+HOSTS P=2 nos=1 rank0=atlantica03
+TIME impl=mpi P=2 total=27.876050
+PHASES P=2 coll=allreduce setup=0.044011 comp_mean=19.320884 comp_min=18.588943 comp_max=20.052826 ver_mean=8.341241 ver_min=7.608715 ver_max=9.073767 exch_mean=0.159254 exch_min=0.159151 exch_max=0.159357 final=0.010241
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=2 c=allreduce rep=2
+HOSTS P=2 nos=1 rank0=atlantica03
+TIME impl=mpi P=2 total=27.862901
+PHASES P=2 coll=allreduce setup=0.043695 comp_mean=19.294442 comp_min=18.577387 comp_max=20.011497 ver_mean=8.349774 ver_min=7.632426 ver_max=9.067123 exch_mean=0.164375 exch_min=0.164338 exch_max=0.164411 final=0.010189
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=2 c=allreduce rep=3
+HOSTS P=2 nos=1 rank0=atlantica03
+TIME impl=mpi P=2 total=27.880369
+PHASES P=2 coll=allreduce setup=0.043956 comp_mean=19.327449 comp_min=18.603498 comp_max=20.051401 ver_mean=8.338898 ver_min=7.614408 ver_max=9.063388 exch_mean=0.159652 exch_min=0.159326 exch_max=0.159978 final=0.010078
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=2 c=allreduce rep=4
+HOSTS P=2 nos=1 rank0=atlantica03
+TIME impl=mpi P=2 total=27.843956
+PHASES P=2 coll=allreduce setup=0.043584 comp_mean=19.290176 comp_min=18.563215 comp_max=20.017137 ver_mean=8.339720 ver_min=7.612654 ver_max=9.066786 exch_mean=0.159849 exch_min=0.159804 exch_max=0.159895 final=0.010225
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=2 c=allreduce rep=5
+HOSTS P=2 nos=1 rank0=atlantica03
+TIME impl=mpi P=2 total=27.992224
+PHASES P=2 coll=allreduce setup=0.044347 comp_mean=19.392434 comp_min=18.686443 comp_max=20.098426 ver_mean=8.385789 ver_min=7.678652 ver_max=9.092926 exch_mean=0.158968 exch_min=0.158728 exch_max=0.159208 final=0.010319
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=2 c=allreduce rep=6
+HOSTS P=2 nos=1 rank0=atlantica03
+TIME impl=mpi P=2 total=27.885837
+PHASES P=2 coll=allreduce setup=0.044045 comp_mean=19.332204 comp_min=18.701744 comp_max=19.962664 ver_mean=8.341845 ver_min=7.710254 ver_max=8.973436 exch_mean=0.157117 exch_min=0.156561 exch_max=0.157674 final=0.010255
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=2 c=allreduce rep=7
+HOSTS P=2 nos=1 rank0=atlantica03
+TIME impl=mpi P=2 total=27.812334
+PHASES P=2 coll=allreduce setup=0.043647 comp_mean=19.265562 comp_min=18.548176 comp_max=19.982948 ver_mean=8.333090 ver_min=7.615384 ver_max=9.050796 exch_mean=0.159381 exch_min=0.159276 exch_max=0.159486 final=0.010178
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=2 c=allreduce rep=8
+HOSTS P=2 nos=1 rank0=atlantica03
+TIME impl=mpi P=2 total=27.979576
+PHASES P=2 coll=allreduce setup=0.044161 comp_mean=19.386195 comp_min=18.638092 comp_max=20.134297 ver_mean=8.379503 ver_min=7.630711 ver_max=9.128296 exch_mean=0.159017 exch_min=0.158493 exch_max=0.159541 final=0.010339
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=2 c=allreduce rep=9
+HOSTS P=2 nos=1 rank0=atlantica03
+TIME impl=mpi P=2 total=27.918773
+PHASES P=2 coll=allreduce setup=0.044068 comp_mean=19.333474 comp_min=18.573949 comp_max=20.093000 ver_mean=8.371796 ver_min=7.611512 ver_max=9.132080 exch_mean=0.158939 exch_min=0.158550 exch_max=0.159328 final=0.010144
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=2 c=allreduce rep=10
+HOSTS P=2 nos=1 rank0=atlantica03
+TIME impl=mpi P=2 total=27.947518
+PHASES P=2 coll=allreduce setup=0.043844 comp_mean=19.347215 comp_min=18.594946 comp_max=20.099484 ver_mean=8.383214 ver_min=7.630877 ver_max=9.135551 exch_mean=0.162368 exch_min=0.162266 exch_max=0.162471 final=0.010469
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=2 c=bcast rep=1
+HOSTS P=2 nos=1 rank0=atlantica03
+TIME impl=mpi P=2 total=27.959439
+PHASES P=2 coll=bcast setup=0.044319 comp_mean=19.371234 comp_min=18.692368 comp_max=20.050100 ver_mean=8.381856 ver_min=7.709238 ver_max=9.054475 exch_mean=0.151422 exch_min=0.144366 exch_max=0.158478 final=0.010196
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=2 c=bcast rep=2
+HOSTS P=2 nos=1 rank0=atlantica03
+TIME impl=mpi P=2 total=27.824270
+PHASES P=2 coll=bcast setup=0.043682 comp_mean=19.264064 comp_min=18.514882 comp_max=20.013246 ver_mean=8.352933 ver_min=7.611874 ver_max=9.093991 exch_mean=0.153171 exch_min=0.144946 exch_max=0.161396 final=0.010034
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=2 c=bcast rep=3
+HOSTS P=2 nos=1 rank0=atlantica03
+TIME impl=mpi P=2 total=27.862023
+PHASES P=2 coll=bcast setup=0.043932 comp_mean=19.297917 comp_min=18.582459 comp_max=20.013376 ver_mean=8.356338 ver_min=7.648711 ver_max=9.063966 exch_mean=0.153389 exch_min=0.145396 exch_max=0.161382 final=0.010081
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=2 c=bcast rep=4
+HOSTS P=2 nos=1 rank0=atlantica03
+TIME impl=mpi P=2 total=28.043223
+PHASES P=2 coll=bcast setup=0.044433 comp_mean=19.440128 comp_min=18.777671 comp_max=20.102586 ver_mean=8.399427 ver_min=7.742527 ver_max=9.056326 exch_mean=0.148686 exch_min=0.142182 exch_max=0.155189 final=0.010183
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=2 c=bcast rep=5
+HOSTS P=2 nos=1 rank0=atlantica03
+TIME impl=mpi P=2 total=27.827378
+PHASES P=2 coll=bcast setup=0.043749 comp_mean=19.267546 comp_min=18.531952 comp_max=20.003141 ver_mean=8.348859 ver_min=7.620970 ver_max=9.076748 exch_mean=0.156718 exch_min=0.148592 exch_max=0.164843 final=0.010113
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=2 c=bcast rep=6
+HOSTS P=2 nos=1 rank0=atlantica03
+TIME impl=mpi P=2 total=28.095908
+PHASES P=2 coll=bcast setup=0.044839 comp_mean=19.433481 comp_min=18.560638 comp_max=20.306324 ver_mean=8.452261 ver_min=7.585728 ver_max=9.318794 exch_mean=0.154783 exch_min=0.147934 exch_max=0.161633 final=0.010185
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=2 c=bcast rep=7
+HOSTS P=2 nos=1 rank0=atlantica03
+TIME impl=mpi P=2 total=27.883096
+PHASES P=2 coll=bcast setup=0.044728 comp_mean=19.302655 comp_min=18.561712 comp_max=20.043598 ver_mean=8.371149 ver_min=7.637853 ver_max=9.104446 exch_mean=0.153914 exch_min=0.146100 exch_max=0.161728 final=0.010237
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=2 c=bcast rep=8
+HOSTS P=2 nos=1 rank0=atlantica03
+TIME impl=mpi P=2 total=28.099517
+PHASES P=2 coll=bcast setup=0.044236 comp_mean=19.465432 comp_min=18.704388 comp_max=20.226476 ver_mean=8.427390 ver_min=7.673744 ver_max=9.181035 exch_mean=0.151659 exch_min=0.144048 exch_max=0.159270 final=0.010305
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=2 c=bcast rep=9
+HOSTS P=2 nos=1 rank0=atlantica03
+TIME impl=mpi P=2 total=27.985390
+PHASES P=2 coll=bcast setup=0.043960 comp_mean=19.383486 comp_min=18.645763 comp_max=20.121209 ver_mean=8.396182 ver_min=7.665758 ver_max=9.126607 exch_mean=0.151245 exch_min=0.143505 exch_max=0.158985 final=0.010105
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=2 c=bcast rep=10
+HOSTS P=2 nos=1 rank0=atlantica03
+TIME impl=mpi P=2 total=27.973208
+PHASES P=2 coll=bcast setup=0.043835 comp_mean=19.369770 comp_min=18.612118 comp_max=20.127422 ver_mean=8.395573 ver_min=7.645090 ver_max=9.146057 exch_mean=0.153471 exch_min=0.146051 exch_max=0.160892 final=0.010234
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=8 c=allreduce rep=1
+HOSTS P=8 nos=1 rank0=atlantica03
+TIME impl=mpi P=8 total=13.811239
+PHASES P=8 coll=allreduce setup=0.011764 comp_mean=7.892685 comp_min=7.387445 comp_max=8.715784 ver_mean=5.742390 ver_min=4.939049 ver_max=6.277493 exch_mean=0.161250 exch_min=0.131353 exch_max=0.196849 final=0.002763
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=8 c=allreduce rep=2
+HOSTS P=8 nos=1 rank0=atlantica03
+TIME impl=mpi P=8 total=13.836116
+PHASES P=8 coll=allreduce setup=0.011768 comp_mean=7.915600 comp_min=7.419117 comp_max=8.695501 ver_mean=5.742613 ver_min=4.982754 ver_max=6.269771 exch_mean=0.163062 exch_min=0.132379 exch_max=0.200436 final=0.002704
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=8 c=allreduce rep=3
+HOSTS P=8 nos=1 rank0=atlantica03
+TIME impl=mpi P=8 total=13.823981
+PHASES P=8 coll=allreduce setup=0.011743 comp_mean=7.903825 comp_min=7.406836 comp_max=8.715384 ver_mean=5.743174 ver_min=4.949407 ver_max=6.273801 exch_mean=0.162056 exch_min=0.128353 exch_max=0.201311 final=0.002820
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=8 c=allreduce rep=4
+HOSTS P=8 nos=1 rank0=atlantica03
+TIME impl=mpi P=8 total=13.784523
+PHASES P=8 coll=allreduce setup=0.011763 comp_mean=7.884787 comp_min=7.394478 comp_max=8.700160 ver_mean=5.717182 ver_min=4.923157 ver_max=6.240182 exch_mean=0.167441 exch_min=0.134612 exch_max=0.207902 final=0.002982
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=8 c=allreduce rep=5
+HOSTS P=8 nos=1 rank0=atlantica03
+TIME impl=mpi P=8 total=13.773822
+PHASES P=8 coll=allreduce setup=0.011731 comp_mean=7.880449 comp_min=7.386782 comp_max=8.693273 ver_mean=5.714365 ver_min=4.922972 ver_max=6.242918 exch_mean=0.164000 exch_min=0.129029 exch_max=0.206468 final=0.002925
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=8 c=allreduce rep=6
+HOSTS P=8 nos=1 rank0=atlantica03
+TIME impl=mpi P=8 total=13.743307
+PHASES P=8 coll=allreduce setup=0.011728 comp_mean=7.867144 comp_min=7.361345 comp_max=8.674552 ver_mean=5.694829 ver_min=4.908807 ver_max=6.233236 exch_mean=0.166402 exch_min=0.133785 exch_max=0.207406 final=0.002833
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=8 c=allreduce rep=7
+HOSTS P=8 nos=1 rank0=atlantica03
+TIME impl=mpi P=8 total=13.811041
+PHASES P=8 coll=allreduce setup=0.011766 comp_mean=7.903569 comp_min=7.431008 comp_max=8.703032 ver_mean=5.730030 ver_min=4.953658 ver_max=6.231301 exch_mean=0.162392 exch_min=0.133625 exch_max=0.201182 final=0.002908
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=8 c=allreduce rep=8
+HOSTS P=8 nos=1 rank0=atlantica03
+TIME impl=mpi P=8 total=13.777320
+PHASES P=8 coll=allreduce setup=0.011748 comp_mean=7.883861 comp_min=7.381149 comp_max=8.660290 ver_mean=5.714119 ver_min=4.958146 ver_max=6.253381 exch_mean=0.163656 exch_min=0.127130 exch_max=0.205517 final=0.003561
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=8 c=allreduce rep=9
+HOSTS P=8 nos=1 rank0=atlantica03
+TIME impl=mpi P=8 total=13.809436
+PHASES P=8 coll=allreduce setup=0.011705 comp_mean=7.895290 comp_min=7.386630 comp_max=8.702247 ver_mean=5.734207 ver_min=4.953922 ver_max=6.268413 exch_mean=0.164244 exch_min=0.137587 exch_max=0.201020 final=0.003585
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=8 c=allreduce rep=10
+HOSTS P=8 nos=1 rank0=atlantica03
+TIME impl=mpi P=8 total=13.812814
+PHASES P=8 coll=allreduce setup=0.011753 comp_mean=7.906757 comp_min=7.428303 comp_max=8.681113 ver_mean=5.726952 ver_min=4.979659 ver_max=6.233910 exch_mean=0.164097 exch_min=0.135577 exch_max=0.206072 final=0.002873
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=8 c=bcast rep=1
+HOSTS P=8 nos=1 rank0=atlantica03
+TIME impl=mpi P=8 total=13.833142
+PHASES P=8 coll=bcast setup=0.011750 comp_mean=7.887342 comp_min=7.375775 comp_max=8.722144 ver_mean=5.768366 ver_min=4.956840 ver_max=6.294089 exch_mean=0.162550 exch_min=0.139247 exch_max=0.195909 final=0.002755
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=8 c=bcast rep=2
+HOSTS P=8 nos=1 rank0=atlantica03
+TIME impl=mpi P=8 total=13.900895
+PHASES P=8 coll=bcast setup=0.011740 comp_mean=7.919150 comp_min=7.455828 comp_max=8.737271 ver_mean=5.804952 ver_min=5.008948 ver_max=6.277986 exch_mean=0.161869 exch_min=0.139631 exch_max=0.194774 final=0.002813
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=8 c=bcast rep=3
+HOSTS P=8 nos=1 rank0=atlantica03
+TIME impl=mpi P=8 total=13.838431
+PHASES P=8 coll=bcast setup=0.011776 comp_mean=7.878503 comp_min=7.368653 comp_max=8.738690 ver_mean=5.781554 ver_min=4.947229 ver_max=6.303572 exch_mean=0.163516 exch_min=0.137639 exch_max=0.198692 final=0.002723
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=8 c=bcast rep=4
+HOSTS P=8 nos=1 rank0=atlantica03
+TIME impl=mpi P=8 total=13.839026
+PHASES P=8 coll=bcast setup=0.011728 comp_mean=7.893864 comp_min=7.412317 comp_max=8.692493 ver_mean=5.770233 ver_min=4.989057 ver_max=6.262572 exch_mean=0.160052 exch_min=0.137123 exch_max=0.190574 final=0.002773
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=8 c=bcast rep=5
+HOSTS P=8 nos=1 rank0=atlantica03
+TIME impl=mpi P=8 total=13.842815
+PHASES P=8 coll=bcast setup=0.011733 comp_mean=7.896099 comp_min=7.368981 comp_max=8.717455 ver_mean=5.770139 ver_min=4.971243 ver_max=6.312095 exch_mean=0.161613 exch_min=0.139067 exch_max=0.195703 final=0.002849
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=8 c=bcast rep=6
+HOSTS P=8 nos=1 rank0=atlantica03
+TIME impl=mpi P=8 total=13.884874
+PHASES P=8 coll=bcast setup=0.011755 comp_mean=7.911921 comp_min=7.427494 comp_max=8.742323 ver_mean=5.797183 ver_min=4.989701 ver_max=6.291783 exch_mean=0.160888 exch_min=0.137913 exch_max=0.193920 final=0.002743
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=8 c=bcast rep=7
+HOSTS P=8 nos=1 rank0=atlantica03
+TIME impl=mpi P=8 total=13.814560
+PHASES P=8 coll=bcast setup=0.011738 comp_mean=7.880869 comp_min=7.379730 comp_max=8.689204 ver_mean=5.757999 ver_min=4.970927 ver_max=6.272467 exch_mean=0.160774 exch_min=0.139462 exch_max=0.196115 final=0.002789
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=8 c=bcast rep=8
+HOSTS P=8 nos=1 rank0=atlantica03
+TIME impl=mpi P=8 total=13.833737
+PHASES P=8 coll=bcast setup=0.011760 comp_mean=7.886585 comp_min=7.384934 comp_max=8.720927 ver_mean=5.772972 ver_min=4.960862 ver_max=6.281666 exch_mean=0.159277 exch_min=0.137069 exch_max=0.189683 final=0.002772
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=8 c=bcast rep=9
+HOSTS P=8 nos=1 rank0=atlantica03
+TIME impl=mpi P=8 total=13.804638
+PHASES P=8 coll=bcast setup=0.011768 comp_mean=7.871365 comp_min=7.360451 comp_max=8.708401 ver_mean=5.756914 ver_min=4.944804 ver_max=6.278952 exch_mean=0.161381 exch_min=0.136400 exch_max=0.194643 final=0.002827
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=8 c=bcast rep=10
+HOSTS P=8 nos=1 rank0=atlantica03
+TIME impl=mpi P=8 total=13.812537
+PHASES P=8 coll=bcast setup=0.011718 comp_mean=7.880968 comp_min=7.359766 comp_max=8.730789 ver_mean=5.755175 ver_min=4.930555 ver_max=6.285702 exch_mean=0.161473 exch_min=0.136167 exch_max=0.195075 final=0.002828
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=16 c=allreduce rep=1
+HOSTS P=16 nos=2 rank0=atlantica03
+TIME impl=mpi P=16 total=6.688799
+PHASES P=16 coll=allreduce setup=0.005784 comp_mean=3.125123 comp_min=2.869112 comp_max=3.583842 ver_mean=3.230271 ver_min=2.444979 ver_max=3.591512 exch_mean=0.316234 exch_min=0.161887 exch_max=1.365632 final=0.002842
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=16 c=allreduce rep=2
+HOSTS P=16 nos=2 rank0=atlantica03
+TIME impl=mpi P=16 total=6.742099
+PHASES P=16 coll=allreduce setup=0.005797 comp_mean=3.148325 comp_min=2.868200 comp_max=3.590101 ver_mean=3.243836 ver_min=2.423928 ver_max=3.628434 exch_mean=0.332773 exch_min=0.169224 exch_max=1.441045 final=0.002742
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=16 c=allreduce rep=3
+HOSTS P=16 nos=2 rank0=atlantica03
+TIME impl=mpi P=16 total=6.721950
+PHASES P=16 coll=allreduce setup=0.005769 comp_mean=3.155062 comp_min=2.934898 comp_max=3.553311 ver_mean=3.237194 ver_min=2.461600 ver_max=3.571159 exch_mean=0.312747 exch_min=0.160142 exch_max=1.316698 final=0.002619
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=16 c=allreduce rep=4
+HOSTS P=16 nos=2 rank0=atlantica03
+TIME impl=mpi P=16 total=6.730504
+PHASES P=16 coll=allreduce setup=0.005784 comp_mean=3.133610 comp_min=2.838380 comp_max=3.590279 ver_mean=3.248128 ver_min=2.436621 ver_max=3.672669 exch_mean=0.330651 exch_min=0.168043 exch_max=1.445566 final=0.003755
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=16 c=allreduce rep=5
+HOSTS P=16 nos=2 rank0=atlantica03
+TIME impl=mpi P=16 total=6.739879
+PHASES P=16 coll=allreduce setup=0.005791 comp_mean=3.123126 comp_min=2.946541 comp_max=3.525604 ver_mean=3.275168 ver_min=2.364048 ver_max=3.552923 exch_mean=0.324302 exch_min=0.161280 exch_max=1.420056 final=0.002949
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=16 c=allreduce rep=6
+HOSTS P=16 nos=2 rank0=atlantica03
+TIME impl=mpi P=16 total=6.688248
+PHASES P=16 coll=allreduce setup=0.005775 comp_mean=3.135625 comp_min=2.875344 comp_max=3.635445 ver_mean=3.219544 ver_min=2.454924 ver_max=3.608523 exch_mean=0.316093 exch_min=0.159396 exch_max=1.349127 final=0.002591
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=16 c=allreduce rep=7
+HOSTS P=16 nos=2 rank0=atlantica03
+TIME impl=mpi P=16 total=6.703846
+PHASES P=16 coll=allreduce setup=0.005777 comp_mean=3.157291 comp_min=2.929941 comp_max=3.612474 ver_mean=3.218602 ver_min=2.443736 ver_max=3.517683 exch_mean=0.310792 exch_min=0.167527 exch_max=1.321120 final=0.002847
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=16 c=allreduce rep=8
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1317 [pmixp_coll_tree_reset_if_to] mpi/pmix: ERROR: 0x1461a4031be0: collective timeout seq=0
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll.c:281 [pmixp_coll_log] mpi/pmix: ERROR: Dumping collective state
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1333 [pmixp_coll_tree_log] mpi/pmix: ERROR: 0x1461a4031be0: COLL_FENCE_TREE state seq=0 contribs: loc=1/prnt=0/child=0
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1338 [pmixp_coll_tree_log] mpi/pmix: ERROR: my peerid: 0:atlantica01
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1341 [pmixp_coll_tree_log] mpi/pmix: ERROR: root host: 0:atlantica01
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1355 [pmixp_coll_tree_log] mpi/pmix: ERROR: child contribs [1]:
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1381 [pmixp_coll_tree_log] mpi/pmix: ERROR: 	 done contrib: -
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1383 [pmixp_coll_tree_log] mpi/pmix: ERROR: 	 wait contrib: atlantica05
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1388 [pmixp_coll_tree_log] mpi/pmix: ERROR: status: coll=COLL_COLLECT upfw=COLL_SND_NONE dfwd=COLL_SND_NONE
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1392 [pmixp_coll_tree_log] mpi/pmix: ERROR: dfwd status: dfwd_cb_cnt=0, dfwd_cb_wait=0
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1394 [pmixp_coll_tree_log] mpi/pmix: ERROR: bufs (offset/size): upfw 86/16415, dfwd 67/16415
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1317 [pmixp_coll_tree_reset_if_to] mpi/pmix: ERROR: 0x14e08802a620: collective timeout seq=0
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll.c:281 [pmixp_coll_log] mpi/pmix: ERROR: Dumping collective state
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1333 [pmixp_coll_tree_log] mpi/pmix: ERROR: 0x14e08802a620: COLL_FENCE_TREE state seq=0 contribs: loc=1/prnt=0/child=0
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1338 [pmixp_coll_tree_log] mpi/pmix: ERROR: my peerid: 1:atlantica03
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1341 [pmixp_coll_tree_log] mpi/pmix: ERROR: root host: 1:atlantica03
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1344 [pmixp_coll_tree_log] mpi/pmix: ERROR: prnt host: 1:atlantica03
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1346 [pmixp_coll_tree_log] mpi/pmix: ERROR: prnt contrib:
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1347 [pmixp_coll_tree_log] mpi/pmix: ERROR: 	 [1:atlantica03] false
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1388 [pmixp_coll_tree_log] mpi/pmix: ERROR: status: coll=COLL_UPFWD upfw=COLL_SND_ACTIVE dfwd=COLL_SND_NONE
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1392 [pmixp_coll_tree_log] mpi/pmix: ERROR: dfwd status: dfwd_cb_cnt=0, dfwd_cb_wait=0
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1394 [pmixp_coll_tree_log] mpi/pmix: ERROR: bufs (offset/size): upfw 86/16415, dfwd 67/16415
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1317 [pmixp_coll_tree_reset_if_to] mpi/pmix: ERROR: 0x1461a4031be0: collective timeout seq=1
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll.c:281 [pmixp_coll_log] mpi/pmix: ERROR: Dumping collective state
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1333 [pmixp_coll_tree_log] mpi/pmix: ERROR: 0x1461a4031be0: COLL_FENCE_TREE state seq=1 contribs: loc=1/prnt=0/child=0
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1338 [pmixp_coll_tree_log] mpi/pmix: ERROR: my peerid: 0:atlantica01
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1341 [pmixp_coll_tree_log] mpi/pmix: ERROR: root host: 0:atlantica01
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1355 [pmixp_coll_tree_log] mpi/pmix: ERROR: child contribs [1]:
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1381 [pmixp_coll_tree_log] mpi/pmix: ERROR: 	 done contrib: -
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1383 [pmixp_coll_tree_log] mpi/pmix: ERROR: 	 wait contrib: atlantica05
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1388 [pmixp_coll_tree_log] mpi/pmix: ERROR: status: coll=COLL_COLLECT upfw=COLL_SND_NONE dfwd=COLL_SND_NONE
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1392 [pmixp_coll_tree_log] mpi/pmix: ERROR: dfwd status: dfwd_cb_cnt=0, dfwd_cb_wait=0
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1394 [pmixp_coll_tree_log] mpi/pmix: ERROR: bufs (offset/size): upfw 86/16415, dfwd 67/16415
+HOSTS P=16 nos=2 rank0=atlantica03
+TIME impl=mpi P=16 total=6.690738
+PHASES P=16 coll=allreduce setup=0.005721 comp_mean=3.121331 comp_min=2.867433 comp_max=3.571873 ver_mean=3.232757 ver_min=2.431693 ver_max=3.620007 exch_mean=0.320085 exch_min=0.160148 exch_max=1.383025 final=0.002364
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1317 [pmixp_coll_tree_reset_if_to] mpi/pmix: ERROR: 0x14e08802a620: collective timeout seq=1
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll.c:281 [pmixp_coll_log] mpi/pmix: ERROR: Dumping collective state
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1333 [pmixp_coll_tree_log] mpi/pmix: ERROR: 0x14e08802a620: COLL_FENCE_TREE state seq=1 contribs: loc=1/prnt=0/child=0
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1338 [pmixp_coll_tree_log] mpi/pmix: ERROR: my peerid: 1:atlantica03
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1341 [pmixp_coll_tree_log] mpi/pmix: ERROR: root host: 1:atlantica03
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1344 [pmixp_coll_tree_log] mpi/pmix: ERROR: prnt host: 1:atlantica03
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1346 [pmixp_coll_tree_log] mpi/pmix: ERROR: prnt contrib:
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1347 [pmixp_coll_tree_log] mpi/pmix: ERROR: 	 [1:atlantica03] false
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1388 [pmixp_coll_tree_log] mpi/pmix: ERROR: status: coll=COLL_UPFWD upfw=COLL_SND_ACTIVE dfwd=COLL_SND_NONE
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1392 [pmixp_coll_tree_log] mpi/pmix: ERROR: dfwd status: dfwd_cb_cnt=0, dfwd_cb_wait=0
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1394 [pmixp_coll_tree_log] mpi/pmix: ERROR: bufs (offset/size): upfw 86/16415, dfwd 67/16415
+### coletiva P=16 c=allreduce rep=9
+HOSTS P=16 nos=2 rank0=atlantica03
+TIME impl=mpi P=16 total=6.696121
+PHASES P=16 coll=allreduce setup=0.005779 comp_mean=3.139974 comp_min=2.880414 comp_max=3.573125 ver_mean=3.225480 ver_min=2.469246 ver_max=3.592172 exch_mean=0.313671 exch_min=0.156057 exch_max=1.337755 final=0.002563
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=16 c=allreduce rep=10
+HOSTS P=16 nos=2 rank0=atlantica03
+TIME impl=mpi P=16 total=6.766850
+PHASES P=16 coll=allreduce setup=0.005793 comp_mean=3.164232 comp_min=2.912557 comp_max=3.617240 ver_mean=3.263163 ver_min=2.509861 ver_max=3.640756 exch_mean=0.322436 exch_min=0.169986 exch_max=1.335605 final=0.002503
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=16 c=bcast rep=1
+HOSTS P=16 nos=2 rank0=atlantica03
+TIME impl=mpi P=16 total=8.197199
+PHASES P=16 coll=bcast setup=0.005766 comp_mean=3.230067 comp_min=2.974707 comp_max=3.679866 ver_mean=4.538967 ver_min=3.844904 ver_max=4.965618 exch_mean=0.412376 exch_min=0.195922 exch_max=1.370104 final=0.001403
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=16 c=bcast rep=2
+HOSTS P=16 nos=2 rank0=atlantica03
+TIME impl=mpi P=16 total=8.154715
+PHASES P=16 coll=bcast setup=0.005780 comp_mean=3.206547 comp_min=2.924372 comp_max=3.728969 ver_mean=4.517145 ver_min=3.821482 ver_max=4.963711 exch_mean=0.415157 exch_min=0.190829 exch_max=1.401287 final=0.001385
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=16 c=bcast rep=3
+HOSTS P=16 nos=2 rank0=atlantica03
+TIME impl=mpi P=16 total=8.218906
+PHASES P=16 coll=bcast setup=0.005786 comp_mean=3.205574 comp_min=2.951693 comp_max=3.702445 ver_mean=4.570672 ver_min=3.801003 ver_max=5.016954 exch_mean=0.426913 exch_min=0.189888 exch_max=1.458647 final=0.001403
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=16 c=bcast rep=4
+HOSTS P=16 nos=2 rank0=atlantica03
+TIME impl=mpi P=16 total=8.200184
+PHASES P=16 coll=bcast setup=0.005763 comp_mean=3.221976 comp_min=2.985311 comp_max=3.684756 ver_mean=4.538246 ver_min=3.754072 ver_max=4.957524 exch_mean=0.424243 exch_min=0.202065 exch_max=1.453317 final=0.001389
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=16 c=bcast rep=5
+HOSTS P=16 nos=2 rank0=atlantica03
+TIME impl=mpi P=16 total=8.242345
+PHASES P=16 coll=bcast setup=0.005750 comp_mean=3.241651 comp_min=2.993118 comp_max=3.724161 ver_mean=4.578176 ver_min=3.831328 ver_max=4.964061 exch_mean=0.406611 exch_min=0.200992 exch_max=1.377287 final=0.001431
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=16 c=bcast rep=6
+HOSTS P=16 nos=2 rank0=atlantica03
+TIME impl=mpi P=16 total=8.215807
+PHASES P=16 coll=bcast setup=0.005785 comp_mean=3.195565 comp_min=2.981132 comp_max=3.681390 ver_mean=4.584068 ver_min=3.764277 ver_max=4.987474 exch_mean=0.420201 exch_min=0.201933 exch_max=1.439482 final=0.001509
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=16 c=bcast rep=7
+HOSTS P=16 nos=2 rank0=atlantica03
+TIME impl=mpi P=16 total=8.212102
+PHASES P=16 coll=bcast setup=0.005795 comp_mean=3.228311 comp_min=3.005216 comp_max=3.710756 ver_mean=4.558690 ver_min=3.823269 ver_max=4.921340 exch_mean=0.409192 exch_min=0.188820 exch_max=1.376026 final=0.001419
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=16 c=bcast rep=8
+HOSTS P=16 nos=2 rank0=atlantica03
+TIME impl=mpi P=16 total=8.220513
+PHASES P=16 coll=bcast setup=0.005779 comp_mean=3.192177 comp_min=2.990739 comp_max=3.682587 ver_mean=4.592666 ver_min=3.765337 ver_max=4.975756 exch_mean=0.419911 exch_min=0.185655 exch_max=1.438792 final=0.001461
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=16 c=bcast rep=9
+HOSTS P=16 nos=2 rank0=atlantica03
+TIME impl=mpi P=16 total=8.285044
+PHASES P=16 coll=bcast setup=0.005773 comp_mean=3.224710 comp_min=3.000563 comp_max=3.779298 ver_mean=4.623462 ver_min=3.833384 ver_max=5.008902 exch_mean=0.421321 exch_min=0.188286 exch_max=1.420456 final=0.001353
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=16 c=bcast rep=10
+HOSTS P=16 nos=2 rank0=atlantica03
+TIME impl=mpi P=16 total=8.270690
+PHASES P=16 coll=bcast setup=0.005766 comp_mean=3.208137 comp_min=3.035429 comp_max=3.698458 ver_mean=4.629913 ver_min=3.770037 ver_max=4.983784 exch_mean=0.416756 exch_min=0.189002 exch_max=1.427955 final=0.001423
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=32 c=allreduce rep=1
+HOSTS P=32 nos=4 rank0=atlantica01
+TIME impl=mpi P=32 total=6.484316
+PHASES P=32 coll=allreduce setup=0.002912 comp_mean=1.226561 comp_min=1.162325 comp_max=1.403510 ver_mean=4.688569 ver_min=0.250907 ver_max=5.134345 exch_mean=0.564877 exch_min=0.162563 exch_max=5.058076 final=0.000866
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=32 c=allreduce rep=2
+HOSTS P=32 nos=4 rank0=atlantica01
+TIME impl=mpi P=32 total=6.477920
+PHASES P=32 coll=allreduce setup=0.002909 comp_mean=1.227365 comp_min=1.163541 comp_max=1.398505 ver_mean=4.682007 ver_min=0.246513 ver_max=5.115225 exch_mean=0.564018 exch_min=0.160867 exch_max=5.049057 final=0.001022
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=32 c=allreduce rep=3
+HOSTS P=32 nos=4 rank0=atlantica01
+TIME impl=mpi P=32 total=6.500370
+PHASES P=32 coll=allreduce setup=0.002902 comp_mean=1.230549 comp_min=1.164197 comp_max=1.391048 ver_mean=4.701720 ver_min=0.254758 ver_max=5.158379 exch_mean=0.563739 exch_min=0.162416 exch_max=5.059423 final=0.000859
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=32 c=allreduce rep=4
+HOSTS P=32 nos=4 rank0=atlantica01
+TIME impl=mpi P=32 total=6.487563
+PHASES P=32 coll=allreduce setup=0.002917 comp_mean=1.225029 comp_min=1.165548 comp_max=1.401246 ver_mean=4.691761 ver_min=0.255472 ver_max=5.140793 exch_mean=0.566062 exch_min=0.152245 exch_max=5.048432 final=0.001144
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=32 c=allreduce rep=5
+HOSTS P=32 nos=4 rank0=atlantica01
+TIME impl=mpi P=32 total=6.503722
+PHASES P=32 coll=allreduce setup=0.002914 comp_mean=1.227754 comp_min=1.168018 comp_max=1.387632 ver_mean=4.707536 ver_min=0.248678 ver_max=5.149605 exch_mean=0.563906 exch_min=0.170069 exch_max=5.049316 final=0.001032
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=32 c=allreduce rep=6
+HOSTS P=32 nos=4 rank0=atlantica01
+TIME impl=mpi P=32 total=6.539038
+PHASES P=32 coll=allreduce setup=0.002912 comp_mean=1.228478 comp_min=1.168569 comp_max=1.389047 ver_mean=4.733793 ver_min=0.286846 ver_max=5.176662 exch_mean=0.572444 exch_min=0.163304 exch_max=5.041886 final=0.000857
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=32 c=allreduce rep=7
+HOSTS P=32 nos=4 rank0=atlantica01
+TIME impl=mpi P=32 total=6.510539
+PHASES P=32 coll=allreduce setup=0.002912 comp_mean=1.229900 comp_min=1.161940 comp_max=1.401838 ver_mean=4.706454 ver_min=0.258932 ver_max=5.141057 exch_mean=0.569840 exch_min=0.175966 exch_max=5.055609 final=0.000851
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=32 c=allreduce rep=8
+HOSTS P=32 nos=4 rank0=atlantica01
+TIME impl=mpi P=32 total=6.543211
+PHASES P=32 coll=allreduce setup=0.002923 comp_mean=1.231592 comp_min=1.161542 comp_max=1.396964 ver_mean=4.734845 ver_min=0.284448 ver_max=5.192090 exch_mean=0.572298 exch_min=0.162514 exch_max=5.049999 final=0.000868
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=32 c=allreduce rep=9
+HOSTS P=32 nos=4 rank0=atlantica01
+TIME impl=mpi P=32 total=6.499624
+PHASES P=32 coll=allreduce setup=0.002921 comp_mean=1.228814 comp_min=1.161292 comp_max=1.400918 ver_mean=4.704366 ver_min=0.237546 ver_max=5.134775 exch_mean=0.562055 exch_min=0.159269 exch_max=5.078260 final=0.000833
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=32 c=allreduce rep=10
+HOSTS P=32 nos=4 rank0=atlantica01
+TIME impl=mpi P=32 total=6.503628
+PHASES P=32 coll=allreduce setup=0.002917 comp_mean=1.228862 comp_min=1.165200 comp_max=1.399096 ver_mean=4.707175 ver_min=0.246093 ver_max=5.155383 exch_mean=0.563280 exch_min=0.160085 exch_max=5.055641 final=0.000864
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=32 c=bcast rep=1
+HOSTS P=32 nos=4 rank0=atlantica01
+TIME impl=mpi P=32 total=11.758478
+PHASES P=32 coll=bcast setup=0.002916 comp_mean=1.274227 comp_min=1.197740 comp_max=1.415916 ver_mean=9.667764 ver_min=5.176760 ver_max=10.250731 exch_mean=0.811877 exch_min=0.249806 exch_max=5.259317 final=0.001018
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=32 c=bcast rep=2
+HOSTS P=32 nos=4 rank0=atlantica01
+TIME impl=mpi P=32 total=11.712660
+PHASES P=32 coll=bcast setup=0.002922 comp_mean=1.277667 comp_min=1.173477 comp_max=1.450055 ver_mean=9.628962 ver_min=5.070573 ver_max=10.240320 exch_mean=0.801516 exch_min=0.246073 exch_max=5.275099 final=0.000947
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=32 c=bcast rep=3
+HOSTS P=32 nos=4 rank0=atlantica01
+TIME impl=mpi P=32 total=11.595078
+PHASES P=32 coll=bcast setup=0.002912 comp_mean=1.280516 comp_min=1.169103 comp_max=1.444570 ver_mean=9.520510 ver_min=4.920689 ver_max=10.143017 exch_mean=0.789496 exch_min=0.225626 exch_max=5.241858 final=0.000927
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=32 c=bcast rep=4
+HOSTS P=32 nos=4 rank0=atlantica01
+TIME impl=mpi P=32 total=11.526739
+PHASES P=32 coll=bcast setup=0.002915 comp_mean=1.275905 comp_min=1.192583 comp_max=1.426307 ver_mean=9.483520 ver_min=5.023692 ver_max=10.058409 exch_mean=0.762799 exch_min=0.243425 exch_max=5.210232 final=0.000994
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=32 c=bcast rep=5
+HOSTS P=32 nos=4 rank0=atlantica01
+TIME impl=mpi P=32 total=12.009619
+PHASES P=32 coll=bcast setup=0.002926 comp_mean=1.279857 comp_min=1.175486 comp_max=1.437100 ver_mean=9.834146 ver_min=5.390481 ver_max=10.528089 exch_mean=0.891153 exch_min=0.256265 exch_max=5.261127 final=0.000974
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=32 c=bcast rep=6
+HOSTS P=32 nos=4 rank0=atlantica01
+TIME impl=mpi P=32 total=11.653116
+PHASES P=32 coll=bcast setup=0.002921 comp_mean=1.278567 comp_min=1.173193 comp_max=1.404731 ver_mean=9.569105 ver_min=5.030258 ver_max=10.180248 exch_mean=0.800972 exch_min=0.254743 exch_max=5.247842 final=0.001041
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=32 c=bcast rep=7
+HOSTS P=32 nos=4 rank0=atlantica01
+TIME impl=mpi P=32 total=11.660089
+PHASES P=32 coll=bcast setup=0.002925 comp_mean=1.271342 comp_min=1.195219 comp_max=1.421879 ver_mean=9.608007 ver_min=5.103831 ver_max=10.180937 exch_mean=0.776288 exch_min=0.261341 exch_max=5.229013 final=0.000893
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=32 c=bcast rep=8
+HOSTS P=32 nos=4 rank0=atlantica01
+TIME impl=mpi P=32 total=11.765047
+PHASES P=32 coll=bcast setup=0.002912 comp_mean=1.275141 comp_min=1.195243 comp_max=1.412108 ver_mean=9.675846 ver_min=5.221690 ver_max=10.325934 exch_mean=0.809632 exch_min=0.217914 exch_max=5.227465 final=0.000974
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=32 c=bcast rep=9
+HOSTS P=32 nos=4 rank0=atlantica01
+TIME impl=mpi P=32 total=11.667996
+PHASES P=32 coll=bcast setup=0.002913 comp_mean=1.274987 comp_min=1.175880 comp_max=1.428324 ver_mean=9.599631 ver_min=4.988551 ver_max=10.226052 exch_mean=0.789028 exch_min=0.227237 exch_max=5.246793 final=0.000939
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=32 c=bcast rep=10
+HOSTS P=32 nos=4 rank0=atlantica01
+TIME impl=mpi P=32 total=11.510444
+PHASES P=32 coll=bcast setup=0.002915 comp_mean=1.268192 comp_min=1.183241 comp_max=1.420064 ver_mean=9.437845 ver_min=4.943522 ver_max=10.038598 exch_mean=0.799946 exch_min=0.230246 exch_max=5.262980 final=0.001001
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=64 c=allreduce rep=1
+HOSTS P=64 nos=4 rank0=atlantica01
+TIME impl=mpi P=64 total=6.703427
+PHASES P=64 coll=allreduce setup=0.002057 comp_mean=1.516754 comp_min=1.059836 comp_max=1.759152 ver_mean=4.711062 ver_min=0.373358 ver_max=5.249872 exch_mean=0.459180 exch_min=0.187411 exch_max=5.265824 final=0.001433
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=64 c=allreduce rep=2
+HOSTS P=64 nos=4 rank0=atlantica01
+TIME impl=mpi P=64 total=6.676210
+PHASES P=64 coll=allreduce setup=0.002101 comp_mean=1.515806 comp_min=1.084886 comp_max=1.765736 ver_mean=4.688146 ver_min=0.311667 ver_max=5.207344 exch_mean=0.456331 exch_min=0.180721 exch_max=5.276000 final=0.000855
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=64 c=allreduce rep=3
+HOSTS P=64 nos=4 rank0=atlantica01
+TIME impl=mpi P=64 total=6.670729
+PHASES P=64 coll=allreduce setup=0.002092 comp_mean=1.516491 comp_min=1.092899 comp_max=1.761891 ver_mean=4.679705 ver_min=0.314683 ver_max=5.185715 exch_mean=0.458363 exch_min=0.183357 exch_max=5.259197 final=0.001163
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=64 c=allreduce rep=4
+HOSTS P=64 nos=4 rank0=atlantica01
+TIME impl=mpi P=64 total=6.690590
+PHASES P=64 coll=allreduce setup=0.002102 comp_mean=1.517307 comp_min=1.090906 comp_max=1.750696 ver_mean=4.693699 ver_min=0.318064 ver_max=5.177193 exch_mean=0.463580 exch_min=0.179151 exch_max=5.277937 final=0.001022
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=64 c=allreduce rep=5
+HOSTS P=64 nos=4 rank0=atlantica01
+TIME impl=mpi P=64 total=6.710929
+PHASES P=64 coll=allreduce setup=0.002096 comp_mean=1.517373 comp_min=1.110437 comp_max=1.770885 ver_mean=4.716942 ver_min=0.323334 ver_max=5.231771 exch_mean=0.460147 exch_min=0.192610 exch_max=5.273104 final=0.001206
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=64 c=allreduce rep=6
+HOSTS P=64 nos=4 rank0=atlantica01
+TIME impl=mpi P=64 total=6.662431
+PHASES P=64 coll=allreduce setup=0.002060 comp_mean=1.516186 comp_min=1.082634 comp_max=1.760532 ver_mean=4.671014 ver_min=0.309426 ver_max=5.187433 exch_mean=0.459149 exch_min=0.208791 exch_max=5.266661 final=0.000943
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=64 c=allreduce rep=7
+HOSTS P=64 nos=4 rank0=atlantica01
+TIME impl=mpi P=64 total=6.678656
+PHASES P=64 coll=allreduce setup=0.002102 comp_mean=1.516674 comp_min=1.082203 comp_max=1.766879 ver_mean=4.686198 ver_min=0.322537 ver_max=5.198401 exch_mean=0.459414 exch_min=0.204194 exch_max=5.269953 final=0.000930
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=64 c=allreduce rep=8
+HOSTS P=64 nos=4 rank0=atlantica01
+TIME impl=mpi P=64 total=6.692350
+PHASES P=64 coll=allreduce setup=0.002103 comp_mean=1.516877 comp_min=1.100639 comp_max=1.753697 ver_mean=4.699911 ver_min=0.306473 ver_max=5.215774 exch_mean=0.463019 exch_min=0.193761 exch_max=5.281495 final=0.000936
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=64 c=allreduce rep=9
+HOSTS P=64 nos=4 rank0=atlantica01
+TIME impl=mpi P=64 total=6.650878
+PHASES P=64 coll=allreduce setup=0.002098 comp_mean=1.518019 comp_min=1.074060 comp_max=1.757740 ver_mean=4.665094 ver_min=0.323294 ver_max=5.181369 exch_mean=0.453888 exch_min=0.188842 exch_max=5.249863 final=0.000858
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=64 c=allreduce rep=10
+HOSTS P=64 nos=4 rank0=atlantica01
+TIME impl=mpi P=64 total=6.671682
+PHASES P=64 coll=allreduce setup=0.002108 comp_mean=1.517285 comp_min=1.081552 comp_max=1.768610 ver_mean=4.676758 ver_min=0.317246 ver_max=5.209622 exch_mean=0.461342 exch_min=0.206519 exch_max=5.268980 final=0.000837
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=64 c=bcast rep=1
+HOSTS P=64 nos=4 rank0=atlantica01
+TIME impl=mpi P=64 total=18.129637
+PHASES P=64 coll=bcast setup=0.002101 comp_mean=1.526842 comp_min=1.119291 comp_max=1.777422 ver_mean=16.019373 ver_min=11.630424 ver_max=16.728354 exch_mean=0.567722 exch_min=0.231373 exch_max=5.334691 final=0.001201
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=64 c=bcast rep=2
+HOSTS P=64 nos=4 rank0=atlantica01
+TIME impl=mpi P=64 total=18.262678
+PHASES P=64 coll=bcast setup=0.002109 comp_mean=1.527461 comp_min=1.105450 comp_max=1.773558 ver_mean=16.118967 ver_min=11.717157 ver_max=16.851882 exch_mean=0.595224 exch_min=0.223672 exch_max=5.366454 final=0.001257
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=64 c=bcast rep=3
+HOSTS P=64 nos=4 rank0=atlantica01
+TIME impl=mpi P=64 total=18.229432
+PHASES P=64 coll=bcast setup=0.002121 comp_mean=1.528018 comp_min=1.121023 comp_max=1.788120 ver_mean=16.115387 ver_min=11.682621 ver_max=16.822856 exch_mean=0.564359 exch_min=0.230184 exch_max=5.340654 final=0.001995
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=64 c=bcast rep=4
+HOSTS P=64 nos=4 rank0=atlantica01
+TIME impl=mpi P=64 total=18.145841
+PHASES P=64 coll=bcast setup=0.002111 comp_mean=1.527351 comp_min=1.118307 comp_max=1.795424 ver_mean=16.031730 ver_min=11.646616 ver_max=16.713036 exch_mean=0.565445 exch_min=0.227461 exch_max=5.329066 final=0.001818
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=64 c=bcast rep=5
+HOSTS P=64 nos=4 rank0=atlantica01
+TIME impl=mpi P=64 total=18.041605
+PHASES P=64 coll=bcast setup=0.002132 comp_mean=1.526950 comp_min=1.108489 comp_max=1.769928 ver_mean=15.927588 ver_min=11.513554 ver_max=16.625494 exch_mean=0.566162 exch_min=0.232861 exch_max=5.349164 final=0.001950
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=64 c=bcast rep=6
+HOSTS P=64 nos=4 rank0=atlantica01
+TIME impl=mpi P=64 total=18.928785
+PHASES P=64 coll=bcast setup=0.002102 comp_mean=1.530037 comp_min=1.120956 comp_max=1.775798 ver_mean=16.746971 ver_min=12.392248 ver_max=17.522317 exch_mean=0.630811 exch_min=0.230094 exch_max=5.367088 final=0.002197
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=64 c=bcast rep=7
+HOSTS P=64 nos=4 rank0=atlantica01
+TIME impl=mpi P=64 total=18.288790
+PHASES P=64 coll=bcast setup=0.002102 comp_mean=1.526748 comp_min=1.122580 comp_max=1.776896 ver_mean=16.155570 ver_min=11.783383 ver_max=16.853983 exch_mean=0.583502 exch_min=0.224307 exch_max=5.337841 final=0.002125
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=64 c=bcast rep=8
+HOSTS P=64 nos=4 rank0=atlantica01
+TIME impl=mpi P=64 total=18.120830
+PHASES P=64 coll=bcast setup=0.002102 comp_mean=1.528046 comp_min=1.128284 comp_max=1.774664 ver_mean=15.994165 ver_min=11.559823 ver_max=16.676713 exch_mean=0.578221 exch_min=0.220399 exch_max=5.367738 final=0.001920
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=64 c=bcast rep=9
+HOSTS P=64 nos=4 rank0=atlantica01
+TIME impl=mpi P=64 total=18.329599
+PHASES P=64 coll=bcast setup=0.002088 comp_mean=1.527398 comp_min=1.122257 comp_max=1.769067 ver_mean=16.213290 ver_min=11.743369 ver_max=16.915465 exch_mean=0.572185 exch_min=0.231895 exch_max=5.352582 final=0.001727
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### coletiva P=64 c=bcast rep=10
+HOSTS P=64 nos=4 rank0=atlantica01
+TIME impl=mpi P=64 total=18.464565
+PHASES P=64 coll=bcast setup=0.002106 comp_mean=1.527147 comp_min=1.124203 comp_max=1.774567 ver_mean=16.339465 ver_min=11.976856 ver_max=17.048508 exch_mean=0.580913 exch_min=0.239408 exch_max=5.307245 final=0.002284
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651

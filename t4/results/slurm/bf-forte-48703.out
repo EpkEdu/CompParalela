@@ -1,0 +1,1628 @@
+### job=48703 nos=atlantica[01,03,05-06] data=2026-11-30T02:26:44-03:00
+### N=2048 WMAX=9 SEED=12345 NREP=10 PROCS='1 2 4 8 16 32 64'
+### gcc (Ubuntu 9.4.0-1ubuntu1~20.04.1) 9.4.0 | CFLAGS ?= $(OPT) -Wall -Wextra -std=gnu11
+### CPU(s):                          16
+### Thread(s) per core:              2
+### Core(s) per socket:              4
+### Socket(s):                       2
+### Model name:                      Intel(R) Xeon(R) CPU           E5520  @ 2.27GHz
+### forte P=1 rep=1
+HOSTS P=1 nos=1 rank0=atlantica03
+TIME impl=mpi P=1 total=37.971200
+PHASES P=1 coll=allreduce setup=0.087701 comp_mean=37.853153 comp_min=37.853153 comp_max=37.853153 ver_mean=0.008815 ver_min=0.008815 ver_max=0.008815 exch_mean=0.002785 exch_min=0.002785 exch_max=0.002785 final=0.018271
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica03 comp=37.853153 ver=0.008815 exch=0.002785
+### forte P=1 rep=2
+HOSTS P=1 nos=1 rank0=atlantica03
+TIME impl=mpi P=1 total=38.013391
+PHASES P=1 coll=allreduce setup=0.087219 comp_mean=37.895270 comp_min=37.895270 comp_max=37.895270 ver_mean=0.008896 ver_min=0.008896 ver_max=0.008896 exch_mean=0.003173 exch_min=0.003173 exch_max=0.003173 final=0.018377
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica03 comp=37.895270 ver=0.008896 exch=0.003173
+### forte P=1 rep=3
+HOSTS P=1 nos=1 rank0=atlantica03
+TIME impl=mpi P=1 total=37.604036
+PHASES P=1 coll=allreduce setup=0.087185 comp_mean=37.485758 comp_min=37.485758 comp_max=37.485758 ver_mean=0.008836 ver_min=0.008836 ver_max=0.008836 exch_mean=0.003181 exch_min=0.003181 exch_max=0.003181 final=0.018602
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica03 comp=37.485758 ver=0.008836 exch=0.003181
+### forte P=1 rep=4
+HOSTS P=1 nos=1 rank0=atlantica03
+TIME impl=mpi P=1 total=38.007912
+PHASES P=1 coll=allreduce setup=0.085751 comp_mean=37.890947 comp_min=37.890947 comp_max=37.890947 ver_mean=0.009339 ver_min=0.009339 ver_max=0.009339 exch_mean=0.002885 exch_min=0.002885 exch_max=0.002885 final=0.018501
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica03 comp=37.890947 ver=0.009339 exch=0.002885
+### forte P=1 rep=5
+HOSTS P=1 nos=1 rank0=atlantica03
+TIME impl=mpi P=1 total=37.776312
+PHASES P=1 coll=allreduce setup=0.086029 comp_mean=37.659121 comp_min=37.659121 comp_max=37.659121 ver_mean=0.009004 ver_min=0.009004 ver_max=0.009004 exch_mean=0.003162 exch_min=0.003162 exch_max=0.003162 final=0.018484
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica03 comp=37.659121 ver=0.009004 exch=0.003162
+### forte P=1 rep=6
+HOSTS P=1 nos=1 rank0=atlantica03
+TIME impl=mpi P=1 total=37.988064
+PHASES P=1 coll=allreduce setup=0.087815 comp_mean=37.869616 comp_min=37.869616 comp_max=37.869616 ver_mean=0.008940 ver_min=0.008940 ver_max=0.008940 exch_mean=0.002946 exch_min=0.002946 exch_max=0.002946 final=0.018316
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica03 comp=37.869616 ver=0.008940 exch=0.002946
+### forte P=1 rep=7
+HOSTS P=1 nos=1 rank0=atlantica03
+TIME impl=mpi P=1 total=38.058839
+PHASES P=1 coll=allreduce setup=0.086071 comp_mean=37.941616 comp_min=37.941616 comp_max=37.941616 ver_mean=0.009017 ver_min=0.009017 ver_max=0.009017 exch_mean=0.003180 exch_min=0.003180 exch_max=0.003180 final=0.018493
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica03 comp=37.941616 ver=0.009017 exch=0.003180
+### forte P=1 rep=8
+HOSTS P=1 nos=1 rank0=atlantica03
+TIME impl=mpi P=1 total=37.953219
+PHASES P=1 coll=allreduce setup=0.086490 comp_mean=37.835744 comp_min=37.835744 comp_max=37.835744 ver_mean=0.009226 ver_min=0.009226 ver_max=0.009226 exch_mean=0.003013 exch_min=0.003013 exch_max=0.003013 final=0.018277
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica03 comp=37.835744 ver=0.009226 exch=0.003013
+### forte P=1 rep=9
+HOSTS P=1 nos=1 rank0=atlantica03
+TIME impl=mpi P=1 total=38.046389
+PHASES P=1 coll=allreduce setup=0.085939 comp_mean=37.929724 comp_min=37.929724 comp_max=37.929724 ver_mean=0.008984 ver_min=0.008984 ver_max=0.008984 exch_mean=0.003110 exch_min=0.003110 exch_max=0.003110 final=0.018202
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica03 comp=37.929724 ver=0.008984 exch=0.003110
+### forte P=1 rep=10
+HOSTS P=1 nos=1 rank0=atlantica03
+TIME impl=mpi P=1 total=38.103443
+PHASES P=1 coll=allreduce setup=0.086375 comp_mean=37.986241 comp_min=37.986241 comp_max=37.986241 ver_mean=0.009068 ver_min=0.009068 ver_max=0.009068 exch_mean=0.003054 exch_min=0.003054 exch_max=0.003054 final=0.018204
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica03 comp=37.986241 ver=0.009068 exch=0.003054
+### forte P=2 rep=1
+HOSTS P=2 nos=1 rank0=atlantica03
+TIME impl=mpi P=2 total=27.828451
+PHASES P=2 coll=allreduce setup=0.043915 comp_mean=19.286415 comp_min=18.574192 comp_max=19.998638 ver_mean=8.324166 ver_min=7.611605 ver_max=9.036727 exch_mean=0.163069 exch_min=0.162952 exch_max=0.163187 final=0.010471
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica03 comp=19.998638 ver=7.611605 exch=0.162952
+RANKT rank=1 host=atlantica03 comp=18.574192 ver=9.036727 exch=0.163187
+### forte P=2 rep=2
+HOSTS P=2 nos=1 rank0=atlantica03
+TIME impl=mpi P=2 total=27.797633
+PHASES P=2 coll=allreduce setup=0.044221 comp_mean=19.262805 comp_min=18.582788 comp_max=19.942822 ver_mean=8.317538 ver_min=7.637172 ver_max=8.997904 exch_mean=0.162387 exch_min=0.162291 exch_max=0.162483 final=0.010266
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica03 comp=19.942822 ver=7.637172 exch=0.162483
+RANKT rank=1 host=atlantica03 comp=18.582788 ver=8.997904 exch=0.162291
+### forte P=2 rep=3
+HOSTS P=2 nos=1 rank0=atlantica03
+TIME impl=mpi P=2 total=27.949883
+PHASES P=2 coll=allreduce setup=0.043990 comp_mean=19.361876 comp_min=18.619994 comp_max=20.103758 ver_mean=8.367260 ver_min=7.624573 ver_max=9.109948 exch_mean=0.165920 exch_min=0.165740 exch_max=0.166099 final=0.010413
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica03 comp=20.103758 ver=7.624573 exch=0.166099
+RANKT rank=1 host=atlantica03 comp=18.619994 ver=9.109948 exch=0.165740
+### forte P=2 rep=4
+HOSTS P=2 nos=1 rank0=atlantica03
+TIME impl=mpi P=2 total=27.749896
+PHASES P=2 coll=allreduce setup=0.044068 comp_mean=19.215270 comp_min=18.449680 comp_max=19.980860 ver_mean=8.318291 ver_min=7.552406 ver_max=9.084176 exch_mean=0.161580 exch_min=0.161506 exch_max=0.161654 final=0.010304
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica03 comp=19.980860 ver=7.552406 exch=0.161506
+RANKT rank=1 host=atlantica03 comp=18.449680 ver=9.084176 exch=0.161654
+### forte P=2 rep=5
+HOSTS P=2 nos=1 rank0=atlantica03
+TIME impl=mpi P=2 total=27.767541
+PHASES P=2 coll=allreduce setup=0.043896 comp_mean=19.227894 comp_min=18.439299 comp_max=20.016490 ver_mean=8.321030 ver_min=7.531622 ver_max=9.110439 exch_mean=0.164107 exch_min=0.163720 exch_max=0.164493 final=0.010175
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica03 comp=20.016490 ver=7.531622 exch=0.164493
+RANKT rank=1 host=atlantica03 comp=18.439299 ver=9.110439 exch=0.163720
+### forte P=2 rep=6
+HOSTS P=2 nos=1 rank0=atlantica03
+TIME impl=mpi P=2 total=27.859679
+PHASES P=2 coll=allreduce setup=0.043572 comp_mean=19.299302 comp_min=18.584001 comp_max=20.014603 ver_mean=8.346765 ver_min=7.631282 ver_max=9.062248 exch_mean=0.159451 exch_min=0.159358 exch_max=0.159545 final=0.010170
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica03 comp=20.014603 ver=7.631282 exch=0.159358
+RANKT rank=1 host=atlantica03 comp=18.584001 ver=9.062248 exch=0.159545
+### forte P=2 rep=7
+HOSTS P=2 nos=1 rank0=atlantica03
+TIME impl=mpi P=2 total=27.699029
+PHASES P=2 coll=allreduce setup=0.043961 comp_mean=19.199011 comp_min=18.542237 comp_max=19.855784 ver_mean=8.283409 ver_min=7.626216 ver_max=8.940603 exch_mean=0.161968 exch_min=0.161893 exch_max=0.162043 final=0.010277
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica03 comp=19.855784 ver=7.626216 exch=0.162043
+RANKT rank=1 host=atlantica03 comp=18.542237 ver=8.940603 exch=0.161893
+### forte P=2 rep=8
+HOSTS P=2 nos=1 rank0=atlantica03
+TIME impl=mpi P=2 total=27.890830
+PHASES P=2 coll=allreduce setup=0.044821 comp_mean=19.342848 comp_min=18.620855 comp_max=20.064842 ver_mean=8.327290 ver_min=7.603961 ver_max=9.050620 exch_mean=0.165169 exch_min=0.164815 exch_max=0.165522 final=0.010259
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica03 comp=20.064842 ver=7.603961 exch=0.165522
+RANKT rank=1 host=atlantica03 comp=18.620855 ver=9.050620 exch=0.164815
+### forte P=2 rep=9
+HOSTS P=2 nos=1 rank0=atlantica03
+TIME impl=mpi P=2 total=27.775206
+PHASES P=2 coll=allreduce setup=0.043657 comp_mean=19.237742 comp_min=18.525353 comp_max=19.950131 ver_mean=8.321994 ver_min=7.609297 ver_max=9.034691 exch_mean=0.161216 exch_min=0.161154 exch_max=0.161279 final=0.010200
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica03 comp=19.950131 ver=7.609297 exch=0.161279
+RANKT rank=1 host=atlantica03 comp=18.525353 ver=9.034691 exch=0.161154
+### forte P=2 rep=10
+HOSTS P=2 nos=1 rank0=atlantica03
+TIME impl=mpi P=2 total=27.991812
+PHASES P=2 coll=allreduce setup=0.044617 comp_mean=19.391974 comp_min=18.645205 comp_max=20.138743 ver_mean=8.386625 ver_min=7.638647 ver_max=9.134604 exch_mean=0.157792 exch_min=0.157562 exch_max=0.158023 final=0.010439
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica03 comp=20.138743 ver=7.638647 exch=0.158023
+RANKT rank=1 host=atlantica03 comp=18.645205 ver=9.134604 exch=0.157562
+### forte P=4 rep=1
+HOSTS P=4 nos=1 rank0=atlantica03
+TIME impl=mpi P=4 total=21.184858
+PHASES P=4 coll=allreduce setup=0.023677 comp_mean=13.850852 comp_min=12.971193 comp_max=14.539379 ver_mean=7.124822 ver_min=6.447606 ver_max=8.009936 exch_mean=0.179197 exch_min=0.167060 exch_max=0.189667 final=0.005931
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica03 comp=14.539379 ver=6.447606 exch=0.167060
+RANKT rank=1 host=atlantica03 comp=14.043855 ver=6.925221 exch=0.186089
+RANKT rank=2 host=atlantica03 comp=13.848981 ver=7.116523 exch=0.189667
+RANKT rank=3 host=atlantica03 comp=12.971193 ver=8.009936 exch=0.173971
+### forte P=4 rep=2
+HOSTS P=4 nos=1 rank0=atlantica03
+TIME impl=mpi P=4 total=21.216627
+PHASES P=4 coll=allreduce setup=0.023596 comp_mean=13.875131 comp_min=13.023745 comp_max=14.561290 ver_mean=7.133054 ver_min=6.455293 ver_max=7.995005 exch_mean=0.178584 exch_min=0.168106 exch_max=0.190492 final=0.005856
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica03 comp=14.561290 ver=6.455293 exch=0.169671
+RANKT rank=1 host=atlantica03 comp=14.072662 ver=6.923868 exch=0.190492
+RANKT rank=2 host=atlantica03 comp=13.842828 ver=7.158050 exch=0.186069
+RANKT rank=3 host=atlantica03 comp=13.023745 ver=7.995005 exch=0.168106
+### forte P=4 rep=3
+HOSTS P=4 nos=1 rank0=atlantica03
+TIME impl=mpi P=4 total=21.193187
+PHASES P=4 coll=allreduce setup=0.023536 comp_mean=13.868577 comp_min=12.990125 comp_max=14.585803 ver_mean=7.117282 ver_min=6.411669 ver_max=8.001454 exch_mean=0.177591 exch_min=0.165896 exch_max=0.187340 final=0.005788
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica03 comp=14.585803 ver=6.411669 exch=0.165896
+RANKT rank=1 host=atlantica03 comp=14.074890 ver=6.901371 exch=0.187340
+RANKT rank=2 host=atlantica03 comp=13.823491 ver=7.154634 exch=0.185265
+RANKT rank=3 host=atlantica03 comp=12.990125 ver=8.001454 exch=0.171862
+### forte P=4 rep=4
+HOSTS P=4 nos=1 rank0=atlantica03
+TIME impl=mpi P=4 total=21.194664
+PHASES P=4 coll=allreduce setup=0.023587 comp_mean=13.860172 comp_min=13.012447 comp_max=14.542138 ver_mean=7.126699 ver_min=6.453939 ver_max=7.984405 exch_mean=0.178034 exch_min=0.167899 exch_max=0.188859 final=0.005753
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica03 comp=14.542138 ver=6.453939 exch=0.168517
+RANKT rank=1 host=atlantica03 comp=14.045996 ver=6.930249 exch=0.188859
+RANKT rank=2 host=atlantica03 comp=13.840106 ver=7.138202 exch=0.186862
+RANKT rank=3 host=atlantica03 comp=13.012447 ver=7.984405 exch=0.167899
+### forte P=4 rep=5
+HOSTS P=4 nos=1 rank0=atlantica03
+TIME impl=mpi P=4 total=21.197385
+PHASES P=4 coll=allreduce setup=0.023606 comp_mean=13.864086 comp_min=13.014876 comp_max=14.536773 ver_mean=7.123482 ver_min=6.459719 ver_max=7.981437 exch_mean=0.180041 exch_min=0.170777 exch_max=0.189371 final=0.005756
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica03 comp=14.536773 ver=6.459719 exch=0.170777
+RANKT rank=1 host=atlantica03 comp=14.066639 ver=6.911870 exch=0.189371
+RANKT rank=2 host=atlantica03 comp=13.838057 ver=7.140902 exch=0.188611
+RANKT rank=3 host=atlantica03 comp=13.014876 ver=7.981437 exch=0.171405
+### forte P=4 rep=6
+HOSTS P=4 nos=1 rank0=atlantica03
+TIME impl=mpi P=4 total=21.205322
+PHASES P=4 coll=allreduce setup=0.023782 comp_mean=13.869340 comp_min=12.995065 comp_max=14.564859 ver_mean=7.125265 ver_min=6.438614 ver_max=8.007898 exch_mean=0.180642 exch_min=0.170922 exch_max=0.190557 final=0.005921
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica03 comp=14.564859 ver=6.438614 exch=0.170922
+RANKT rank=1 host=atlantica03 comp=14.070819 ver=6.914222 exch=0.190557
+RANKT rank=2 host=atlantica03 comp=13.846619 ver=7.140326 exch=0.188533
+RANKT rank=3 host=atlantica03 comp=12.995065 ver=8.007898 exch=0.172558
+### forte P=4 rep=7
+HOSTS P=4 nos=1 rank0=atlantica03
+TIME impl=mpi P=4 total=21.198867
+PHASES P=4 coll=allreduce setup=0.023524 comp_mean=13.857841 comp_min=13.004839 comp_max=14.584767 ver_mean=7.133897 ver_min=6.417201 ver_max=7.992364 exch_mean=0.177397 exch_min=0.166744 exch_max=0.185940 final=0.005791
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica03 comp=14.584767 ver=6.417201 exch=0.166744
+RANKT rank=1 host=atlantica03 comp=14.044672 ver=6.938778 exch=0.185940
+RANKT rank=2 host=atlantica03 comp=13.797086 ver=7.187244 exch=0.184941
+RANKT rank=3 host=atlantica03 comp=13.004839 ver=7.992364 exch=0.171963
+### forte P=4 rep=8
+HOSTS P=4 nos=1 rank0=atlantica03
+TIME impl=mpi P=4 total=21.181035
+PHASES P=4 coll=allreduce setup=0.023587 comp_mean=13.853207 comp_min=12.992540 comp_max=14.586761 ver_mean=7.124315 ver_min=6.399215 ver_max=7.990370 exch_mean=0.173889 exch_min=0.165097 exch_max=0.182707 final=0.005642
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica03 comp=14.586761 ver=6.399215 exch=0.165097
+RANKT rank=1 host=atlantica03 comp=14.049907 ver=6.919104 exch=0.182707
+RANKT rank=2 host=atlantica03 comp=13.783622 ver=7.188570 exch=0.179268
+RANKT rank=3 host=atlantica03 comp=12.992540 ver=7.990370 exch=0.168482
+### forte P=4 rep=9
+HOSTS P=4 nos=1 rank0=atlantica03
+TIME impl=mpi P=4 total=21.222522
+PHASES P=4 coll=allreduce setup=0.023527 comp_mean=13.857131 comp_min=12.963197 comp_max=14.607281 ver_mean=7.157393 ver_min=6.418155 ver_max=8.059095 exch_mean=0.178244 exch_min=0.166770 exch_max=0.188333 final=0.005844
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica03 comp=14.607281 ver=6.418155 exch=0.166770
+RANKT rank=1 host=atlantica03 comp=14.034663 ver=6.969958 exch=0.188333
+RANKT rank=2 host=atlantica03 comp=13.823382 ver=7.182364 exch=0.187205
+RANKT rank=3 host=atlantica03 comp=12.963197 ver=8.059095 exch=0.170667
+### forte P=4 rep=10
+HOSTS P=4 nos=1 rank0=atlantica03
+TIME impl=mpi P=4 total=21.237100
+PHASES P=4 coll=allreduce setup=0.023557 comp_mean=13.862296 comp_min=13.020936 comp_max=14.581986 ver_mean=7.167017 ver_min=6.455944 ver_max=8.016832 exch_mean=0.178221 exch_min=0.169289 exch_max=0.188572 final=0.005609
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica03 comp=14.581986 ver=6.455944 exch=0.169289
+RANKT rank=1 host=atlantica03 comp=14.037603 ver=6.981537 exch=0.188572
+RANKT rank=2 host=atlantica03 comp=13.808657 ver=7.213757 exch=0.185167
+RANKT rank=3 host=atlantica03 comp=13.020936 ver=8.016832 exch=0.169855
+### forte P=8 rep=1
+HOSTS P=8 nos=1 rank0=atlantica03
+TIME impl=mpi P=8 total=13.778808
+PHASES P=8 coll=allreduce setup=0.011726 comp_mean=7.886332 comp_min=7.390418 comp_max=8.677890 ver_mean=5.717481 ver_min=4.952504 ver_max=6.240271 exch_mean=0.159985 exch_min=0.133073 exch_max=0.200445 final=0.002914
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica03 comp=8.677890 ver=4.952504 exch=0.133315
+RANKT rank=1 host=atlantica03 comp=8.369158 ver=5.242904 exch=0.151665
+RANKT rank=2 host=atlantica03 comp=8.130926 ver=5.484931 exch=0.147926
+RANKT rank=3 host=atlantica03 comp=7.907798 ver=5.665960 exch=0.189983
+RANKT rank=4 host=atlantica03 comp=7.454697 ver=6.108687 exch=0.200445
+RANKT rank=5 host=atlantica03 comp=7.575664 ver=6.003947 exch=0.184300
+RANKT rank=6 host=atlantica03 comp=7.584106 ver=6.040644 exch=0.139170
+RANKT rank=7 host=atlantica03 comp=7.390418 ver=6.240271 exch=0.133073
+### forte P=8 rep=2
+HOSTS P=8 nos=1 rank0=atlantica03
+TIME impl=mpi P=8 total=13.796645
+PHASES P=8 coll=allreduce setup=0.011712 comp_mean=7.895498 comp_min=7.403780 comp_max=8.709143 ver_mean=5.721929 ver_min=4.930031 ver_max=6.242679 exch_mean=0.164151 exch_min=0.135027 exch_max=0.203361 final=0.002987
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica03 comp=8.709143 ver=4.930031 exch=0.142310
+RANKT rank=1 host=atlantica03 comp=8.397186 ver=5.226817 exch=0.157618
+RANKT rank=2 host=atlantica03 comp=8.145893 ver=5.480430 exch=0.155208
+RANKT rank=3 host=atlantica03 comp=7.893541 ver=5.696372 exch=0.191623
+RANKT rank=4 host=atlantica03 comp=7.433610 ver=6.144666 exch=0.203361
+RANKT rank=5 host=atlantica03 comp=7.600600 ver=5.997007 exch=0.184027
+RANKT rank=6 host=atlantica03 comp=7.580234 ver=6.057430 exch=0.144035
+RANKT rank=7 host=atlantica03 comp=7.403780 ver=6.242679 exch=0.135027
+### forte P=8 rep=3
+HOSTS P=8 nos=1 rank0=atlantica03
+TIME impl=mpi P=8 total=13.741718
+PHASES P=8 coll=allreduce setup=0.011753 comp_mean=7.859931 comp_min=7.358711 comp_max=8.695036 ver_mean=5.704517 ver_min=4.894594 ver_max=6.230213 exch_mean=0.162143 exch_min=0.136887 exch_max=0.198165 final=0.002991
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica03 comp=8.695036 ver=4.894594 exch=0.136887
+RANKT rank=1 host=atlantica03 comp=8.340448 ver=5.230563 exch=0.155476
+RANKT rank=2 host=atlantica03 comp=8.103042 ver=5.473057 exch=0.150504
+RANKT rank=3 host=atlantica03 comp=7.885906 ver=5.650603 exch=0.190070
+RANKT rank=4 host=atlantica03 comp=7.404566 ver=6.123872 exch=0.198165
+RANKT rank=5 host=atlantica03 comp=7.562750 ver=5.978903 exch=0.184943
+RANKT rank=6 host=atlantica03 comp=7.528988 ver=6.054330 exch=0.143403
+RANKT rank=7 host=atlantica03 comp=7.358711 ver=6.230213 exch=0.137698
+### forte P=8 rep=4
+HOSTS P=8 nos=1 rank0=atlantica03
+TIME impl=mpi P=8 total=13.802530
+PHASES P=8 coll=allreduce setup=0.011730 comp_mean=7.898180 comp_min=7.411819 comp_max=8.715658 ver_mean=5.726603 ver_min=4.933972 ver_max=6.240370 exch_mean=0.162706 exch_min=0.135339 exch_max=0.201905 final=0.002931
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica03 comp=8.715658 ver=4.933972 exch=0.137796
+RANKT rank=1 host=atlantica03 comp=8.376479 ver=5.256020 exch=0.154981
+RANKT rank=2 host=atlantica03 comp=8.136610 ver=5.496981 exch=0.153782
+RANKT rank=3 host=atlantica03 comp=7.904445 ver=5.691404 exch=0.191598
+RANKT rank=4 host=atlantica03 comp=7.442667 ver=6.142946 exch=0.201905
+RANKT rank=5 host=atlantica03 comp=7.604694 ver=5.996900 exch=0.185949
+RANKT rank=6 host=atlantica03 comp=7.593066 ver=6.054233 exch=0.140297
+RANKT rank=7 host=atlantica03 comp=7.411819 ver=6.240370 exch=0.135339
+### forte P=8 rep=5
+HOSTS P=8 nos=1 rank0=atlantica03
+TIME impl=mpi P=8 total=13.788187
+PHASES P=8 coll=allreduce setup=0.011797 comp_mean=7.879329 comp_min=7.365451 comp_max=8.747402 ver_mean=5.733310 ver_min=4.887779 ver_max=6.275456 exch_mean=0.160593 exch_min=0.132176 exch_max=0.199173 final=0.002764
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica03 comp=8.747402 ver=4.887779 exch=0.138083
+RANKT rank=1 host=atlantica03 comp=8.376638 ver=5.241003 exch=0.155632
+RANKT rank=2 host=atlantica03 comp=8.151490 ver=5.472955 exch=0.148731
+RANKT rank=3 host=atlantica03 comp=7.935390 ver=5.649398 exch=0.188429
+RANKT rank=4 host=atlantica03 comp=7.390435 ver=6.183630 exch=0.199173
+RANKT rank=5 host=atlantica03 comp=7.548954 ver=6.038736 exch=0.185563
+RANKT rank=6 host=atlantica03 comp=7.518872 ver=6.117524 exch=0.136959
+RANKT rank=7 host=atlantica03 comp=7.365451 ver=6.275456 exch=0.132176
+### forte P=8 rep=6
+HOSTS P=8 nos=1 rank0=atlantica03
+TIME impl=mpi P=8 total=13.760571
+PHASES P=8 coll=allreduce setup=0.011747 comp_mean=7.866467 comp_min=7.364309 comp_max=8.703455 ver_mean=5.715427 ver_min=4.902851 ver_max=6.244067 exch_mean=0.163771 exch_min=0.137316 exch_max=0.202833 final=0.002787
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica03 comp=8.703455 ver=4.902851 exch=0.139327
+RANKT rank=1 host=atlantica03 comp=8.375618 ver=5.213608 exch=0.156418
+RANKT rank=2 host=atlantica03 comp=8.110657 ver=5.482621 exch=0.152316
+RANKT rank=3 host=atlantica03 comp=7.866886 ver=5.684017 exch=0.194648
+RANKT rank=4 host=atlantica03 comp=7.407597 ver=6.135279 exch=0.202833
+RANKT rank=5 host=atlantica03 comp=7.557911 ver=6.001148 exch=0.186615
+RANKT rank=6 host=atlantica03 comp=7.545298 ver=6.059826 exch=0.140696
+RANKT rank=7 host=atlantica03 comp=7.364309 ver=6.244067 exch=0.137316
+### forte P=8 rep=7
+HOSTS P=8 nos=1 rank0=atlantica03
+TIME impl=mpi P=8 total=13.830549
+PHASES P=8 coll=allreduce setup=0.011772 comp_mean=7.908986 comp_min=7.449342 comp_max=8.709483 ver_mean=5.740768 ver_min=4.963864 ver_max=6.229027 exch_mean=0.165740 exch_min=0.137149 exch_max=0.205280 final=0.002908
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica03 comp=8.709483 ver=4.963864 exch=0.142091
+RANKT rank=1 host=atlantica03 comp=8.361196 ver=5.293420 exch=0.160913
+RANKT rank=2 host=atlantica03 comp=8.138966 ver=5.520366 exch=0.156117
+RANKT rank=3 host=atlantica03 comp=7.879599 ver=5.740923 exch=0.194873
+RANKT rank=4 host=atlantica03 comp=7.473128 ver=6.137089 exch=0.205280
+RANKT rank=5 host=atlantica03 comp=7.632371 ver=5.995256 exch=0.187926
+RANKT rank=6 host=atlantica03 comp=7.627806 ver=6.046196 exch=0.141573
+RANKT rank=7 host=atlantica03 comp=7.449342 ver=6.229027 exch=0.137149
+### forte P=8 rep=8
+HOSTS P=8 nos=1 rank0=atlantica03
+TIME impl=mpi P=8 total=13.782896
+PHASES P=8 coll=allreduce setup=0.011792 comp_mean=7.870552 comp_min=7.397508 comp_max=8.700785 ver_mean=5.735237 ver_min=4.925669 ver_max=6.210139 exch_mean=0.162166 exch_min=0.132433 exch_max=0.198303 final=0.002777
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica03 comp=8.700785 ver=4.925669 exch=0.141546
+RANKT rank=1 host=atlantica03 comp=8.347328 ver=5.262163 exch=0.158519
+RANKT rank=2 host=atlantica03 comp=8.103717 ver=5.509917 exch=0.154338
+RANKT rank=3 host=atlantica03 comp=7.868615 ver=5.708958 exch=0.190300
+RANKT rank=4 host=atlantica03 comp=7.397508 ver=6.172085 exch=0.198303
+RANKT rank=5 host=atlantica03 comp=7.550753 ver=6.034649 exch=0.182583
+RANKT rank=6 host=atlantica03 comp=7.570443 ver=6.058314 exch=0.139304
+RANKT rank=7 host=atlantica03 comp=7.425272 ver=6.210139 exch=0.132433
+### forte P=8 rep=9
+HOSTS P=8 nos=1 rank0=atlantica03
+TIME impl=mpi P=8 total=13.826503
+PHASES P=8 coll=allreduce setup=0.011792 comp_mean=7.911646 comp_min=7.427633 comp_max=8.692336 ver_mean=5.734218 ver_min=4.978543 ver_max=6.251391 exch_mean=0.165684 exch_min=0.132537 exch_max=0.206138 final=0.002803
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica03 comp=8.692336 ver=4.978543 exch=0.140636
+RANKT rank=1 host=atlantica03 comp=8.388174 ver=5.263751 exch=0.159615
+RANKT rank=2 host=atlantica03 comp=8.183660 ver=5.467902 exch=0.159960
+RANKT rank=3 host=atlantica03 comp=7.916021 ver=5.697198 exch=0.198245
+RANKT rank=4 host=atlantica03 comp=7.448919 ver=6.156512 exch=0.206138
+RANKT rank=5 host=atlantica03 comp=7.623438 ver=6.000470 exch=0.187655
+RANKT rank=6 host=atlantica03 comp=7.612984 ver=6.057978 exch=0.140683
+RANKT rank=7 host=atlantica03 comp=7.427633 ver=6.251391 exch=0.132537
+### forte P=8 rep=10
+HOSTS P=8 nos=1 rank0=atlantica03
+TIME impl=mpi P=8 total=13.788407
+PHASES P=8 coll=allreduce setup=0.011789 comp_mean=7.890070 comp_min=7.371035 comp_max=8.713406 ver_mean=5.718864 ver_min=4.912600 ver_max=6.273337 exch_mean=0.164384 exch_min=0.128833 exch_max=0.203058 final=0.002941
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica03 comp=8.713406 ver=4.912600 exch=0.147344
+RANKT rank=1 host=atlantica03 comp=8.462070 ver=5.148543 exch=0.162750
+RANKT rank=2 host=atlantica03 comp=8.175097 ver=5.435931 exch=0.162230
+RANKT rank=3 host=atlantica03 comp=7.908271 ver=5.675116 exch=0.189950
+RANKT rank=4 host=atlantica03 comp=7.400091 ver=6.170170 exch=0.203058
+RANKT rank=5 host=atlantica03 comp=7.534810 ver=6.058453 exch=0.180064
+RANKT rank=6 host=atlantica03 comp=7.555776 ver=6.076759 exch=0.140846
+RANKT rank=7 host=atlantica03 comp=7.371035 ver=6.273337 exch=0.128833
+### forte P=16 rep=1
+HOSTS P=16 nos=2 rank0=atlantica03
+TIME impl=mpi P=16 total=6.772255
+PHASES P=16 coll=allreduce setup=0.005780 comp_mean=3.148677 comp_min=2.918197 comp_max=3.618593 ver_mean=3.278097 ver_min=2.440945 ver_max=3.660913 exch_mean=0.328447 exch_min=0.152461 exch_max=1.401424 final=0.002707
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica03 comp=3.618593 ver=2.948490 exch=0.196431
+RANKT rank=1 host=atlantica03 comp=3.571417 ver=3.009809 exch=0.172736
+RANKT rank=2 host=atlantica03 comp=3.414732 ver=3.144190 exch=0.195176
+RANKT rank=3 host=atlantica03 comp=3.391435 ver=3.163925 exch=0.198581
+RANKT rank=4 host=atlantica03 comp=3.142902 ver=3.414250 exch=0.197104
+RANKT rank=5 host=atlantica03 comp=3.129612 ver=3.456353 exch=0.168014
+RANKT rank=6 host=atlantica03 comp=3.101290 ver=2.965906 exch=0.686942
+RANKT rank=7 host=atlantica03 comp=3.111630 ver=2.912747 exch=0.729553
+RANKT rank=8 host=atlantica05 comp=2.921002 ver=2.440945 exch=1.401424
+RANKT rank=9 host=atlantica05 comp=2.918197 ver=3.660913 exch=0.174702
+RANKT rank=10 host=atlantica05 comp=2.923439 ver=3.627543 exch=0.203004
+RANKT rank=11 host=atlantica05 comp=2.924290 ver=3.634986 exch=0.194681
+RANKT rank=12 host=atlantica05 comp=3.036020 ver=3.497258 exch=0.221033
+RANKT rank=13 host=atlantica05 comp=3.074420 ver=3.503982 exch=0.175616
+RANKT rank=14 host=atlantica05 comp=3.047252 ver=3.519107 exch=0.187702
+RANKT rank=15 host=atlantica05 comp=3.052598 ver=3.549153 exch=0.152461
+### forte P=16 rep=2
+HOSTS P=16 nos=2 rank0=atlantica03
+TIME impl=mpi P=16 total=6.728084
+PHASES P=16 coll=allreduce setup=0.005776 comp_mean=3.147475 comp_min=2.926673 comp_max=3.576011 ver_mean=3.242704 ver_min=2.440918 ver_max=3.589480 exch_mean=0.319759 exch_min=0.160832 exch_max=1.350561 final=0.003780
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica03 comp=3.576011 ver=2.968885 exch=0.173403
+RANKT rank=1 host=atlantica03 comp=3.478477 ver=3.042286 exch=0.188184
+RANKT rank=2 host=atlantica03 comp=3.407341 ver=3.116719 exch=0.184813
+RANKT rank=3 host=atlantica03 comp=3.335124 ver=3.177190 exch=0.196435
+RANKT rank=4 host=atlantica03 comp=3.167459 ver=3.341623 exch=0.199857
+RANKT rank=5 host=atlantica03 comp=3.122559 ver=3.410289 exch=0.175999
+RANKT rank=6 host=atlantica03 comp=3.084611 ver=2.972138 exch=0.651913
+RANKT rank=7 host=atlantica03 comp=3.074780 ver=2.927390 exch=0.706370
+RANKT rank=8 host=atlantica05 comp=2.926673 ver=2.440918 exch=1.350561
+RANKT rank=9 host=atlantica05 comp=2.971447 ver=3.546440 exch=0.190779
+RANKT rank=10 host=atlantica05 comp=2.933400 ver=3.589480 exch=0.185920
+RANKT rank=11 host=atlantica05 comp=2.976487 ver=3.530947 exch=0.201216
+RANKT rank=12 host=atlantica05 comp=3.090917 ver=3.419972 exch=0.197925
+RANKT rank=13 host=atlantica05 comp=3.041588 ver=3.482333 exch=0.184833
+RANKT rank=14 host=atlantica05 comp=3.109611 ver=3.431984 exch=0.167107
+RANKT rank=15 host=atlantica05 comp=3.063123 ver=3.484672 exch=0.160832
+### forte P=16 rep=3
+HOSTS P=16 nos=2 rank0=atlantica03
+TIME impl=mpi P=16 total=6.744505
+PHASES P=16 coll=allreduce setup=0.005784 comp_mean=3.100648 comp_min=2.898828 comp_max=3.674345 ver_mean=3.288009 ver_min=2.353020 ver_max=3.618964 exch_mean=0.338604 exch_min=0.164385 exch_max=1.474365 final=0.002867
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica03 comp=3.674345 ver=2.877736 exch=0.183575
+RANKT rank=1 host=atlantica03 comp=3.554144 ver=2.975746 exch=0.196287
+RANKT rank=2 host=atlantica03 comp=3.393179 ver=3.148921 exch=0.183906
+RANKT rank=3 host=atlantica03 comp=3.359226 ver=3.151708 exch=0.215053
+RANKT rank=4 host=atlantica03 comp=3.028881 ver=3.508489 exch=0.188745
+RANKT rank=5 host=atlantica03 comp=3.011579 ver=3.527436 exch=0.187078
+RANKT rank=6 host=atlantica03 comp=3.026353 ver=2.992338 exch=0.707431
+RANKT rank=7 host=atlantica03 comp=3.001780 ver=2.954420 exch=0.769863
+RANKT rank=8 host=atlantica05 comp=2.907927 ver=2.353020 exch=1.474365
+RANKT rank=9 host=atlantica05 comp=2.914170 ver=3.612507 exch=0.199406
+RANKT rank=10 host=atlantica05 comp=2.928812 ver=3.618747 exch=0.178532
+RANKT rank=11 host=atlantica05 comp=2.898828 ver=3.618964 exch=0.208233
+RANKT rank=12 host=atlantica05 comp=3.030352 ver=3.496949 exch=0.198742
+RANKT rank=13 host=atlantica05 comp=2.963015 ver=3.570403 exch=0.192721
+RANKT rank=14 host=atlantica05 comp=2.973335 ver=3.588339 exch=0.164385
+RANKT rank=15 host=atlantica05 comp=2.944445 ver=3.612426 exch=0.169335
+### forte P=16 rep=4
+HOSTS P=16 nos=2 rank0=atlantica03
+TIME impl=mpi P=16 total=6.742165
+PHASES P=16 coll=allreduce setup=0.005783 comp_mean=3.129758 comp_min=2.981024 comp_max=3.580459 ver_mean=3.273173 ver_min=2.394013 ver_max=3.565285 exch_mean=0.321749 exch_min=0.166036 exch_max=1.356677 final=0.003209
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica03 comp=3.580459 ver=2.986442 exch=0.166036
+RANKT rank=1 host=atlantica03 comp=3.422303 ver=3.118164 exch=0.183083
+RANKT rank=2 host=atlantica03 comp=3.378601 ver=3.166319 exch=0.178735
+RANKT rank=3 host=atlantica03 comp=3.275862 ver=3.247770 exch=0.199824
+RANKT rank=4 host=atlantica03 comp=3.102097 ver=3.431709 exch=0.189966
+RANKT rank=5 host=atlantica03 comp=3.056102 ver=3.486020 exch=0.181327
+RANKT rank=6 host=atlantica03 comp=3.061192 ver=3.031886 exch=0.630544
+RANKT rank=7 host=atlantica03 comp=3.032795 ver=2.962623 exch=0.727872
+RANKT rank=8 host=atlantica05 comp=2.982016 ver=2.394013 exch=1.356677
+RANKT rank=9 host=atlantica05 comp=2.981024 ver=3.548699 exch=0.193787
+RANKT rank=10 host=atlantica05 comp=2.982204 ver=3.565285 exch=0.176166
+RANKT rank=11 host=atlantica05 comp=3.024199 ver=3.491006 exch=0.208152
+RANKT rank=12 host=atlantica05 comp=3.061561 ver=3.456377 exch=0.205727
+RANKT rank=13 host=atlantica05 comp=3.024436 ver=3.499922 exch=0.199049
+RANKT rank=14 host=atlantica05 comp=3.065757 ver=3.490768 exch=0.166950
+RANKT rank=15 host=atlantica05 comp=3.045516 ver=3.493761 exch=0.184095
+### forte P=16 rep=5
+HOSTS P=16 nos=2 rank0=atlantica03
+TIME impl=mpi P=16 total=6.787620
+PHASES P=16 coll=allreduce setup=0.005807 comp_mean=3.112595 comp_min=2.880907 comp_max=3.598613 ver_mean=3.319908 ver_min=2.382242 ver_max=3.708285 exch_mean=0.338232 exch_min=0.162887 exch_max=1.512364 final=0.002414
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica03 comp=3.598613 ver=3.001261 exch=0.179295
+RANKT rank=1 host=atlantica03 comp=3.496656 ver=3.102422 exch=0.170567
+RANKT rank=2 host=atlantica03 comp=3.303885 ver=3.273087 exch=0.192733
+RANKT rank=3 host=atlantica03 comp=3.331470 ver=3.249847 exch=0.188319
+RANKT rank=4 host=atlantica03 comp=3.094163 ver=3.475659 exch=0.199769
+RANKT rank=5 host=atlantica03 comp=3.104516 ver=3.500651 exch=0.164349
+RANKT rank=6 host=atlantica03 comp=3.075266 ver=2.960970 exch=0.733277
+RANKT rank=7 host=atlantica03 comp=3.067916 ver=2.921680 exch=0.779788
+RANKT rank=8 host=atlantica05 comp=2.884351 ver=2.382242 exch=1.512364
+RANKT rank=9 host=atlantica05 comp=2.880907 ver=3.708285 exch=0.180355
+RANKT rank=10 host=atlantica05 comp=2.909069 ver=3.668606 exch=0.191915
+RANKT rank=11 host=atlantica05 comp=2.889526 ver=3.685027 exch=0.194977
+RANKT rank=12 host=atlantica05 comp=3.043956 ver=3.517585 exch=0.208012
+RANKT rank=13 host=atlantica05 comp=3.044037 ver=3.542822 exch=0.182643
+RANKT rank=14 host=atlantica05 comp=3.036349 ver=3.562661 exch=0.170456
+RANKT rank=15 host=atlantica05 comp=3.040834 ver=3.565724 exch=0.162887
+### forte P=16 rep=6
+HOSTS P=16 nos=2 rank0=atlantica03
+TIME impl=mpi P=16 total=6.736135
+PHASES P=16 coll=allreduce setup=0.005785 comp_mean=3.111600 comp_min=2.911151 comp_max=3.500825 ver_mean=3.278478 ver_min=2.399302 ver_max=3.607403 exch_mean=0.328944 exch_min=0.169614 exch_max=1.416719 final=0.002717
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica03 comp=3.500825 ver=3.038475 exch=0.188078
+RANKT rank=1 host=atlantica03 comp=3.425001 ver=3.115251 exch=0.177661
+RANKT rank=2 host=atlantica03 comp=3.308826 ver=3.215935 exch=0.193091
+RANKT rank=3 host=atlantica03 comp=3.203495 ver=3.305036 exch=0.209381
+RANKT rank=4 host=atlantica03 comp=3.092002 ver=3.418362 exch=0.207759
+RANKT rank=5 host=atlantica03 comp=3.091197 ver=3.444795 exch=0.181734
+RANKT rank=6 host=atlantica03 comp=3.058282 ver=2.984457 exch=0.675078
+RANKT rank=7 host=atlantica03 comp=3.054733 ver=2.931146 exch=0.731763
+RANKT rank=8 host=atlantica05 comp=2.911151 ver=2.399302 exch=1.416719
+RANKT rank=9 host=atlantica05 comp=2.977710 ver=3.565827 exch=0.174385
+RANKT rank=10 host=atlantica05 comp=2.933519 ver=3.600283 exch=0.183990
+RANKT rank=11 host=atlantica05 comp=2.920986 ver=3.607403 exch=0.189380
+RANKT rank=12 host=atlantica05 comp=3.085829 ver=3.425252 exch=0.206949
+RANKT rank=13 host=atlantica05 comp=3.088925 ver=3.446999 exch=0.181832
+RANKT rank=14 host=atlantica05 comp=3.057229 ver=3.484845 exch=0.175693
+RANKT rank=15 host=atlantica05 comp=3.075884 ver=3.472274 exch=0.169614
+### forte P=16 rep=7
+HOSTS P=16 nos=2 rank0=atlantica03
+TIME impl=mpi P=16 total=6.725961
+PHASES P=16 coll=allreduce setup=0.005781 comp_mean=3.116724 comp_min=2.874746 comp_max=3.643382 ver_mean=3.264134 ver_min=2.428726 ver_max=3.626698 exch_mean=0.327311 exch_min=0.160689 exch_max=1.412881 final=0.003368
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica03 comp=3.643382 ver=2.892230 exch=0.180979
+RANKT rank=1 host=atlantica03 comp=3.446466 ver=3.078873 exch=0.181642
+RANKT rank=2 host=atlantica03 comp=3.382266 ver=3.136208 exch=0.188509
+RANKT rank=3 host=atlantica03 comp=3.312912 ver=3.185615 exch=0.208620
+RANKT rank=4 host=atlantica03 comp=3.093023 ver=3.427759 exch=0.186307
+RANKT rank=5 host=atlantica03 comp=3.093773 ver=3.426784 exch=0.186293
+RANKT rank=6 host=atlantica03 comp=3.115925 ver=2.924404 exch=0.666612
+RANKT rank=7 host=atlantica03 comp=3.070032 ver=2.894177 exch=0.742629
+RANKT rank=8 host=atlantica05 comp=2.874746 ver=2.428726 exch=1.412881
+RANKT rank=9 host=atlantica05 comp=2.913560 ver=3.609092 exch=0.184270
+RANKT rank=10 host=atlantica05 comp=2.899733 ver=3.626698 exch=0.180614
+RANKT rank=11 host=atlantica05 comp=2.933965 ver=3.573938 exch=0.199229
+RANKT rank=12 host=atlantica05 comp=3.000660 ver=3.507700 exch=0.198678
+RANKT rank=13 host=atlantica05 comp=3.061740 ver=3.459829 exch=0.185329
+RANKT rank=14 host=atlantica05 comp=3.012105 ver=3.534123 exch=0.160689
+RANKT rank=15 host=atlantica05 comp=3.013290 ver=3.519981 exch=0.173691
+### forte P=16 rep=8
+HOSTS P=16 nos=2 rank0=atlantica03
+TIME impl=mpi P=16 total=6.711350
+PHASES P=16 coll=allreduce setup=0.005779 comp_mean=3.157144 comp_min=2.902357 comp_max=3.571774 ver_mean=3.223333 ver_min=2.443845 ver_max=3.571736 exch_mean=0.313826 exch_min=0.158553 exch_max=1.356222 final=0.002710
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica03 comp=3.571774 ver=2.950651 exch=0.180210
+RANKT rank=1 host=atlantica03 comp=3.505524 ver=2.999287 exch=0.188465
+RANKT rank=2 host=atlantica03 comp=3.436492 ver=3.077352 exch=0.179189
+RANKT rank=3 host=atlantica03 comp=3.313864 ver=3.166046 exch=0.213275
+RANKT rank=4 host=atlantica03 comp=3.119320 ver=3.382118 exch=0.191875
+RANKT rank=5 host=atlantica03 comp=3.144328 ver=3.376444 exch=0.172202
+RANKT rank=6 host=atlantica03 comp=3.075634 ver=3.008342 exch=0.609135
+RANKT rank=7 host=atlantica03 comp=3.048202 ver=2.964435 exch=0.680347
+RANKT rank=8 host=atlantica05 comp=2.902357 ver=2.443845 exch=1.356222
+RANKT rank=9 host=atlantica05 comp=2.973225 ver=3.532499 exch=0.187412
+RANKT rank=10 host=atlantica05 comp=2.950472 ver=3.571736 exch=0.170920
+RANKT rank=11 host=atlantica05 comp=2.928658 ver=3.566284 exch=0.198195
+RANKT rank=12 host=atlantica05 comp=3.148976 ver=3.351957 exch=0.192360
+RANKT rank=13 host=atlantica05 comp=3.118238 ver=3.392147 exch=0.182693
+RANKT rank=14 host=atlantica05 comp=3.148024 ver=3.386471 exch=0.158553
+RANKT rank=15 host=atlantica05 comp=3.129214 ver=3.403713 exch=0.160160
+### forte P=16 rep=9
+HOSTS P=16 nos=2 rank0=atlantica03
+TIME impl=mpi P=16 total=6.658231
+PHASES P=16 coll=allreduce setup=0.005777 comp_mean=3.121414 comp_min=2.918808 comp_max=3.677996 ver_mean=3.210423 ver_min=2.394175 ver_max=3.519613 exch_mean=0.309581 exch_min=0.163290 exch_max=1.336513 final=0.002479
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica03 comp=3.677996 ver=2.806153 exch=0.165637
+RANKT rank=1 host=atlantica03 comp=3.565194 ver=2.902348 exch=0.172821
+RANKT rank=2 host=atlantica03 comp=3.438969 ver=3.033328 exch=0.167906
+RANKT rank=3 host=atlantica03 comp=3.425625 ver=3.022562 exch=0.192028
+RANKT rank=4 host=atlantica03 comp=3.016546 ver=3.434638 exch=0.189283
+RANKT rank=5 host=atlantica03 comp=3.117225 ver=3.349988 exch=0.173028
+RANKT rank=6 host=atlantica03 comp=2.985029 ver=3.062363 exch=0.592781
+RANKT rank=7 host=atlantica03 comp=2.986413 ver=2.995167 exch=0.658484
+RANKT rank=8 host=atlantica05 comp=2.918808 ver=2.394175 exch=1.336513
+RANKT rank=9 host=atlantica05 comp=2.934382 ver=3.516168 exch=0.189676
+RANKT rank=10 host=atlantica05 comp=2.952319 ver=3.508583 exch=0.179347
+RANKT rank=11 host=atlantica05 comp=2.934627 ver=3.507430 exch=0.198130
+RANKT rank=12 host=atlantica05 comp=3.047624 ver=3.394948 exch=0.197866
+RANKT rank=13 host=atlantica05 comp=2.971995 ver=3.474469 exch=0.193756
+RANKT rank=14 host=atlantica05 comp=3.032054 ver=3.444841 exch=0.163290
+RANKT rank=15 host=atlantica05 comp=2.937817 ver=3.519613 exch=0.182756
+### forte P=16 rep=10
+HOSTS P=16 nos=2 rank0=atlantica03
+TIME impl=mpi P=16 total=6.731365
+PHASES P=16 coll=allreduce setup=0.005786 comp_mean=3.140333 comp_min=2.949947 comp_max=3.603758 ver_mean=3.259324 ver_min=2.446292 ver_max=3.565863 exch_mean=0.314568 exch_min=0.160038 exch_max=1.326106 final=0.002802
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica03 comp=3.603758 ver=2.942987 exch=0.175812
+RANKT rank=1 host=atlantica03 comp=3.485847 ver=3.031030 exch=0.196253
+RANKT rank=2 host=atlantica03 comp=3.373286 ver=3.154117 exch=0.185646
+RANKT rank=3 host=atlantica03 comp=3.329289 ver=3.182657 exch=0.201169
+RANKT rank=4 host=atlantica03 comp=3.099664 ver=3.412062 exch=0.201474
+RANKT rank=5 host=atlantica03 comp=3.143617 ver=3.394013 exch=0.175338
+RANKT rank=6 host=atlantica03 comp=3.099822 ver=2.996889 exch=0.616257
+RANKT rank=7 host=atlantica03 comp=3.088934 ver=2.959244 exch=0.664706
+RANKT rank=8 host=atlantica05 comp=2.949947 ver=2.446292 exch=1.326106
+RANKT rank=9 host=atlantica05 comp=2.987665 ver=3.531894 exch=0.193526
+RANKT rank=10 host=atlantica05 comp=2.965022 ver=3.565863 exch=0.182208
+RANKT rank=11 host=atlantica05 comp=2.956218 ver=3.557384 exch=0.199480
+RANKT rank=12 host=atlantica05 comp=3.094956 ver=3.413161 exch=0.204981
+RANKT rank=13 host=atlantica05 comp=3.038646 ver=3.493895 exch=0.180489
+RANKT rank=14 host=atlantica05 comp=3.001179 ver=3.551697 exch=0.160038
+RANKT rank=15 host=atlantica05 comp=3.027478 ver=3.515991 exch=0.169610
+### forte P=32 rep=1
+HOSTS P=32 nos=4 rank0=atlantica01
+TIME impl=mpi P=32 total=6.456591
+PHASES P=32 coll=allreduce setup=0.002912 comp_mean=1.227492 comp_min=1.160538 comp_max=1.388373 ver_mean=4.657638 ver_min=0.251181 ver_max=5.087374 exch_mean=0.567063 exch_min=0.180782 exch_max=5.031931 final=0.000889
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica01 comp=1.388373 ver=4.820701 exch=0.243420
+RANKT rank=1 host=atlantica01 comp=1.364611 ver=4.861645 exch=0.226054
+RANKT rank=2 host=atlantica01 comp=1.376729 ver=4.868822 exch=0.206787
+RANKT rank=3 host=atlantica01 comp=1.332083 ver=4.917222 exch=0.202951
+RANKT rank=4 host=atlantica01 comp=1.289856 ver=4.912709 exch=0.249806
+RANKT rank=5 host=atlantica01 comp=1.263078 ver=4.988652 exch=0.200533
+RANKT rank=6 host=atlantica01 comp=1.267738 ver=4.532468 exch=0.652066
+RANKT rank=7 host=atlantica01 comp=1.239995 ver=4.582925 exch=0.629369
+RANKT rank=8 host=atlantica03 comp=1.233773 ver=3.998447 exch=1.220122
+RANKT rank=9 host=atlantica03 comp=1.213343 ver=4.976746 exch=0.262186
+RANKT rank=10 host=atlantica03 comp=1.268672 ver=4.939803 exch=0.243633
+RANKT rank=11 host=atlantica03 comp=1.218308 ver=5.043287 exch=0.190527
+RANKT rank=12 host=atlantica03 comp=1.199670 ver=4.980029 exch=0.272547
+RANKT rank=13 host=atlantica03 comp=1.217568 ver=5.036690 exch=0.197837
+RANKT rank=14 host=atlantica03 comp=1.186569 ver=4.827251 exch=0.438302
+RANKT rank=15 host=atlantica03 comp=1.182497 ver=4.805308 exch=0.464244
+RANKT rank=16 host=atlantica05 comp=1.186418 ver=3.953559 exch=1.312480
+RANKT rank=17 host=atlantica05 comp=1.205010 ver=5.023549 exch=0.223789
+RANKT rank=18 host=atlantica05 comp=1.197087 ver=5.032320 exch=0.222877
+RANKT rank=19 host=atlantica05 comp=1.184954 ver=5.078615 exch=0.188741
+RANKT rank=20 host=atlantica05 comp=1.218285 ver=4.985856 exch=0.248175
+RANKT rank=21 host=atlantica05 comp=1.214466 ver=5.040869 exch=0.196971
+RANKT rank=22 host=atlantica05 comp=1.176025 ver=3.560781 exch=1.715445
+RANKT rank=23 host=atlantica05 comp=1.160538 ver=3.602392 exch=1.689342
+RANKT rank=24 host=atlantica06 comp=1.168951 ver=0.251181 exch=5.031931
+RANKT rank=25 host=atlantica06 comp=1.192163 ver=5.032779 exch=0.227122
+RANKT rank=26 host=atlantica06 comp=1.191111 ver=5.055269 exch=0.205530
+RANKT rank=27 host=atlantica06 comp=1.199775 ver=5.061320 exch=0.190841
+RANKT rank=28 host=atlantica06 comp=1.183677 ver=5.045181 exch=0.223075
+RANKT rank=29 host=atlantica06 comp=1.181678 ver=5.076336 exch=0.193914
+RANKT rank=30 host=atlantica06 comp=1.192938 ver=5.064340 exch=0.194603
+RANKT rank=31 host=atlantica06 comp=1.183808 ver=5.087374 exch=0.180782
+### forte P=32 rep=2
+HOSTS P=32 nos=4 rank0=atlantica01
+TIME impl=mpi P=32 total=6.543670
+PHASES P=32 coll=allreduce setup=0.002898 comp_mean=1.229831 comp_min=1.171067 comp_max=1.421204 ver_mean=4.741130 ver_min=0.266607 ver_max=5.188609 exch_mean=0.568316 exch_min=0.160547 exch_max=5.071153 final=0.000858
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica01 comp=1.421204 ver=4.893027 exch=0.225395
+RANKT rank=1 host=atlantica01 comp=1.358368 ver=4.942756 exch=0.238281
+RANKT rank=2 host=atlantica01 comp=1.355828 ver=4.946446 exch=0.237055
+RANKT rank=3 host=atlantica01 comp=1.305422 ver=5.029575 exch=0.204391
+RANKT rank=4 host=atlantica01 comp=1.340012 ver=4.956997 exch=0.242308
+RANKT rank=5 host=atlantica01 comp=1.262955 ver=5.062035 exch=0.214405
+RANKT rank=6 host=atlantica01 comp=1.274552 ver=4.596107 exch=0.668769
+RANKT rank=7 host=atlantica01 comp=1.257295 ver=4.625340 exch=0.656660
+RANKT rank=8 host=atlantica03 comp=1.280733 ver=4.016088 exch=1.242547
+RANKT rank=9 host=atlantica03 comp=1.230239 ver=5.045426 exch=0.263550
+RANKT rank=10 host=atlantica03 comp=1.238243 ver=5.053622 exch=0.247286
+RANKT rank=11 host=atlantica03 comp=1.206924 ver=5.132924 exch=0.199437
+RANKT rank=12 host=atlantica03 comp=1.202475 ver=5.087495 exch=0.249343
+RANKT rank=13 host=atlantica03 comp=1.189953 ver=5.157822 exch=0.191604
+RANKT rank=14 host=atlantica03 comp=1.201670 ver=4.909801 exch=0.427687
+RANKT rank=15 host=atlantica03 comp=1.206992 ver=4.866899 exch=0.465267
+RANKT rank=16 host=atlantica05 comp=1.190771 ver=4.066835 exch=1.282010
+RANKT rank=17 host=atlantica05 comp=1.201806 ver=5.091115 exch=0.246443
+RANKT rank=18 host=atlantica05 comp=1.182510 ver=5.113959 exch=0.242848
+RANKT rank=19 host=atlantica05 comp=1.196448 ver=5.146391 exch=0.196627
+RANKT rank=20 host=atlantica05 comp=1.182754 ver=5.112275 exch=0.244322
+RANKT rank=21 host=atlantica05 comp=1.175244 ver=5.151370 exch=0.212661
+RANKT rank=22 host=atlantica05 comp=1.182814 ver=3.648670 exch=1.707867
+RANKT rank=23 host=atlantica05 comp=1.173165 ver=3.676094 exch=1.690077
+RANKT rank=24 host=atlantica06 comp=1.201435 ver=0.266607 exch=5.071153
+RANKT rank=25 host=atlantica06 comp=1.195820 ver=5.126966 exch=0.216272
+RANKT rank=26 host=atlantica06 comp=1.171067 ver=5.171811 exch=0.196054
+RANKT rank=27 host=atlantica06 comp=1.186564 ver=5.175534 exch=0.177015
+RANKT rank=28 host=atlantica06 comp=1.181673 ver=5.142438 exch=0.214979
+RANKT rank=29 host=atlantica06 comp=1.205556 ver=5.149940 exch=0.183620
+RANKT rank=30 host=atlantica06 comp=1.204163 ver=5.165194 exch=0.169616
+RANKT rank=31 host=atlantica06 comp=1.189930 ver=5.188609 exch=0.160547
+### forte P=32 rep=3
+HOSTS P=32 nos=4 rank0=atlantica01
+TIME impl=mpi P=32 total=6.516268
+PHASES P=32 coll=allreduce setup=0.002913 comp_mean=1.229836 comp_min=1.167113 comp_max=1.389412 ver_mean=4.709046 ver_min=0.247176 ver_max=5.171078 exch_mean=0.572977 exch_min=0.159457 exch_max=5.084939 final=0.000832
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica01 comp=1.389412 ver=4.890748 exch=0.232061
+RANKT rank=1 host=atlantica01 comp=1.363588 ver=4.894862 exch=0.253434
+RANKT rank=2 host=atlantica01 comp=1.354692 ver=4.947003 exch=0.210267
+RANKT rank=3 host=atlantica01 comp=1.319944 ver=4.993643 exch=0.198345
+RANKT rank=4 host=atlantica01 comp=1.310290 ver=4.927802 exch=0.273822
+RANKT rank=5 host=atlantica01 comp=1.265781 ver=5.037220 exch=0.208976
+RANKT rank=6 host=atlantica01 comp=1.282830 ver=4.547266 exch=0.681878
+RANKT rank=7 host=atlantica01 comp=1.237960 ver=4.612446 exch=0.661538
+RANKT rank=8 host=atlantica03 comp=1.232896 ver=4.010854 exch=1.268219
+RANKT rank=9 host=atlantica03 comp=1.219071 ver=5.028523 exch=0.264220
+RANKT rank=10 host=atlantica03 comp=1.230909 ver=5.017669 exch=0.263269
+RANKT rank=11 host=atlantica03 comp=1.217194 ver=5.096105 exch=0.198484
+RANKT rank=12 host=atlantica03 comp=1.222092 ver=4.996946 exch=0.292780
+RANKT rank=13 host=atlantica03 comp=1.217496 ver=5.097403 exch=0.196937
+RANKT rank=14 host=atlantica03 comp=1.237645 ver=4.799131 exch=0.474857
+RANKT rank=15 host=atlantica03 comp=1.207705 ver=4.844798 exch=0.459247
+RANKT rank=16 host=atlantica05 comp=1.179757 ver=4.042960 exch=1.289490
+RANKT rank=17 host=atlantica05 comp=1.198336 ver=5.070955 exch=0.242609
+RANKT rank=18 host=atlantica05 comp=1.192355 ver=5.104718 exch=0.214848
+RANKT rank=19 host=atlantica05 comp=1.227709 ver=5.100448 exch=0.183863
+RANKT rank=20 host=atlantica05 comp=1.205740 ver=5.042556 exch=0.263700
+RANKT rank=21 host=atlantica05 comp=1.170389 ver=5.133184 exch=0.208418
+RANKT rank=22 host=atlantica05 comp=1.185383 ver=3.623084 exch=1.703488
+RANKT rank=23 host=atlantica05 comp=1.167991 ver=3.664631 exch=1.679262
+RANKT rank=24 host=atlantica06 comp=1.179614 ver=0.247176 exch=5.084939
+RANKT rank=25 host=atlantica06 comp=1.181578 ver=5.111574 exch=0.218471
+RANKT rank=26 host=atlantica06 comp=1.217105 ver=5.101310 exch=0.193258
+RANKT rank=27 host=atlantica06 comp=1.167113 ver=5.163770 exch=0.180752
+RANKT rank=28 host=atlantica06 comp=1.183046 ver=5.114971 exch=0.213660
+RANKT rank=29 host=atlantica06 comp=1.193535 ver=5.133973 exch=0.184205
+RANKT rank=30 host=atlantica06 comp=1.214404 ver=5.120660 exch=0.176510
+RANKT rank=31 host=atlantica06 comp=1.181182 ver=5.171078 exch=0.159457
+### forte P=32 rep=4
+HOSTS P=32 nos=4 rank0=atlantica01
+TIME impl=mpi P=32 total=6.481566
+PHASES P=32 coll=allreduce setup=0.002915 comp_mean=1.232246 comp_min=1.158500 comp_max=1.438660 ver_mean=4.676622 ver_min=0.243839 ver_max=5.106811 exch_mean=0.568393 exch_min=0.168424 exch_max=5.042333 final=0.000874
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica01 comp=1.438660 ver=4.811103 exch=0.227756
+RANKT rank=1 host=atlantica01 comp=1.376459 ver=4.879998 exch=0.220971
+RANKT rank=2 host=atlantica01 comp=1.342646 ver=4.936051 exch=0.198692
+RANKT rank=3 host=atlantica01 comp=1.353384 ver=4.927522 exch=0.196475
+RANKT rank=4 host=atlantica01 comp=1.292028 ver=4.945568 exch=0.239675
+RANKT rank=5 host=atlantica01 comp=1.280446 ver=4.954926 exch=0.242033
+RANKT rank=6 host=atlantica01 comp=1.267605 ver=4.560889 exch=0.648860
+RANKT rank=7 host=atlantica01 comp=1.279391 ver=4.549492 exch=0.648422
+RANKT rank=8 host=atlantica03 comp=1.240250 ver=4.001220 exch=1.235888
+RANKT rank=9 host=atlantica03 comp=1.225379 ver=4.983984 exch=0.267874
+RANKT rank=10 host=atlantica03 comp=1.228248 ver=5.009581 exch=0.239339
+RANKT rank=11 host=atlantica03 comp=1.266859 ver=5.011054 exch=0.199388
+RANKT rank=12 host=atlantica03 comp=1.202639 ver=5.028371 exch=0.246367
+RANKT rank=13 host=atlantica03 comp=1.201939 ver=5.080880 exch=0.194360
+RANKT rank=14 host=atlantica03 comp=1.187256 ver=4.795146 exch=0.494794
+RANKT rank=15 host=atlantica03 comp=1.177869 ver=4.789187 exch=0.510078
+RANKT rank=16 host=atlantica05 comp=1.187364 ver=3.950408 exch=1.339706
+RANKT rank=17 host=atlantica05 comp=1.182843 ver=5.057686 exch=0.236813
+RANKT rank=18 host=atlantica05 comp=1.178726 ver=5.093673 exch=0.204922
+RANKT rank=19 host=atlantica05 comp=1.195269 ver=5.087688 exch=0.194395
+RANKT rank=20 host=atlantica05 comp=1.196005 ver=5.043012 exch=0.238356
+RANKT rank=21 host=atlantica05 comp=1.202281 ver=5.010916 exch=0.264268
+RANKT rank=22 host=atlantica05 comp=1.186081 ver=3.606436 exch=1.684789
+RANKT rank=23 host=atlantica05 comp=1.158500 ver=3.653066 exch=1.665753
+RANKT rank=24 host=atlantica06 comp=1.190919 ver=0.243839 exch=5.042333
+RANKT rank=25 host=atlantica06 comp=1.183233 ver=5.086257 exch=0.207443
+RANKT rank=26 host=atlantica06 comp=1.171262 ver=5.106811 exch=0.198904
+RANKT rank=27 host=atlantica06 comp=1.208881 ver=5.085496 exch=0.182748
+RANKT rank=28 host=atlantica06 comp=1.199946 ver=5.081965 exch=0.195239
+RANKT rank=29 host=atlantica06 comp=1.206995 ver=5.095616 exch=0.174449
+RANKT rank=30 host=atlantica06 comp=1.200361 ver=5.097622 exch=0.179068
+RANKT rank=31 host=atlantica06 comp=1.222142 ver=5.086441 exch=0.168424
+### forte P=32 rep=5
+HOSTS P=32 nos=4 rank0=atlantica01
+TIME impl=mpi P=32 total=6.461650
+PHASES P=32 coll=allreduce setup=0.002910 comp_mean=1.228289 comp_min=1.167583 comp_max=1.436301 ver_mean=4.668111 ver_min=0.240970 ver_max=5.125563 exch_mean=0.560803 exch_min=0.156982 exch_max=5.039885 final=0.001038
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica01 comp=1.436301 ver=4.810996 exch=0.210097
+RANKT rank=1 host=atlantica01 comp=1.406763 ver=4.840561 exch=0.209981
+RANKT rank=2 host=atlantica01 comp=1.349917 ver=4.895807 exch=0.211534
+RANKT rank=3 host=atlantica01 comp=1.315299 ver=4.968747 exch=0.173235
+RANKT rank=4 host=atlantica01 comp=1.290980 ver=4.909812 exch=0.256535
+RANKT rank=5 host=atlantica01 comp=1.269866 ver=4.959545 exch=0.227957
+RANKT rank=6 host=atlantica01 comp=1.259514 ver=4.585845 exch=0.611956
+RANKT rank=7 host=atlantica01 comp=1.237215 ver=4.604288 exch=0.615793
+RANKT rank=8 host=atlantica03 comp=1.229785 ver=4.000961 exch=1.226573
+RANKT rank=9 host=atlantica03 comp=1.217091 ver=5.002482 exch=0.237612
+RANKT rank=10 host=atlantica03 comp=1.206183 ver=4.995257 exch=0.255768
+RANKT rank=11 host=atlantica03 comp=1.210397 ver=5.067763 exch=0.178998
+RANKT rank=12 host=atlantica03 comp=1.204214 ver=5.006430 exch=0.246608
+RANKT rank=13 host=atlantica03 comp=1.232162 ver=5.007651 exch=0.217413
+RANKT rank=14 host=atlantica03 comp=1.225387 ver=4.775630 exch=0.456021
+RANKT rank=15 host=atlantica03 comp=1.198048 ver=4.783502 exch=0.475623
+RANKT rank=16 host=atlantica05 comp=1.173979 ver=3.982996 exch=1.300371
+RANKT rank=17 host=atlantica05 comp=1.203534 ver=5.032364 exch=0.221396
+RANKT rank=18 host=atlantica05 comp=1.176624 ver=5.075408 exch=0.205237
+RANKT rank=19 host=atlantica05 comp=1.232887 ver=5.044120 exch=0.180252
+RANKT rank=20 host=atlantica05 comp=1.187763 ver=5.015341 exch=0.254200
+RANKT rank=21 host=atlantica05 comp=1.172743 ver=5.062842 exch=0.221716
+RANKT rank=22 host=atlantica05 comp=1.168086 ver=3.597763 exch=1.691428
+RANKT rank=23 host=atlantica05 comp=1.167583 ver=3.612128 exch=1.677542
+RANKT rank=24 host=atlantica06 comp=1.176269 ver=0.240970 exch=5.039885
+RANKT rank=25 host=atlantica06 comp=1.204394 ver=5.039624 exch=0.212921
+RANKT rank=26 host=atlantica06 comp=1.187699 ver=5.053575 exch=0.215717
+RANKT rank=27 host=atlantica06 comp=1.190177 ver=5.081322 exch=0.185498
+RANKT rank=28 host=atlantica06 comp=1.194492 ver=5.039443 exch=0.223046
+RANKT rank=29 host=atlantica06 comp=1.190613 ver=5.087536 exch=0.178812
+RANKT rank=30 host=atlantica06 comp=1.214670 ver=5.073270 exch=0.168976
+RANKT rank=31 host=atlantica06 comp=1.174609 ver=5.125563 exch=0.156982
+### forte P=32 rep=6
+HOSTS P=32 nos=4 rank0=atlantica01
+TIME impl=mpi P=32 total=6.486373
+PHASES P=32 coll=allreduce setup=0.002907 comp_mean=1.225031 comp_min=1.169118 comp_max=1.419763 ver_mean=4.691405 ver_min=0.246675 ver_max=5.156898 exch_mean=0.565642 exch_min=0.156017 exch_max=5.059226 final=0.000857
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica01 comp=1.419763 ver=4.863804 exch=0.198751
+RANKT rank=1 host=atlantica01 comp=1.376591 ver=4.910034 exch=0.195600
+RANKT rank=2 host=atlantica01 comp=1.343885 ver=4.910349 exch=0.227947
+RANKT rank=3 host=atlantica01 comp=1.348075 ver=4.930269 exch=0.203797
+RANKT rank=4 host=atlantica01 comp=1.289659 ver=4.965788 exch=0.226697
+RANKT rank=5 host=atlantica01 comp=1.264248 ver=5.006113 exch=0.211799
+RANKT rank=6 host=atlantica01 comp=1.260040 ver=4.553421 exch=0.668837
+RANKT rank=7 host=atlantica01 comp=1.242500 ver=4.605888 exch=0.633683
+RANKT rank=8 host=atlantica03 comp=1.232768 ver=4.017228 exch=1.232056
+RANKT rank=9 host=atlantica03 comp=1.231528 ver=4.992974 exch=0.257506
+RANKT rank=10 host=atlantica03 comp=1.248542 ver=4.962878 exch=0.270649
+RANKT rank=11 host=atlantica03 comp=1.206516 ver=5.090038 exch=0.185482
+RANKT rank=12 host=atlantica03 comp=1.188229 ver=5.046221 exch=0.247713
+RANKT rank=13 host=atlantica03 comp=1.219830 ver=5.078219 exch=0.184039
+RANKT rank=14 host=atlantica03 comp=1.195799 ver=4.805635 exch=0.480607
+RANKT rank=15 host=atlantica03 comp=1.175323 ver=4.828460 exch=0.478280
+RANKT rank=16 host=atlantica05 comp=1.170577 ver=3.986614 exch=1.325104
+RANKT rank=17 host=atlantica05 comp=1.208781 ver=5.077277 exch=0.196097
+RANKT rank=18 host=atlantica05 comp=1.187252 ver=5.060431 exch=0.234472
+RANKT rank=19 host=atlantica05 comp=1.177457 ver=5.120787 exch=0.183958
+RANKT rank=20 host=atlantica05 comp=1.170883 ver=5.081065 exch=0.230167
+RANKT rank=21 host=atlantica05 comp=1.185512 ver=5.088123 exch=0.208554
+RANKT rank=22 host=atlantica05 comp=1.170290 ver=3.583884 exch=1.728066
+RANKT rank=23 host=atlantica05 comp=1.173301 ver=3.613033 exch=1.695722
+RANKT rank=24 host=atlantica06 comp=1.176059 ver=0.246675 exch=5.059226
+RANKT rank=25 host=atlantica06 comp=1.193157 ver=5.057707 exch=0.230982
+RANKT rank=26 host=atlantica06 comp=1.205392 ver=5.062882 exch=0.213615
+RANKT rank=27 host=atlantica06 comp=1.189749 ver=5.119011 exch=0.173050
+RANKT rank=28 host=atlantica06 comp=1.175879 ver=5.104828 exch=0.201049
+RANKT rank=29 host=atlantica06 comp=1.200817 ver=5.093937 exch=0.187120
+RANKT rank=30 host=atlantica06 comp=1.203480 ver=5.104484 exch=0.173903
+RANKT rank=31 host=atlantica06 comp=1.169118 ver=5.156898 exch=0.156017
+### forte P=32 rep=7
+HOSTS P=32 nos=4 rank0=atlantica01
+TIME impl=mpi P=32 total=6.469126
+PHASES P=32 coll=allreduce setup=0.002903 comp_mean=1.227394 comp_min=1.162231 comp_max=1.383944 ver_mean=4.670021 ver_min=0.242780 ver_max=5.111198 exch_mean=0.567318 exch_min=0.172272 exch_max=5.046978 final=0.000831
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica01 comp=1.383944 ver=4.870814 exch=0.210282
+RANKT rank=1 host=atlantica01 comp=1.357154 ver=4.871898 exch=0.235767
+RANKT rank=2 host=atlantica01 comp=1.376700 ver=4.871822 exch=0.216330
+RANKT rank=3 host=atlantica01 comp=1.335307 ver=4.932951 exch=0.196537
+RANKT rank=4 host=atlantica01 comp=1.292326 ver=4.953800 exch=0.218718
+RANKT rank=5 host=atlantica01 comp=1.266469 ver=4.978021 exch=0.220371
+RANKT rank=6 host=atlantica01 comp=1.275341 ver=4.531659 exch=0.657845
+RANKT rank=7 host=atlantica01 comp=1.252050 ver=4.566159 exch=0.646555
+RANKT rank=8 host=atlantica03 comp=1.234787 ver=3.976103 exch=1.253944
+RANKT rank=9 host=atlantica03 comp=1.234958 ver=4.948742 exch=0.280959
+RANKT rank=10 host=atlantica03 comp=1.209670 ver=5.002256 exch=0.252757
+RANKT rank=11 host=atlantica03 comp=1.206341 ver=5.076274 exch=0.182063
+RANKT rank=12 host=atlantica03 comp=1.223431 ver=4.974060 exch=0.267233
+RANKT rank=13 host=atlantica03 comp=1.202134 ver=5.072238 exch=0.190426
+RANKT rank=14 host=atlantica03 comp=1.197811 ver=4.819402 exch=0.447490
+RANKT rank=15 host=atlantica03 comp=1.198513 ver=4.806602 exch=0.459522
+RANKT rank=16 host=atlantica05 comp=1.211618 ver=3.930634 exch=1.322730
+RANKT rank=17 host=atlantica05 comp=1.183605 ver=5.060220 exch=0.221000
+RANKT rank=18 host=atlantica05 comp=1.214318 ver=5.019938 exch=0.230459
+RANKT rank=19 host=atlantica05 comp=1.207726 ver=5.067572 exch=0.189508
+RANKT rank=20 host=atlantica05 comp=1.174432 ver=5.060981 exch=0.229438
+RANKT rank=21 host=atlantica05 comp=1.182448 ver=5.062131 exch=0.220266
+RANKT rank=22 host=atlantica05 comp=1.162231 ver=3.596832 exch=1.705809
+RANKT rank=23 host=atlantica05 comp=1.167325 ver=3.616966 exch=1.680474
+RANKT rank=24 host=atlantica06 comp=1.174916 ver=0.242780 exch=5.046978
+RANKT rank=25 host=atlantica06 comp=1.182273 ver=5.055480 exch=0.226664
+RANKT rank=26 host=atlantica06 comp=1.203319 ver=5.060035 exch=0.201195
+RANKT rank=27 host=atlantica06 comp=1.193597 ver=5.098696 exch=0.172272
+RANKT rank=28 host=atlantica06 comp=1.177341 ver=5.086762 exch=0.200391
+RANKT rank=29 host=atlantica06 comp=1.197111 ver=5.070559 exch=0.196826
+RANKT rank=30 host=atlantica06 comp=1.223042 ver=5.047078 exch=0.194330
+RANKT rank=31 host=atlantica06 comp=1.174372 ver=5.111198 exch=0.179036
+### forte P=32 rep=8
+HOSTS P=32 nos=4 rank0=atlantica01
+TIME impl=mpi P=32 total=6.516166
+PHASES P=32 coll=allreduce setup=0.002904 comp_mean=1.229481 comp_min=1.161174 comp_max=1.423178 ver_mean=4.714665 ver_min=0.259281 ver_max=5.182982 exch_mean=0.567673 exch_min=0.151805 exch_max=5.060044 final=0.000852
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica01 comp=1.423178 ver=4.859991 exch=0.228947
+RANKT rank=1 host=atlantica01 comp=1.358196 ver=4.913512 exch=0.240234
+RANKT rank=2 host=atlantica01 comp=1.360243 ver=4.927570 exch=0.224186
+RANKT rank=3 host=atlantica01 comp=1.313111 ver=5.004997 exch=0.193710
+RANKT rank=4 host=atlantica01 comp=1.312340 ver=4.963402 exch=0.236144
+RANKT rank=5 host=atlantica01 comp=1.267703 ver=5.038295 exch=0.205873
+RANKT rank=6 host=atlantica01 comp=1.261701 ver=4.577442 exch=0.672682
+RANKT rank=7 host=atlantica01 comp=1.236642 ver=4.660714 exch=0.614589
+RANKT rank=8 host=atlantica03 comp=1.247784 ver=4.041362 exch=1.222879
+RANKT rank=9 host=atlantica03 comp=1.221576 ver=5.027187 exch=0.262967
+RANKT rank=10 host=atlantica03 comp=1.228665 ver=5.031043 exch=0.252072
+RANKT rank=11 host=atlantica03 comp=1.214516 ver=5.117844 exch=0.179417
+RANKT rank=12 host=atlantica03 comp=1.197214 ver=5.046485 exch=0.268264
+RANKT rank=13 host=atlantica03 comp=1.194455 ver=5.102748 exch=0.214630
+RANKT rank=14 host=atlantica03 comp=1.217100 ver=4.796804 exch=0.497830
+RANKT rank=15 host=atlantica03 comp=1.204505 ver=4.829440 exch=0.477785
+RANKT rank=16 host=atlantica05 comp=1.215100 ver=3.961664 exch=1.335211
+RANKT rank=17 host=atlantica05 comp=1.205320 ver=5.087525 exch=0.219044
+RANKT rank=18 host=atlantica05 comp=1.190191 ver=5.113768 exch=0.207994
+RANKT rank=19 host=atlantica05 comp=1.190757 ver=5.141552 exch=0.179545
+RANKT rank=20 host=atlantica05 comp=1.210530 ver=5.067787 exch=0.233606
+RANKT rank=21 host=atlantica05 comp=1.195962 ver=5.102146 exch=0.213752
+RANKT rank=22 host=atlantica05 comp=1.174966 ver=3.608382 exch=1.728462
+RANKT rank=23 host=atlantica05 comp=1.161535 ver=3.674657 exch=1.675697
+RANKT rank=24 host=atlantica06 comp=1.192433 ver=0.259281 exch=5.060044
+RANKT rank=25 host=atlantica06 comp=1.213490 ver=5.069948 exch=0.228069
+RANKT rank=26 host=atlantica06 comp=1.187279 ver=5.113063 exch=0.211252
+RANKT rank=27 host=atlantica06 comp=1.161174 ver=5.182982 exch=0.167455
+RANKT rank=28 host=atlantica06 comp=1.177749 ver=5.131943 exch=0.202030
+RANKT rank=29 host=atlantica06 comp=1.190220 ver=5.135350 exch=0.186056
+RANKT rank=30 host=atlantica06 comp=1.206075 ver=5.132190 exch=0.173306
+RANKT rank=31 host=atlantica06 comp=1.211686 ver=5.148193 exch=0.151805
+### forte P=32 rep=9
+HOSTS P=32 nos=4 rank0=atlantica01
+TIME impl=mpi P=32 total=6.507328
+PHASES P=32 coll=allreduce setup=0.002910 comp_mean=1.229000 comp_min=1.169371 comp_max=1.426305 ver_mean=4.699349 ver_min=0.249956 ver_max=5.149360 exch_mean=0.574667 exch_min=0.162365 exch_max=5.072921 final=0.000854
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica01 comp=1.426305 ver=4.853683 exch=0.223256
+RANKT rank=1 host=atlantica01 comp=1.394797 ver=4.897659 exch=0.210640
+RANKT rank=2 host=atlantica01 comp=1.362905 ver=4.924562 exch=0.215700
+RANKT rank=3 host=atlantica01 comp=1.344017 ver=4.950751 exch=0.208232
+RANKT rank=4 host=atlantica01 comp=1.289389 ver=4.954960 exch=0.258725
+RANKT rank=5 host=atlantica01 comp=1.299975 ver=5.006884 exch=0.196255
+RANKT rank=6 host=atlantica01 comp=1.260640 ver=4.551566 exch=0.690870
+RANKT rank=7 host=atlantica01 comp=1.243163 ver=4.604643 exch=0.655241
+RANKT rank=8 host=atlantica03 comp=1.251647 ver=4.001069 exch=1.250446
+RANKT rank=9 host=atlantica03 comp=1.211116 ver=5.034427 exch=0.257376
+RANKT rank=10 host=atlantica03 comp=1.230448 ver=4.965529 exch=0.307045
+RANKT rank=11 host=atlantica03 comp=1.206551 ver=5.110975 exch=0.185384
+RANKT rank=12 host=atlantica03 comp=1.193602 ver=5.046392 exch=0.263096
+RANKT rank=13 host=atlantica03 comp=1.188943 ver=5.149360 exch=0.164737
+RANKT rank=14 host=atlantica03 comp=1.209122 ver=4.777063 exch=0.516706
+RANKT rank=15 host=atlantica03 comp=1.175966 ver=4.819889 exch=0.507142
+RANKT rank=16 host=atlantica05 comp=1.191846 ver=3.993202 exch=1.318090
+RANKT rank=17 host=atlantica05 comp=1.187744 ver=5.117447 exch=0.198020
+RANKT rank=18 host=atlantica05 comp=1.194869 ver=5.094321 exch=0.213877
+RANKT rank=19 host=atlantica05 comp=1.183916 ver=5.119187 exch=0.199963
+RANKT rank=20 host=atlantica05 comp=1.230580 ver=5.019753 exch=0.252770
+RANKT rank=21 host=atlantica05 comp=1.171717 ver=5.140634 exch=0.190830
+RANKT rank=22 host=atlantica05 comp=1.194311 ver=3.558640 exch=1.750114
+RANKT rank=23 host=atlantica05 comp=1.189280 ver=3.627220 exch=1.686594
+RANKT rank=24 host=atlantica06 comp=1.180070 ver=0.249956 exch=5.072921
+RANKT rank=25 host=atlantica06 comp=1.172679 ver=5.108185 exch=0.221862
+RANKT rank=26 host=atlantica06 comp=1.169371 ver=5.107688 exch=0.225821
+RANKT rank=27 host=atlantica06 comp=1.174355 ver=5.140447 exch=0.188032
+RANKT rank=28 host=atlantica06 comp=1.181133 ver=5.096309 exch=0.225342
+RANKT rank=29 host=atlantica06 comp=1.210980 ver=5.111465 exch=0.180418
+RANKT rank=30 host=atlantica06 comp=1.207419 ver=5.103857 exch=0.191456
+RANKT rank=31 host=atlantica06 comp=1.199143 ver=5.141432 exch=0.162365
+### forte P=32 rep=10
+HOSTS P=32 nos=4 rank0=atlantica01
+TIME impl=mpi P=32 total=6.517569
+PHASES P=32 coll=allreduce setup=0.002914 comp_mean=1.224750 comp_min=1.164179 comp_max=1.388214 ver_mean=4.708307 ver_min=0.255841 ver_max=5.151340 exch_mean=0.580090 exch_min=0.163390 exch_max=5.072791 final=0.000874
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica01 comp=1.383618 ver=4.887983 exch=0.241901
+RANKT rank=1 host=atlantica01 comp=1.378430 ver=4.891884 exch=0.242992
+RANKT rank=2 host=atlantica01 comp=1.388214 ver=4.913933 exch=0.211109
+RANKT rank=3 host=atlantica01 comp=1.308980 ver=5.004303 exch=0.199991
+RANKT rank=4 host=atlantica01 comp=1.292943 ver=4.947129 exch=0.273179
+RANKT rank=5 host=atlantica01 comp=1.269960 ver=5.026516 exch=0.216778
+RANKT rank=6 host=atlantica01 comp=1.276730 ver=4.501205 exch=0.735374
+RANKT rank=7 host=atlantica01 comp=1.248989 ver=4.568834 exch=0.695311
+RANKT rank=8 host=atlantica03 comp=1.227869 ver=4.005916 exch=1.279383
+RANKT rank=9 host=atlantica03 comp=1.211548 ver=5.012727 exch=0.288994
+RANKT rank=10 host=atlantica03 comp=1.244387 ver=5.002350 exch=0.266302
+RANKT rank=11 host=atlantica03 comp=1.214822 ver=5.106370 exch=0.191817
+RANKT rank=12 host=atlantica03 comp=1.211897 ver=5.016379 exch=0.284783
+RANKT rank=13 host=atlantica03 comp=1.194874 ver=5.145039 exch=0.173204
+RANKT rank=14 host=atlantica03 comp=1.188632 ver=4.844631 exch=0.479951
+RANKT rank=15 host=atlantica03 comp=1.191471 ver=4.818719 exch=0.502869
+RANKT rank=16 host=atlantica05 comp=1.177683 ver=4.018486 exch=1.317185
+RANKT rank=17 host=atlantica05 comp=1.174124 ver=5.111326 exch=0.227862
+RANKT rank=18 host=atlantica05 comp=1.186399 ver=5.114805 exch=0.212074
+RANKT rank=19 host=atlantica05 comp=1.203131 ver=5.118737 exch=0.191317
+RANKT rank=20 host=atlantica05 comp=1.181267 ver=5.067826 exch=0.264268
+RANKT rank=21 host=atlantica05 comp=1.184356 ver=5.126831 exch=0.202112
+RANKT rank=22 host=atlantica05 comp=1.166457 ver=3.598302 exch=1.748456
+RANKT rank=23 host=atlantica05 comp=1.164179 ver=3.645178 exch=1.703764
+RANKT rank=24 host=atlantica06 comp=1.184226 ver=0.255841 exch=5.072791
+RANKT rank=25 host=atlantica06 comp=1.175693 ver=5.107886 exch=0.229396
+RANKT rank=26 host=atlantica06 comp=1.178799 ver=5.136025 exch=0.197992
+RANKT rank=27 host=atlantica06 comp=1.189709 ver=5.149546 exch=0.173629
+RANKT rank=28 host=atlantica06 comp=1.186729 ver=5.116185 exch=0.209986
+RANKT rank=29 host=atlantica06 comp=1.198973 ver=5.136193 exch=0.177787
+RANKT rank=30 host=atlantica06 comp=1.208631 ver=5.117399 exch=0.186936
+RANKT rank=31 host=atlantica06 comp=1.198284 ver=5.151340 exch=0.163390
+### forte P=64 rep=1
+HOSTS P=64 nos=4 rank0=atlantica01
+TIME impl=mpi P=64 total=6.709510
+PHASES P=64 coll=allreduce setup=0.002090 comp_mean=1.516414 comp_min=1.086222 comp_max=1.760142 ver_mean=4.715648 ver_min=0.336486 ver_max=5.231018 exch_mean=0.461272 exch_min=0.195589 exch_max=5.282855 final=0.000846
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica01 comp=1.760142 ver=4.649656 exch=0.296444
+RANKT rank=1 host=atlantica01 comp=1.752396 ver=4.641494 exch=0.301975
+RANKT rank=2 host=atlantica01 comp=1.740873 ver=4.697668 exch=0.257429
+RANKT rank=3 host=atlantica01 comp=1.731944 ver=4.733577 exch=0.229835
+RANKT rank=4 host=atlantica01 comp=1.717767 ver=4.653018 exch=0.325058
+RANKT rank=5 host=atlantica01 comp=1.709536 ver=4.661801 exch=0.315242
+RANKT rank=6 host=atlantica01 comp=1.672494 ver=4.762866 exch=0.250634
+RANKT rank=7 host=atlantica01 comp=1.676798 ver=4.790821 exch=0.218741
+RANKT rank=8 host=atlantica01 comp=1.635675 ver=4.654697 exch=0.415073
+RANKT rank=9 host=atlantica01 comp=1.639269 ver=4.697429 exch=0.359233
+RANKT rank=10 host=atlantica01 comp=1.612822 ver=4.789876 exch=0.293328
+RANKT rank=11 host=atlantica01 comp=1.611694 ver=4.823923 exch=0.259665
+RANKT rank=12 host=atlantica01 comp=1.588252 ver=4.685937 exch=0.421749
+RANKT rank=13 host=atlantica01 comp=1.614846 ver=4.569913 exch=0.501986
+RANKT rank=14 host=atlantica01 comp=1.584487 ver=4.492862 exch=0.608944
+RANKT rank=15 host=atlantica01 comp=1.573467 ver=4.651518 exch=0.461346
+RANKT rank=16 host=atlantica03 comp=1.303517 ver=3.784552 exch=1.617723
+RANKT rank=17 host=atlantica03 comp=1.322209 ver=4.968132 exch=0.405336
+RANKT rank=18 host=atlantica03 comp=1.518173 ver=4.842452 exch=0.334960
+RANKT rank=19 host=atlantica03 comp=1.515887 ver=4.954066 exch=0.225036
+RANKT rank=20 host=atlantica03 comp=1.551151 ver=4.813861 exch=0.331190
+RANKT rank=21 host=atlantica03 comp=1.532629 ver=4.808457 exch=0.345266
+RANKT rank=22 host=atlantica03 comp=1.543157 ver=4.893965 exch=0.248631
+RANKT rank=23 host=atlantica03 comp=1.523783 ver=4.914433 exch=0.247869
+RANKT rank=24 host=atlantica03 comp=1.519674 ver=4.747025 exch=0.438725
+RANKT rank=25 host=atlantica03 comp=1.509535 ver=4.813520 exch=0.372341
+RANKT rank=26 host=atlantica03 comp=1.515979 ver=4.928152 exch=0.251412
+RANKT rank=27 host=atlantica03 comp=1.521717 ver=4.966793 exch=0.206541
+RANKT rank=28 host=atlantica03 comp=1.535413 ver=4.880437 exch=0.280166
+RANKT rank=29 host=atlantica03 comp=1.518788 ver=4.895939 exch=0.271876
+RANKT rank=30 host=atlantica03 comp=1.496089 ver=4.751735 exch=0.438225
+RANKT rank=31 host=atlantica03 comp=1.496344 ver=4.733447 exch=0.456393
+RANKT rank=32 host=atlantica05 comp=1.306775 ver=4.065390 exch=1.334058
+RANKT rank=33 host=atlantica05 comp=1.289014 ver=5.107775 exch=0.299134
+RANKT rank=34 host=atlantica05 comp=1.514217 ver=4.928444 exch=0.253276
+RANKT rank=35 host=atlantica05 comp=1.478051 ver=4.995737 exch=0.221568
+RANKT rank=36 host=atlantica05 comp=1.500084 ver=4.900676 exch=0.295026
+RANKT rank=37 host=atlantica05 comp=1.477367 ver=4.899317 exch=0.309883
+RANKT rank=38 host=atlantica05 comp=1.464685 ver=4.942191 exch=0.278604
+RANKT rank=39 host=atlantica05 comp=1.536473 ver=4.932040 exch=0.217841
+RANKT rank=40 host=atlantica05 comp=1.502165 ver=4.812246 exch=0.391008
+RANKT rank=41 host=atlantica05 comp=1.465632 ver=4.890853 exch=0.339486
+RANKT rank=42 host=atlantica05 comp=1.498024 ver=4.931066 exch=0.266853
+RANKT rank=43 host=atlantica05 comp=1.487996 ver=4.977309 exch=0.230028
+RANKT rank=44 host=atlantica05 comp=1.490085 ver=4.806317 exch=0.399567
+RANKT rank=45 host=atlantica05 comp=1.482312 ver=4.695112 exch=0.509382
+RANKT rank=46 host=atlantica05 comp=1.470500 ver=3.502370 exch=1.713476
+RANKT rank=47 host=atlantica05 comp=1.475387 ver=3.631977 exch=1.579056
+RANKT rank=48 host=atlantica06 comp=1.086222 ver=0.336486 exch=5.282855
+RANKT rank=49 host=atlantica06 comp=1.139587 ver=5.231018 exch=0.324551
+RANKT rank=50 host=atlantica06 comp=1.489585 ver=4.938947 exch=0.266775
+RANKT rank=51 host=atlantica06 comp=1.471047 ver=5.018919 exch=0.204909
+RANKT rank=52 host=atlantica06 comp=1.489319 ver=4.938159 exch=0.268543
+RANKT rank=53 host=atlantica06 comp=1.481599 ver=4.970560 exch=0.233887
+RANKT rank=54 host=atlantica06 comp=1.479278 ver=4.998702 exch=0.207443
+RANKT rank=55 host=atlantica06 comp=1.487293 ver=4.957459 exch=0.241069
+RANKT rank=56 host=atlantica06 comp=1.484554 ver=4.958432 exch=0.262260
+RANKT rank=57 host=atlantica06 comp=1.476785 ver=4.977738 exch=0.240804
+RANKT rank=58 host=atlantica06 comp=1.486986 ver=5.012749 exch=0.195589
+RANKT rank=59 host=atlantica06 comp=1.494326 ver=4.996981 exch=0.203473
+RANKT rank=60 host=atlantica06 comp=1.521882 ver=4.896380 exch=0.277409
+RANKT rank=61 host=atlantica06 comp=1.511482 ver=4.901236 exch=0.273436
+RANKT rank=62 host=atlantica06 comp=1.485641 ver=4.991861 exch=0.208422
+RANKT rank=63 host=atlantica06 comp=1.479661 ver=5.003008 exch=0.203338
+### forte P=64 rep=2
+HOSTS P=64 nos=4 rank0=atlantica01
+TIME impl=mpi P=64 total=6.699179
+PHASES P=64 coll=allreduce setup=0.002100 comp_mean=1.516396 comp_min=1.067801 comp_max=1.752831 ver_mean=4.702093 ver_min=0.350217 ver_max=5.205778 exch_mean=0.464343 exch_min=0.194685 exch_max=5.277296 final=0.001009
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica01 comp=1.752831 ver=4.650169 exch=0.292753
+RANKT rank=1 host=atlantica01 comp=1.747527 ver=4.628370 exch=0.309387
+RANKT rank=2 host=atlantica01 comp=1.738507 ver=4.656668 exch=0.290247
+RANKT rank=3 host=atlantica01 comp=1.730823 ver=4.728664 exch=0.225139
+RANKT rank=4 host=atlantica01 comp=1.717754 ver=4.628777 exch=0.339121
+RANKT rank=5 host=atlantica01 comp=1.706714 ver=4.654971 exch=0.314241
+RANKT rank=6 host=atlantica01 comp=1.683267 ver=4.705880 exch=0.286631
+RANKT rank=7 host=atlantica01 comp=1.671181 ver=4.773017 exch=0.231502
+RANKT rank=8 host=atlantica01 comp=1.646918 ver=4.711500 exch=0.336787
+RANKT rank=9 host=atlantica01 comp=1.634575 ver=4.730927 exch=0.319630
+RANKT rank=10 host=atlantica01 comp=1.624743 ver=4.747143 exch=0.313165
+RANKT rank=11 host=atlantica01 comp=1.607590 ver=4.827544 exch=0.249596
+RANKT rank=12 host=atlantica01 comp=1.584417 ver=4.693133 exch=0.408003
+RANKT rank=13 host=atlantica01 comp=1.614694 ver=4.522037 exch=0.539314
+RANKT rank=14 host=atlantica01 comp=1.592943 ver=4.458520 exch=0.624586
+RANKT rank=15 host=atlantica01 comp=1.573130 ver=4.659419 exch=0.443331
+RANKT rank=16 host=atlantica03 comp=1.319005 ver=3.772068 exch=1.604519
+RANKT rank=17 host=atlantica03 comp=1.373884 ver=4.893192 exch=0.418103
+RANKT rank=18 host=atlantica03 comp=1.520268 ver=4.831847 exch=0.332976
+RANKT rank=19 host=atlantica03 comp=1.519662 ver=4.922409 exch=0.242412
+RANKT rank=20 host=atlantica03 comp=1.542751 ver=4.791104 exch=0.351640
+RANKT rank=21 host=atlantica03 comp=1.536255 ver=4.785764 exch=0.353807
+RANKT rank=22 host=atlantica03 comp=1.537475 ver=4.859564 exch=0.278417
+RANKT rank=23 host=atlantica03 comp=1.532186 ver=4.902692 exch=0.240485
+RANKT rank=24 host=atlantica03 comp=1.519830 ver=4.715000 exch=0.460075
+RANKT rank=25 host=atlantica03 comp=1.509193 ver=4.816967 exch=0.359170
+RANKT rank=26 host=atlantica03 comp=1.498088 ver=4.917325 exch=0.269345
+RANKT rank=27 host=atlantica03 comp=1.536260 ver=4.926380 exch=0.221710
+RANKT rank=28 host=atlantica03 comp=1.517190 ver=4.860475 exch=0.307990
+RANKT rank=29 host=atlantica03 comp=1.507770 ver=4.907628 exch=0.260683
+RANKT rank=30 host=atlantica03 comp=1.492470 ver=4.726628 exch=0.456617
+RANKT rank=31 host=atlantica03 comp=1.500471 ver=4.703118 exch=0.471986
+RANKT rank=32 host=atlantica05 comp=1.290167 ver=4.082469 exch=1.323124
+RANKT rank=33 host=atlantica05 comp=1.290592 ver=5.115303 exch=0.279445
+RANKT rank=34 host=atlantica05 comp=1.502014 ver=4.919739 exch=0.263785
+RANKT rank=35 host=atlantica05 comp=1.488079 ver=4.976744 exch=0.219827
+RANKT rank=36 host=atlantica05 comp=1.486297 ver=4.893331 exch=0.306110
+RANKT rank=37 host=atlantica05 comp=1.479992 ver=4.887593 exch=0.308370
+RANKT rank=38 host=atlantica05 comp=1.444351 ver=4.958349 exch=0.272997
+RANKT rank=39 host=atlantica05 comp=1.548491 ver=4.898655 exch=0.228486
+RANKT rank=40 host=atlantica05 comp=1.484435 ver=4.882234 exch=0.328461
+RANKT rank=41 host=atlantica05 comp=1.489306 ver=4.909387 exch=0.286519
+RANKT rank=42 host=atlantica05 comp=1.513290 ver=4.894276 exch=0.277390
+RANKT rank=43 host=atlantica05 comp=1.477225 ver=4.982289 exch=0.225174
+RANKT rank=44 host=atlantica05 comp=1.498212 ver=4.812260 exch=0.375131
+RANKT rank=45 host=atlantica05 comp=1.480107 ver=4.678417 exch=0.517571
+RANKT rank=46 host=atlantica05 comp=1.474878 ver=3.433960 exch=1.767225
+RANKT rank=47 host=atlantica05 comp=1.472952 ver=3.610905 exch=1.592064
+RANKT rank=48 host=atlantica06 comp=1.067801 ver=0.350217 exch=5.277296
+RANKT rank=49 host=atlantica06 comp=1.146778 ver=5.205778 exch=0.332141
+RANKT rank=50 host=atlantica06 comp=1.482171 ver=4.926245 exch=0.276433
+RANKT rank=51 host=atlantica06 comp=1.458448 ver=4.984368 exch=0.241510
+RANKT rank=52 host=atlantica06 comp=1.526289 ver=4.903223 exch=0.255677
+RANKT rank=53 host=atlantica06 comp=1.456576 ver=4.953525 exch=0.265527
+RANKT rank=54 host=atlantica06 comp=1.482593 ver=4.972086 exch=0.220535
+RANKT rank=55 host=atlantica06 comp=1.495222 ver=4.969210 exch=0.210790
+RANKT rank=56 host=atlantica06 comp=1.491105 ver=4.931119 exch=0.272701
+RANKT rank=57 host=atlantica06 comp=1.479700 ver=4.976142 exch=0.229349
+RANKT rank=58 host=atlantica06 comp=1.496915 ver=4.992933 exch=0.194685
+RANKT rank=59 host=atlantica06 comp=1.496285 ver=4.973813 exch=0.214069
+RANKT rank=60 host=atlantica06 comp=1.486510 ver=4.930605 exch=0.268183
+RANKT rank=61 host=atlantica06 comp=1.508539 ver=4.879364 exch=0.287157
+RANKT rank=62 host=atlantica06 comp=1.482587 ver=4.959234 exch=0.233747
+RANKT rank=63 host=atlantica06 comp=1.481058 ver=4.981305 exch=0.213112
+### forte P=64 rep=3
+HOSTS P=64 nos=4 rank0=atlantica01
+TIME impl=mpi P=64 total=6.664827
+PHASES P=64 coll=allreduce setup=0.002105 comp_mean=1.514769 comp_min=1.084638 comp_max=1.761904 ver_mean=4.675888 ver_min=0.330672 ver_max=5.236893 exch_mean=0.457847 exch_min=0.196621 exch_max=5.245699 final=0.000918
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica01 comp=1.761904 ver=4.565196 exch=0.334359
+RANKT rank=1 host=atlantica01 comp=1.760221 ver=4.606761 exch=0.284136
+RANKT rank=2 host=atlantica01 comp=1.752031 ver=4.642248 exch=0.256893
+RANKT rank=3 host=atlantica01 comp=1.738149 ver=4.691490 exch=0.220916
+RANKT rank=4 host=atlantica01 comp=1.718393 ver=4.621864 exch=0.310893
+RANKT rank=5 host=atlantica01 comp=1.702540 ver=4.615169 exch=0.323963
+RANKT rank=6 host=atlantica01 comp=1.678872 ver=4.690473 exch=0.271797
+RANKT rank=7 host=atlantica01 comp=1.665928 ver=4.739416 exch=0.235776
+RANKT rank=8 host=atlantica01 comp=1.645514 ver=4.583887 exch=0.431338
+RANKT rank=9 host=atlantica01 comp=1.632350 ver=4.673880 exch=0.344720
+RANKT rank=10 host=atlantica01 comp=1.625863 ver=4.700922 exch=0.324268
+RANKT rank=11 host=atlantica01 comp=1.605275 ver=4.809835 exch=0.235451
+RANKT rank=12 host=atlantica01 comp=1.591542 ver=4.660669 exch=0.398933
+RANKT rank=13 host=atlantica01 comp=1.609119 ver=4.561674 exch=0.471073
+RANKT rank=14 host=atlantica01 comp=1.586335 ver=4.445810 exch=0.609390
+RANKT rank=15 host=atlantica01 comp=1.575481 ver=4.610133 exch=0.455802
+RANKT rank=16 host=atlantica03 comp=1.304558 ver=3.784979 exch=1.571656
+RANKT rank=17 host=atlantica03 comp=1.313337 ver=4.938706 exch=0.398913
+RANKT rank=18 host=atlantica03 comp=1.516504 ver=4.803738 exch=0.330749
+RANKT rank=19 host=atlantica03 comp=1.518861 ver=4.901636 exch=0.229796
+RANKT rank=20 host=atlantica03 comp=1.528513 ver=4.769383 exch=0.353528
+RANKT rank=21 host=atlantica03 comp=1.535338 ver=4.773392 exch=0.332760
+RANKT rank=22 host=atlantica03 comp=1.534494 ver=4.831892 exch=0.274382
+RANKT rank=23 host=atlantica03 comp=1.541783 ver=4.819193 exch=0.279621
+RANKT rank=24 host=atlantica03 comp=1.506903 ver=4.725153 exch=0.428664
+RANKT rank=25 host=atlantica03 comp=1.514011 ver=4.786153 exch=0.350417
+RANKT rank=26 host=atlantica03 comp=1.536691 ver=4.847449 exch=0.266130
+RANKT rank=27 host=atlantica03 comp=1.493814 ver=4.927556 exch=0.228797
+RANKT rank=28 host=atlantica03 comp=1.493131 ver=4.874938 exch=0.283318
+RANKT rank=29 host=atlantica03 comp=1.527168 ver=4.844347 exch=0.270207
+RANKT rank=30 host=atlantica03 comp=1.490711 ver=4.697288 exch=0.453190
+RANKT rank=31 host=atlantica03 comp=1.498417 ver=4.707083 exch=0.435678
+RANKT rank=32 host=atlantica05 comp=1.286431 ver=4.036940 exch=1.338180
+RANKT rank=33 host=atlantica05 comp=1.290408 ver=5.083225 exch=0.277460
+RANKT rank=34 host=atlantica05 comp=1.512649 ver=4.875786 exch=0.262758
+RANKT rank=35 host=atlantica05 comp=1.478808 ver=4.953689 exch=0.218045
+RANKT rank=36 host=atlantica05 comp=1.482332 ver=4.881256 exch=0.287653
+RANKT rank=37 host=atlantica05 comp=1.477601 ver=4.860254 exch=0.303862
+RANKT rank=38 host=atlantica05 comp=1.494979 ver=4.869560 exch=0.276606
+RANKT rank=39 host=atlantica05 comp=1.487187 ver=4.932442 exch=0.221486
+RANKT rank=40 host=atlantica05 comp=1.536496 ver=4.713089 exch=0.411129
+RANKT rank=41 host=atlantica05 comp=1.428883 ver=4.896431 exch=0.325810
+RANKT rank=42 host=atlantica05 comp=1.503249 ver=4.885127 exch=0.262644
+RANKT rank=43 host=atlantica05 comp=1.485728 ver=4.964107 exch=0.200753
+RANKT rank=44 host=atlantica05 comp=1.485961 ver=4.801192 exch=0.364122
+RANKT rank=45 host=atlantica05 comp=1.484119 ver=4.675316 exch=0.482539
+RANKT rank=46 host=atlantica05 comp=1.486724 ver=3.431014 exch=1.723757
+RANKT rank=47 host=atlantica05 comp=1.475628 ver=3.583274 exch=1.582583
+RANKT rank=48 host=atlantica06 comp=1.084638 ver=0.330672 exch=5.245699
+RANKT rank=49 host=atlantica06 comp=1.110773 ver=5.236893 exch=0.302905
+RANKT rank=50 host=atlantica06 comp=1.485452 ver=4.869682 exch=0.295510
+RANKT rank=51 host=atlantica06 comp=1.465869 ver=4.970315 exch=0.213921
+RANKT rank=52 host=atlantica06 comp=1.526956 ver=4.895431 exch=0.228930
+RANKT rank=53 host=atlantica06 comp=1.452894 ver=4.937625 exch=0.250597
+RANKT rank=54 host=atlantica06 comp=1.483083 ver=4.952571 exch=0.204956
+RANKT rank=55 host=atlantica06 comp=1.487799 ver=4.950139 exch=0.202635
+RANKT rank=56 host=atlantica06 comp=1.515262 ver=4.887624 exch=0.257550
+RANKT rank=57 host=atlantica06 comp=1.460771 ver=4.967844 exch=0.221763
+RANKT rank=58 host=atlantica06 comp=1.487143 ver=4.944564 exch=0.218326
+RANKT rank=59 host=atlantica06 comp=1.489624 ver=4.958015 exch=0.202261
+RANKT rank=60 host=atlantica06 comp=1.507467 ver=4.897263 exch=0.246425
+RANKT rank=61 host=atlantica06 comp=1.520672 ver=4.849702 exch=0.271007
+RANKT rank=62 host=atlantica06 comp=1.480879 ver=4.954020 exch=0.206193
+RANKT rank=63 host=atlantica06 comp=1.484968 ver=4.959488 exch=0.196621
+### forte P=64 rep=4
+HOSTS P=64 nos=4 rank0=atlantica01
+TIME impl=mpi P=64 total=6.690402
+PHASES P=64 coll=allreduce setup=0.002098 comp_mean=1.514268 comp_min=1.075630 comp_max=1.750323 ver_mean=4.693416 ver_min=0.341747 ver_max=5.210101 exch_mean=0.466377 exch_min=0.183029 exch_max=5.269248 final=0.000904
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica01 comp=1.750323 ver=4.654438 exch=0.282362
+RANKT rank=1 host=atlantica01 comp=1.741414 ver=4.593100 exch=0.341895
+RANKT rank=2 host=atlantica01 comp=1.749774 ver=4.578303 exch=0.348444
+RANKT rank=3 host=atlantica01 comp=1.720110 ver=4.744634 exch=0.211150
+RANKT rank=4 host=atlantica01 comp=1.714746 ver=4.636251 exch=0.326094
+RANKT rank=5 host=atlantica01 comp=1.700829 ver=4.604597 exch=0.361876
+RANKT rank=6 host=atlantica01 comp=1.655267 ver=4.674465 exch=0.337096
+RANKT rank=7 host=atlantica01 comp=1.686737 ver=4.706349 exch=0.274003
+RANKT rank=8 host=atlantica01 comp=1.641023 ver=4.556421 exch=0.488973
+RANKT rank=9 host=atlantica01 comp=1.624884 ver=4.685239 exch=0.366017
+RANKT rank=10 host=atlantica01 comp=1.613100 ver=4.782341 exch=0.280581
+RANKT rank=11 host=atlantica01 comp=1.614783 ver=4.818185 exch=0.242859
+RANKT rank=12 host=atlantica01 comp=1.601662 ver=4.693608 exch=0.381551
+RANKT rank=13 host=atlantica01 comp=1.596794 ver=4.586049 exch=0.484697
+RANKT rank=14 host=atlantica01 comp=1.585552 ver=4.487284 exch=0.594298
+RANKT rank=15 host=atlantica01 comp=1.575187 ver=4.605724 exch=0.485999
+RANKT rank=16 host=atlantica03 comp=1.303055 ver=3.780627 exch=1.602960
+RANKT rank=17 host=atlantica03 comp=1.311311 ver=4.952220 exch=0.412669
+RANKT rank=18 host=atlantica03 comp=1.508735 ver=4.847959 exch=0.319590
+RANKT rank=19 host=atlantica03 comp=1.549914 ver=4.872594 exch=0.253125
+RANKT rank=20 host=atlantica03 comp=1.557639 ver=4.809014 exch=0.310335
+RANKT rank=21 host=atlantica03 comp=1.521530 ver=4.795125 exch=0.350422
+RANKT rank=22 host=atlantica03 comp=1.541438 ver=4.857719 exch=0.267365
+RANKT rank=23 host=atlantica03 comp=1.537630 ver=4.895042 exch=0.233882
+RANKT rank=24 host=atlantica03 comp=1.508094 ver=4.769397 exch=0.408804
+RANKT rank=25 host=atlantica03 comp=1.523134 ver=4.805494 exch=0.347766
+RANKT rank=26 host=atlantica03 comp=1.509085 ver=4.917108 exch=0.250251
+RANKT rank=27 host=atlantica03 comp=1.513771 ver=4.948667 exch=0.213294
+RANKT rank=28 host=atlantica03 comp=1.507942 ver=4.890285 exch=0.278817
+RANKT rank=29 host=atlantica03 comp=1.506869 ver=4.859569 exch=0.300846
+RANKT rank=30 host=atlantica03 comp=1.518094 ver=4.705477 exch=0.443203
+RANKT rank=31 host=atlantica03 comp=1.484099 ver=4.727817 exch=0.455081
+RANKT rank=32 host=atlantica05 comp=1.292392 ver=4.066768 exch=1.327984
+RANKT rank=33 host=atlantica05 comp=1.295869 ver=5.082390 exch=0.298148
+RANKT rank=34 host=atlantica05 comp=1.495479 ver=4.894669 exch=0.286271
+RANKT rank=35 host=atlantica05 comp=1.497468 ver=4.964915 exch=0.213506
+RANKT rank=36 host=atlantica05 comp=1.487274 ver=4.895433 exch=0.294328
+RANKT rank=37 host=atlantica05 comp=1.488436 ver=4.843645 exch=0.334993
+RANKT rank=38 host=atlantica05 comp=1.479312 ver=4.903050 exch=0.284449
+RANKT rank=39 host=atlantica05 comp=1.508232 ver=4.946019 exch=0.212806
+RANKT rank=40 host=atlantica05 comp=1.482582 ver=4.803377 exch=0.400534
+RANKT rank=41 host=atlantica05 comp=1.488891 ver=4.869534 exch=0.317730
+RANKT rank=42 host=atlantica05 comp=1.476159 ver=4.946392 exch=0.253526
+RANKT rank=43 host=atlantica05 comp=1.507982 ver=4.948117 exch=0.219733
+RANKT rank=44 host=atlantica05 comp=1.528321 ver=4.782882 exch=0.365742
+RANKT rank=45 host=atlantica05 comp=1.452866 ver=4.727471 exch=0.487247
+RANKT rank=46 host=atlantica05 comp=1.491177 ver=3.458740 exch=1.717282
+RANKT rank=47 host=atlantica05 comp=1.465591 ver=3.592958 exch=1.608273
+RANKT rank=48 host=atlantica06 comp=1.075630 ver=0.341747 exch=5.269248
+RANKT rank=49 host=atlantica06 comp=1.152634 ver=5.210101 exch=0.312823
+RANKT rank=50 host=atlantica06 comp=1.484544 ver=4.928634 exch=0.262948
+RANKT rank=51 host=atlantica06 comp=1.475653 ver=4.984879 exch=0.215035
+RANKT rank=52 host=atlantica06 comp=1.493962 ver=4.939074 exch=0.243744
+RANKT rank=53 host=atlantica06 comp=1.479777 ver=4.933378 exch=0.253742
+RANKT rank=54 host=atlantica06 comp=1.464183 ver=4.961276 exch=0.240919
+RANKT rank=55 host=atlantica06 comp=1.492622 ver=4.940825 exch=0.232796
+RANKT rank=56 host=atlantica06 comp=1.484962 ver=4.889269 exch=0.311789
+RANKT rank=57 host=atlantica06 comp=1.475474 ver=4.969971 exch=0.230830
+RANKT rank=58 host=atlantica06 comp=1.534562 ver=4.934765 exch=0.206823
+RANKT rank=59 host=atlantica06 comp=1.462531 ver=4.973765 exch=0.239302
+RANKT rank=60 host=atlantica06 comp=1.453032 ver=4.968518 exch=0.255051
+RANKT rank=61 host=atlantica06 comp=1.506345 ver=4.881866 exch=0.278449
+RANKT rank=62 host=atlantica06 comp=1.470435 ver=4.963509 exch=0.232741
+RANKT rank=63 host=atlantica06 comp=1.494234 ver=4.989582 exch=0.183029
+### forte P=64 rep=5
+HOSTS P=64 nos=4 rank0=atlantica01
+TIME impl=mpi P=64 total=6.680937
+PHASES P=64 coll=allreduce setup=0.002081 comp_mean=1.517150 comp_min=1.068983 comp_max=1.758887 ver_mean=4.683316 ver_min=0.329521 ver_max=5.236998 exch_mean=0.464361 exch_min=0.203013 exch_max=5.278893 final=0.000842
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica01 comp=1.758887 ver=4.621551 exch=0.297313
+RANKT rank=1 host=atlantica01 comp=1.749230 ver=4.624730 exch=0.293328
+RANKT rank=2 host=atlantica01 comp=1.748936 ver=4.635959 exch=0.282496
+RANKT rank=3 host=atlantica01 comp=1.731704 ver=4.724137 exch=0.210727
+RANKT rank=4 host=atlantica01 comp=1.712771 ver=4.642983 exch=0.311831
+RANKT rank=5 host=atlantica01 comp=1.698702 ver=4.603592 exch=0.355640
+RANKT rank=6 host=atlantica01 comp=1.675086 ver=4.673226 exch=0.309201
+RANKT rank=7 host=atlantica01 comp=1.677077 ver=4.729857 exch=0.250721
+RANKT rank=8 host=atlantica01 comp=1.639901 ver=4.613147 exch=0.424084
+RANKT rank=9 host=atlantica01 comp=1.632473 ver=4.689756 exch=0.344801
+RANKT rank=10 host=atlantica01 comp=1.617342 ver=4.775422 exch=0.274502
+RANKT rank=11 host=atlantica01 comp=1.618688 ver=4.820800 exch=0.227268
+RANKT rank=12 host=atlantica01 comp=1.600369 ver=4.606883 exch=0.460287
+RANKT rank=13 host=atlantica01 comp=1.593859 ver=4.563508 exch=0.500626
+RANKT rank=14 host=atlantica01 comp=1.597299 ver=4.439844 exch=0.620526
+RANKT rank=15 host=atlantica01 comp=1.573090 ver=4.623667 exch=0.460832
+RANKT rank=16 host=atlantica03 comp=1.318453 ver=3.731182 exch=1.627997
+RANKT rank=17 host=atlantica03 comp=1.348899 ver=4.860405 exch=0.457755
+RANKT rank=18 host=atlantica03 comp=1.509842 ver=4.804749 exch=0.352669
+RANKT rank=19 host=atlantica03 comp=1.546584 ver=4.858686 exch=0.261109
+RANKT rank=20 host=atlantica03 comp=1.556690 ver=4.766144 exch=0.344966
+RANKT rank=21 host=atlantica03 comp=1.531976 ver=4.798767 exch=0.327026
+RANKT rank=22 host=atlantica03 comp=1.538790 ver=4.869007 exch=0.249518
+RANKT rank=23 host=atlantica03 comp=1.528479 ver=4.901736 exch=0.227016
+RANKT rank=24 host=atlantica03 comp=1.508291 ver=4.761532 exch=0.407246
+RANKT rank=25 host=atlantica03 comp=1.528382 ver=4.767024 exch=0.371646
+RANKT rank=26 host=atlantica03 comp=1.511716 ver=4.883744 exch=0.271870
+RANKT rank=27 host=atlantica03 comp=1.514192 ver=4.914223 exch=0.237955
+RANKT rank=28 host=atlantica03 comp=1.517253 ver=4.858844 exch=0.291640
+RANKT rank=29 host=atlantica03 comp=1.508628 ver=4.880112 exch=0.269392
+RANKT rank=30 host=atlantica03 comp=1.518494 ver=4.715424 exch=0.423523
+RANKT rank=31 host=atlantica03 comp=1.482901 ver=4.728239 exch=0.446605
+RANKT rank=32 host=atlantica05 comp=1.360851 ver=3.988406 exch=1.328460
+RANKT rank=33 host=atlantica05 comp=1.293226 ver=5.081350 exch=0.292692
+RANKT rank=34 host=atlantica05 comp=1.494206 ver=4.904724 exch=0.268513
+RANKT rank=35 host=atlantica05 comp=1.495274 ver=4.960659 exch=0.210647
+RANKT rank=36 host=atlantica05 comp=1.488983 ver=4.870609 exch=0.308091
+RANKT rank=37 host=atlantica05 comp=1.474441 ver=4.845432 exch=0.338070
+RANKT rank=38 host=atlantica05 comp=1.501612 ver=4.870070 exch=0.285800
+RANKT rank=39 host=atlantica05 comp=1.486713 ver=4.952881 exch=0.218061
+RANKT rank=40 host=atlantica05 comp=1.473647 ver=4.814005 exch=0.389522
+RANKT rank=41 host=atlantica05 comp=1.513568 ver=4.833847 exch=0.319590
+RANKT rank=42 host=atlantica05 comp=1.492689 ver=4.909261 exch=0.265342
+RANKT rank=43 host=atlantica05 comp=1.492531 ver=4.960917 exch=0.213357
+RANKT rank=44 host=atlantica05 comp=1.480131 ver=4.786886 exch=0.400739
+RANKT rank=45 host=atlantica05 comp=1.491274 ver=4.666627 exch=0.500105
+RANKT rank=46 host=atlantica05 comp=1.477632 ver=3.468540 exch=1.711512
+RANKT rank=47 host=atlantica05 comp=1.481044 ver=3.606852 exch=1.569703
+RANKT rank=48 host=atlantica06 comp=1.068983 ver=0.329521 exch=5.278893
+RANKT rank=49 host=atlantica06 comp=1.122561 ver=5.236998 exch=0.307103
+RANKT rank=50 host=atlantica06 comp=1.495345 ver=4.900268 exch=0.271334
+RANKT rank=51 host=atlantica06 comp=1.468914 ver=4.965054 exch=0.232248
+RANKT rank=52 host=atlantica06 comp=1.481015 ver=4.920872 exch=0.265702
+RANKT rank=53 host=atlantica06 comp=1.496603 ver=4.887002 exch=0.273914
+RANKT rank=54 host=atlantica06 comp=1.481260 ver=4.953780 exch=0.222136
+RANKT rank=55 host=atlantica06 comp=1.495344 ver=4.943285 exch=0.218263
+RANKT rank=56 host=atlantica06 comp=1.491455 ver=4.909761 exch=0.275696
+RANKT rank=57 host=atlantica06 comp=1.459995 ver=4.975139 exch=0.231919
+RANKT rank=58 host=atlantica06 comp=1.490600 ver=4.973554 exch=0.203013
+RANKT rank=59 host=atlantica06 comp=1.497311 ver=4.950088 exch=0.218832
+RANKT rank=60 host=atlantica06 comp=1.463460 ver=4.962867 exch=0.241113
+RANKT rank=61 host=atlantica06 comp=1.525232 ver=4.884624 exch=0.247891
+RANKT rank=62 host=atlantica06 comp=1.482742 ver=4.967184 exch=0.207421
+RANKT rank=63 host=atlantica06 comp=1.483950 ver=4.962296 exch=0.211309
+### forte P=64 rep=6
+HOSTS P=64 nos=4 rank0=atlantica01
+TIME impl=mpi P=64 total=6.700611
+PHASES P=64 coll=allreduce setup=0.002102 comp_mean=1.514862 comp_min=1.082008 comp_max=1.762031 ver_mean=4.702157 ver_min=0.335647 ver_max=5.245210 exch_mean=0.467247 exch_min=0.192724 exch_max=5.279049 final=0.000874
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica01 comp=1.740893 ver=4.599847 exch=0.356592
+RANKT rank=1 host=atlantica01 comp=1.762031 ver=4.580500 exch=0.344177
+RANKT rank=2 host=atlantica01 comp=1.748136 ver=4.579946 exch=0.358717
+RANKT rank=3 host=atlantica01 comp=1.722465 ver=4.735269 exch=0.228398
+RANKT rank=4 host=atlantica01 comp=1.715529 ver=4.675431 exch=0.295875
+RANKT rank=5 host=atlantica01 comp=1.703242 ver=4.632760 exch=0.341450
+RANKT rank=6 host=atlantica01 comp=1.688862 ver=4.681521 exch=0.306648
+RANKT rank=7 host=atlantica01 comp=1.659522 ver=4.765077 exch=0.252452
+RANKT rank=8 host=atlantica01 comp=1.641591 ver=4.618187 exch=0.436793
+RANKT rank=9 host=atlantica01 comp=1.628558 ver=4.703655 exch=0.354523
+RANKT rank=10 host=atlantica01 comp=1.625215 ver=4.769557 exch=0.291547
+RANKT rank=11 host=atlantica01 comp=1.612618 ver=4.845151 exch=0.228347
+RANKT rank=12 host=atlantica01 comp=1.598742 ver=4.685742 exch=0.402489
+RANKT rank=13 host=atlantica01 comp=1.591850 ver=4.586647 exch=0.499109
+RANKT rank=14 host=atlantica01 comp=1.585029 ver=4.444225 exch=0.647946
+RANKT rank=15 host=atlantica01 comp=1.575744 ver=4.646358 exch=0.454946
+RANKT rank=16 host=atlantica03 comp=1.321898 ver=3.750863 exch=1.624168
+RANKT rank=17 host=atlantica03 comp=1.336335 ver=4.937305 exch=0.413046
+RANKT rank=18 host=atlantica03 comp=1.520790 ver=4.838235 exch=0.327472
+RANKT rank=19 host=atlantica03 comp=1.512929 ver=4.934874 exch=0.238172
+RANKT rank=20 host=atlantica03 comp=1.562351 ver=4.783302 exch=0.341025
+RANKT rank=21 host=atlantica03 comp=1.534694 ver=4.815260 exch=0.327277
+RANKT rank=22 host=atlantica03 comp=1.534428 ver=4.876264 exch=0.266208
+RANKT rank=23 host=atlantica03 comp=1.525997 ver=4.912881 exch=0.237916
+RANKT rank=24 host=atlantica03 comp=1.527039 ver=4.777837 exch=0.391653
+RANKT rank=25 host=atlantica03 comp=1.495936 ver=4.845044 exch=0.345798
+RANKT rank=26 host=atlantica03 comp=1.528105 ver=4.892220 exch=0.266104
+RANKT rank=27 host=atlantica03 comp=1.524329 ver=4.935705 exch=0.225969
+RANKT rank=28 host=atlantica03 comp=1.523492 ver=4.888831 exch=0.274786
+RANKT rank=29 host=atlantica03 comp=1.500138 ver=4.885333 exch=0.291838
+RANKT rank=30 host=atlantica03 comp=1.497597 ver=4.725172 exch=0.454174
+RANKT rank=31 host=atlantica03 comp=1.495516 ver=4.744991 exch=0.436689
+RANKT rank=32 host=atlantica05 comp=1.306358 ver=4.047915 exch=1.343094
+RANKT rank=33 host=atlantica05 comp=1.313687 ver=5.093370 exch=0.279764
+RANKT rank=34 host=atlantica05 comp=1.492050 ver=4.897652 exch=0.297017
+RANKT rank=35 host=atlantica05 comp=1.494591 ver=4.976696 exch=0.214873
+RANKT rank=36 host=atlantica05 comp=1.494836 ver=4.891104 exch=0.301053
+RANKT rank=37 host=atlantica05 comp=1.466434 ver=4.903589 exch=0.307443
+RANKT rank=38 host=atlantica05 comp=1.495470 ver=4.910318 exch=0.271276
+RANKT rank=39 host=atlantica05 comp=1.485627 ver=4.978635 exch=0.212830
+RANKT rank=40 host=atlantica05 comp=1.483829 ver=4.827203 exch=0.385554
+RANKT rank=41 host=atlantica05 comp=1.488654 ver=4.876358 exch=0.321786
+RANKT rank=42 host=atlantica05 comp=1.472534 ver=4.942471 exch=0.271306
+RANKT rank=43 host=atlantica05 comp=1.510554 ver=4.942411 exch=0.233132
+RANKT rank=44 host=atlantica05 comp=1.466700 ver=4.826287 exch=0.394169
+RANKT rank=45 host=atlantica05 comp=1.498297 ver=4.681522 exch=0.497830
+RANKT rank=46 host=atlantica05 comp=1.486065 ver=3.453916 exch=1.737276
+RANKT rank=47 host=atlantica05 comp=1.474282 ver=3.616575 exch=1.586241
+RANKT rank=48 host=atlantica06 comp=1.082008 ver=0.335647 exch=5.279049
+RANKT rank=49 host=atlantica06 comp=1.116211 ver=5.245210 exch=0.324738
+RANKT rank=50 host=atlantica06 comp=1.473574 ver=4.917741 exch=0.294990
+RANKT rank=51 host=atlantica06 comp=1.473814 ver=4.981094 exch=0.230904
+RANKT rank=52 host=atlantica06 comp=1.476127 ver=4.957995 exch=0.252260
+RANKT rank=53 host=atlantica06 comp=1.498081 ver=4.938149 exch=0.240739
+RANKT rank=54 host=atlantica06 comp=1.477423 ver=4.968140 exch=0.231155
+RANKT rank=55 host=atlantica06 comp=1.492770 ver=4.969032 exch=0.214849
+RANKT rank=56 host=atlantica06 comp=1.508165 ver=4.932436 exch=0.255750
+RANKT rank=57 host=atlantica06 comp=1.459576 ver=4.991172 exch=0.235900
+RANKT rank=58 host=atlantica06 comp=1.494776 ver=4.994132 exch=0.197411
+RANKT rank=59 host=atlantica06 comp=1.495726 ver=4.958564 exch=0.231494
+RANKT rank=60 host=atlantica06 comp=1.466479 ver=4.952156 exch=0.268188
+RANKT rank=61 host=atlantica06 comp=1.505119 ver=4.873587 exch=0.298277
+RANKT rank=62 host=atlantica06 comp=1.481594 ver=4.956805 exch=0.238408
+RANKT rank=63 host=atlantica06 comp=1.478161 ver=5.006175 exch=0.192724
+### forte P=64 rep=7
+HOSTS P=64 nos=4 rank0=atlantica01
+TIME impl=mpi P=64 total=6.714720
+PHASES P=64 coll=allreduce setup=0.002078 comp_mean=1.514863 comp_min=1.089598 comp_max=1.761153 ver_mean=4.719327 ver_min=0.350046 ver_max=5.275062 exch_mean=0.464245 exch_min=0.215015 exch_max=5.271325 final=0.000856
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica01 comp=1.747440 ver=4.651116 exch=0.312874
+RANKT rank=1 host=atlantica01 comp=1.747342 ver=4.606085 exch=0.347425
+RANKT rank=2 host=atlantica01 comp=1.761153 ver=4.654823 exch=0.285191
+RANKT rank=3 host=atlantica01 comp=1.714533 ver=4.715165 exch=0.270516
+RANKT rank=4 host=atlantica01 comp=1.713170 ver=4.686246 exch=0.301898
+RANKT rank=5 host=atlantica01 comp=1.698372 ver=4.665884 exch=0.327177
+RANKT rank=6 host=atlantica01 comp=1.691366 ver=4.688711 exch=0.310913
+RANKT rank=7 host=atlantica01 comp=1.657020 ver=4.788875 exch=0.245319
+RANKT rank=8 host=atlantica01 comp=1.639854 ver=4.594944 exch=0.475910
+RANKT rank=9 host=atlantica01 comp=1.630997 ver=4.722309 exch=0.347804
+RANKT rank=10 host=atlantica01 comp=1.613501 ver=4.825169 exch=0.262691
+RANKT rank=11 host=atlantica01 comp=1.612845 ver=4.839778 exch=0.247640
+RANKT rank=12 host=atlantica01 comp=1.599516 ver=4.688474 exch=0.413184
+RANKT rank=13 host=atlantica01 comp=1.603356 ver=4.641388 exch=0.446993
+RANKT rank=14 host=atlantica01 comp=1.584887 ver=4.501907 exch=0.604563
+RANKT rank=15 host=atlantica01 comp=1.572868 ver=4.651744 exch=0.466721
+RANKT rank=16 host=atlantica03 comp=1.324586 ver=3.782703 exch=1.603750
+RANKT rank=17 host=atlantica03 comp=1.361148 ver=4.935079 exch=0.404471
+RANKT rank=18 host=atlantica03 comp=1.519012 ver=4.866490 exch=0.315481
+RANKT rank=19 host=atlantica03 comp=1.526681 ver=4.918207 exch=0.255027
+RANKT rank=20 host=atlantica03 comp=1.515902 ver=4.843990 exch=0.341686
+RANKT rank=21 host=atlantica03 comp=1.553636 ver=4.801551 exch=0.336099
+RANKT rank=22 host=atlantica03 comp=1.534119 ver=4.897928 exch=0.258730
+RANKT rank=23 host=atlantica03 comp=1.537659 ver=4.931333 exch=0.221882
+RANKT rank=24 host=atlantica03 comp=1.523049 ver=4.760115 exch=0.427422
+RANKT rank=25 host=atlantica03 comp=1.525186 ver=4.799552 exch=0.375880
+RANKT rank=26 host=atlantica03 comp=1.513295 ver=4.923235 exch=0.264275
+RANKT rank=27 host=atlantica03 comp=1.515103 ver=4.968459 exch=0.216449
+RANKT rank=28 host=atlantica03 comp=1.536051 ver=4.878449 exch=0.286820
+RANKT rank=29 host=atlantica03 comp=1.489888 ver=4.936048 exch=0.265548
+RANKT rank=30 host=atlantica03 comp=1.497507 ver=4.760371 exch=0.433104
+RANKT rank=31 host=atlantica03 comp=1.496302 ver=4.744753 exch=0.450061
+RANKT rank=32 host=atlantica05 comp=1.285095 ver=4.093171 exch=1.333231
+RANKT rank=33 host=atlantica05 comp=1.297855 ver=5.099606 exch=0.303452
+RANKT rank=34 host=atlantica05 comp=1.484100 ver=4.962095 exch=0.255033
+RANKT rank=35 host=atlantica05 comp=1.508140 ver=4.965389 exch=0.226715
+RANKT rank=36 host=atlantica05 comp=1.486319 ver=4.936089 exch=0.279015
+RANKT rank=37 host=atlantica05 comp=1.479018 ver=4.893913 exch=0.318578
+RANKT rank=38 host=atlantica05 comp=1.508491 ver=4.898848 exch=0.283545
+RANKT rank=39 host=atlantica05 comp=1.496085 ver=4.980079 exch=0.215015
+RANKT rank=40 host=atlantica05 comp=1.482866 ver=4.807186 exch=0.420663
+RANKT rank=41 host=atlantica05 comp=1.487479 ver=4.906949 exch=0.306706
+RANKT rank=42 host=atlantica05 comp=1.501744 ver=4.952290 exch=0.247277
+RANKT rank=43 host=atlantica05 comp=1.487344 ver=4.982361 exch=0.230616
+RANKT rank=44 host=atlantica05 comp=1.499116 ver=4.798841 exch=0.403234
+RANKT rank=45 host=atlantica05 comp=1.475839 ver=4.759489 exch=0.456433
+RANKT rank=46 host=atlantica05 comp=1.486151 ver=3.458485 exch=1.746710
+RANKT rank=47 host=atlantica05 comp=1.472541 ver=3.610867 exch=1.607903
+RANKT rank=48 host=atlantica06 comp=1.089598 ver=0.350046 exch=5.271325
+RANKT rank=49 host=atlantica06 comp=1.109733 ver=5.275062 exch=0.315543
+RANKT rank=50 host=atlantica06 comp=1.470281 ver=4.953815 exch=0.276488
+RANKT rank=51 host=atlantica06 comp=1.471193 ver=4.984175 exch=0.244376
+RANKT rank=52 host=atlantica06 comp=1.488140 ver=4.952201 exch=0.260986
+RANKT rank=53 host=atlantica06 comp=1.482797 ver=4.964164 exch=0.244047
+RANKT rank=54 host=atlantica06 comp=1.482055 ver=4.989579 exch=0.218896
+RANKT rank=55 host=atlantica06 comp=1.480306 ver=4.973217 exch=0.237044
+RANKT rank=56 host=atlantica06 comp=1.496558 ver=4.969248 exch=0.244675
+RANKT rank=57 host=atlantica06 comp=1.466958 ver=5.016698 exch=0.216752
+RANKT rank=58 host=atlantica06 comp=1.487262 ver=4.997211 exch=0.216210
+RANKT rank=59 host=atlantica06 comp=1.494020 ver=4.986927 exch=0.218800
+RANKT rank=60 host=atlantica06 comp=1.459566 ver=4.991139 exch=0.250388
+RANKT rank=61 host=atlantica06 comp=1.507577 ver=4.891456 exch=0.291877
+RANKT rank=62 host=atlantica06 comp=1.495918 ver=4.964231 exch=0.230674
+RANKT rank=63 host=atlantica06 comp=1.473758 ver=5.001217 exch=0.215945
+### forte P=64 rep=8
+HOSTS P=64 nos=4 rank0=atlantica01
+TIME impl=mpi P=64 total=6.645402
+PHASES P=64 coll=allreduce setup=0.002099 comp_mean=1.515464 comp_min=1.063586 comp_max=1.768618 ver_mean=4.651442 ver_min=0.320026 ver_max=5.178102 exch_mean=0.461946 exch_min=0.197778 exch_max=5.257957 final=0.001029
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica01 comp=1.768618 ver=4.562447 exch=0.310952
+RANKT rank=1 host=atlantica01 comp=1.744825 ver=4.554786 exch=0.331998
+RANKT rank=2 host=atlantica01 comp=1.722061 ver=4.607990 exch=0.301116
+RANKT rank=3 host=atlantica01 comp=1.741325 ver=4.602149 exch=0.287047
+RANKT rank=4 host=atlantica01 comp=1.740111 ver=4.539200 exch=0.352305
+RANKT rank=5 host=atlantica01 comp=1.698150 ver=4.572531 exch=0.351489
+RANKT rank=6 host=atlantica01 comp=1.679241 ver=4.658119 exch=0.284193
+RANKT rank=7 host=atlantica01 comp=1.665229 ver=4.727623 exch=0.228702
+RANKT rank=8 host=atlantica01 comp=1.643486 ver=4.603757 exch=0.394015
+RANKT rank=9 host=atlantica01 comp=1.633325 ver=4.671364 exch=0.326712
+RANKT rank=10 host=atlantica01 comp=1.615638 ver=4.754519 exch=0.260852
+RANKT rank=11 host=atlantica01 comp=1.614116 ver=4.798567 exch=0.217939
+RANKT rank=12 host=atlantica01 comp=1.595648 ver=4.685761 exch=0.350252
+RANKT rank=13 host=atlantica01 comp=1.596682 ver=4.560860 exch=0.464320
+RANKT rank=14 host=atlantica01 comp=1.583909 ver=4.384557 exch=0.653003
+RANKT rank=15 host=atlantica01 comp=1.573089 ver=4.579177 exch=0.469175
+RANKT rank=16 host=atlantica03 comp=1.314191 ver=3.691470 exch=1.636060
+RANKT rank=17 host=atlantica03 comp=1.355707 ver=4.869934 exch=0.405489
+RANKT rank=18 host=atlantica03 comp=1.519759 ver=4.760003 exch=0.351309
+RANKT rank=19 host=atlantica03 comp=1.517881 ver=4.898808 exch=0.213736
+RANKT rank=20 host=atlantica03 comp=1.528058 ver=4.724153 exch=0.379464
+RANKT rank=21 host=atlantica03 comp=1.546850 ver=4.729337 exch=0.345612
+RANKT rank=22 host=atlantica03 comp=1.534858 ver=4.846830 exch=0.239683
+RANKT rank=23 host=atlantica03 comp=1.529558 ver=4.853707 exch=0.238387
+RANKT rank=24 host=atlantica03 comp=1.502064 ver=4.743314 exch=0.395814
+RANKT rank=25 host=atlantica03 comp=1.537812 ver=4.748427 exch=0.345195
+RANKT rank=26 host=atlantica03 comp=1.514526 ver=4.864388 exch=0.252119
+RANKT rank=27 host=atlantica03 comp=1.515362 ver=4.898418 exch=0.216704
+RANKT rank=28 host=atlantica03 comp=1.538384 ver=4.825933 exch=0.267593
+RANKT rank=29 host=atlantica03 comp=1.522742 ver=4.841062 exch=0.258338
+RANKT rank=30 host=atlantica03 comp=1.497147 ver=4.688041 exch=0.436296
+RANKT rank=31 host=atlantica03 comp=1.498683 ver=4.673998 exch=0.448818
+RANKT rank=32 host=atlantica05 comp=1.283258 ver=4.030237 exch=1.328455
+RANKT rank=33 host=atlantica05 comp=1.303727 ver=5.033109 exch=0.294754
+RANKT rank=34 host=atlantica05 comp=1.490005 ver=4.874173 exch=0.267070
+RANKT rank=35 host=atlantica05 comp=1.496427 ver=4.904716 exch=0.229555
+RANKT rank=36 host=atlantica05 comp=1.499159 ver=4.820739 exch=0.311921
+RANKT rank=37 host=atlantica05 comp=1.474153 ver=4.814775 exch=0.333307
+RANKT rank=38 host=atlantica05 comp=1.432113 ver=4.909487 exch=0.279944
+RANKT rank=39 host=atlantica05 comp=1.549562 ver=4.832865 exch=0.239052
+RANKT rank=40 host=atlantica05 comp=1.481870 ver=4.770787 exch=0.388577
+RANKT rank=41 host=atlantica05 comp=1.510180 ver=4.804337 exch=0.316880
+RANKT rank=42 host=atlantica05 comp=1.488441 ver=4.881528 exch=0.261035
+RANKT rank=43 host=atlantica05 comp=1.496406 ver=4.910416 exch=0.223802
+RANKT rank=44 host=atlantica05 comp=1.483812 ver=4.812562 exch=0.335445
+RANKT rank=45 host=atlantica05 comp=1.488854 ver=4.655309 exch=0.477750
+RANKT rank=46 host=atlantica05 comp=1.473910 ver=3.406093 exch=1.741518
+RANKT rank=47 host=atlantica05 comp=1.472607 ver=3.578136 exch=1.570763
+RANKT rank=48 host=atlantica06 comp=1.063586 ver=0.320026 exch=5.257957
+RANKT rank=49 host=atlantica06 comp=1.149994 ver=5.178102 exch=0.302479
+RANKT rank=50 host=atlantica06 comp=1.489090 ver=4.854995 exch=0.286622
+RANKT rank=51 host=atlantica06 comp=1.481590 ver=4.932720 exch=0.215842
+RANKT rank=52 host=atlantica06 comp=1.529922 ver=4.840757 exch=0.260825
+RANKT rank=53 host=atlantica06 comp=1.452129 ver=4.910266 exch=0.259213
+RANKT rank=54 host=atlantica06 comp=1.478173 ver=4.925730 exch=0.217193
+RANKT rank=55 host=atlantica06 comp=1.486112 ver=4.919975 exch=0.215332
+RANKT rank=56 host=atlantica06 comp=1.491311 ver=4.884515 exch=0.265164
+RANKT rank=57 host=atlantica06 comp=1.472912 ver=4.924961 exch=0.233448
+RANKT rank=58 host=atlantica06 comp=1.490022 ver=4.913613 exch=0.227203
+RANKT rank=59 host=atlantica06 comp=1.496279 ver=4.912628 exch=0.221306
+RANKT rank=60 host=atlantica06 comp=1.458874 ver=4.923731 exch=0.249065
+RANKT rank=61 host=atlantica06 comp=1.491792 ver=4.831467 exch=0.298447
+RANKT rank=62 host=atlantica06 comp=1.497723 ver=4.881294 exch=0.242181
+RANKT rank=63 host=atlantica06 comp=1.446652 ver=4.977028 exch=0.197778
+### forte P=64 rep=9
+HOSTS P=64 nos=4 rank0=atlantica01
+TIME impl=mpi P=64 total=6.732531
+PHASES P=64 coll=allreduce setup=0.002101 comp_mean=1.517519 comp_min=1.104258 comp_max=1.760175 ver_mean=4.741379 ver_min=0.361863 ver_max=5.272640 exch_mean=0.457220 exch_min=0.196675 exch_max=5.262557 final=0.000865
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica01 comp=1.760175 ver=4.648289 exch=0.320814
+RANKT rank=1 host=atlantica01 comp=1.744928 ver=4.634790 exch=0.338884
+RANKT rank=2 host=atlantica01 comp=1.742675 ver=4.684750 exch=0.291314
+RANKT rank=3 host=atlantica01 comp=1.743199 ver=4.744997 exch=0.229731
+RANKT rank=4 host=atlantica01 comp=1.726153 ver=4.659893 exch=0.332672
+RANKT rank=5 host=atlantica01 comp=1.709144 ver=4.690084 exch=0.309935
+RANKT rank=6 host=atlantica01 comp=1.689305 ver=4.750550 exch=0.269085
+RANKT rank=7 host=atlantica01 comp=1.668763 ver=4.772997 exch=0.267202
+RANKT rank=8 host=atlantica01 comp=1.647525 ver=4.748022 exch=0.332987
+RANKT rank=9 host=atlantica01 comp=1.629815 ver=4.784796 exch=0.303510
+RANKT rank=10 host=atlantica01 comp=1.618580 ver=4.817422 exch=0.282459
+RANKT rank=11 host=atlantica01 comp=1.620731 ver=4.895131 exch=0.202189
+RANKT rank=12 host=atlantica01 comp=1.599820 ver=4.765155 exch=0.353821
+RANKT rank=13 host=atlantica01 comp=1.592515 ver=4.608230 exch=0.508640
+RANKT rank=14 host=atlantica01 comp=1.577487 ver=4.489921 exch=0.641636
+RANKT rank=15 host=atlantica01 comp=1.580899 ver=4.649316 exch=0.478813
+RANKT rank=16 host=atlantica03 comp=1.333818 ver=3.772899 exch=1.622061
+RANKT rank=17 host=atlantica03 comp=1.349727 ver=4.947663 exch=0.421166
+RANKT rank=18 host=atlantica03 comp=1.518353 ver=4.850740 exch=0.349363
+RANKT rank=19 host=atlantica03 comp=1.518506 ver=4.951541 exch=0.247727
+RANKT rank=20 host=atlantica03 comp=1.530095 ver=4.846290 exch=0.342318
+RANKT rank=21 host=atlantica03 comp=1.545157 ver=4.863738 exch=0.300126
+RANKT rank=22 host=atlantica03 comp=1.536857 ver=4.929340 exch=0.242430
+RANKT rank=23 host=atlantica03 comp=1.529523 ver=4.958380 exch=0.220729
+RANKT rank=24 host=atlantica03 comp=1.514900 ver=4.855767 exch=0.357716
+RANKT rank=25 host=atlantica03 comp=1.512281 ver=4.866428 exch=0.339666
+RANKT rank=26 host=atlantica03 comp=1.519899 ver=4.941488 exch=0.257368
+RANKT rank=27 host=atlantica03 comp=1.509096 ver=4.974173 exch=0.234644
+RANKT rank=28 host=atlantica03 comp=1.538459 ver=4.890397 exch=0.290004
+RANKT rank=29 host=atlantica03 comp=1.498732 ver=4.956743 exch=0.253697
+RANKT rank=30 host=atlantica03 comp=1.489046 ver=4.765599 exch=0.453978
+RANKT rank=31 host=atlantica03 comp=1.501577 ver=4.743307 exch=0.463798
+RANKT rank=32 host=atlantica05 comp=1.282978 ver=4.107262 exch=1.338921
+RANKT rank=33 host=atlantica05 comp=1.307418 ver=5.118085 exch=0.293113
+RANKT rank=34 host=atlantica05 comp=1.492052 ver=4.970699 exch=0.256027
+RANKT rank=35 host=atlantica05 comp=1.494097 ver=5.009032 exch=0.214872
+RANKT rank=36 host=atlantica05 comp=1.496005 ver=4.913484 exch=0.309378
+RANKT rank=37 host=atlantica05 comp=1.478168 ver=4.927626 exch=0.303397
+RANKT rank=38 host=atlantica05 comp=1.495100 ver=4.977416 exch=0.236423
+RANKT rank=39 host=atlantica05 comp=1.496445 ver=4.978731 exch=0.233745
+RANKT rank=40 host=atlantica05 comp=1.526979 ver=4.874822 exch=0.326667
+RANKT rank=41 host=atlantica05 comp=1.448659 ver=4.971186 exch=0.298217
+RANKT rank=42 host=atlantica05 comp=1.488714 ver=4.972382 exch=0.257392
+RANKT rank=43 host=atlantica05 comp=1.506759 ver=5.003937 exch=0.207360
+RANKT rank=44 host=atlantica05 comp=1.493601 ver=4.885626 exch=0.339779
+RANKT rank=45 host=atlantica05 comp=1.488109 ver=4.734475 exch=0.486858
+RANKT rank=46 host=atlantica05 comp=1.464299 ver=3.480592 exch=1.764222
+RANKT rank=47 host=atlantica05 comp=1.483198 ver=3.597973 exch=1.627871
+RANKT rank=48 host=atlantica06 comp=1.104258 ver=0.361863 exch=5.262557
+RANKT rank=49 host=atlantica06 comp=1.127657 ver=5.272640 exch=0.317786
+RANKT rank=50 host=atlantica06 comp=1.489612 ver=4.941383 exch=0.287102
+RANKT rank=51 host=atlantica06 comp=1.466777 ver=5.035981 exch=0.214866
+RANKT rank=52 host=atlantica06 comp=1.485124 ver=4.973144 exch=0.260223
+RANKT rank=53 host=atlantica06 comp=1.487130 ver=4.977441 exch=0.244323
+RANKT rank=54 host=atlantica06 comp=1.488223 ver=5.004567 exch=0.215666
+RANKT rank=55 host=atlantica06 comp=1.484677 ver=5.010930 exch=0.212874
+RANKT rank=56 host=atlantica06 comp=1.508971 ver=4.933106 exch=0.286277
+RANKT rank=57 host=atlantica06 comp=1.471707 ver=5.017219 exch=0.229252
+RANKT rank=58 host=atlantica06 comp=1.493874 ver=5.027997 exch=0.196675
+RANKT rank=59 host=atlantica06 comp=1.491565 ver=5.001142 exch=0.225052
+RANKT rank=60 host=atlantica06 comp=1.524748 ver=4.946547 exch=0.247338
+RANKT rank=61 host=atlantica06 comp=1.486124 ver=4.958148 exch=0.264607
+RANKT rank=62 host=atlantica06 comp=1.491312 ver=4.984513 exch=0.232689
+RANKT rank=63 host=atlantica06 comp=1.479126 ver=5.019452 exch=0.210041
+### forte P=64 rep=10
+HOSTS P=64 nos=4 rank0=atlantica01
+TIME impl=mpi P=64 total=6.705486
+PHASES P=64 coll=allreduce setup=0.002075 comp_mean=1.517448 comp_min=1.087840 comp_max=1.771952 ver_mean=4.711807 ver_min=0.334375 ver_max=5.249191 exch_mean=0.469167 exch_min=0.202396 exch_max=5.279479 final=0.000860
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+RANKT rank=0 host=atlantica01 comp=1.771952 ver=4.592452 exch=0.337752
+RANKT rank=1 host=atlantica01 comp=1.742792 ver=4.626671 exch=0.331607
+RANKT rank=2 host=atlantica01 comp=1.762768 ver=4.616259 exch=0.321893
+RANKT rank=3 host=atlantica01 comp=1.720131 ver=4.741083 exch=0.239176
+RANKT rank=4 host=atlantica01 comp=1.722173 ver=4.645877 exch=0.333051
+RANKT rank=5 host=atlantica01 comp=1.703528 ver=4.642518 exch=0.345474
+RANKT rank=6 host=atlantica01 comp=1.690095 ver=4.733126 exch=0.277493
+RANKT rank=7 host=atlantica01 comp=1.665101 ver=4.800071 exch=0.226469
+RANKT rank=8 host=atlantica01 comp=1.644720 ver=4.648643 exch=0.408049
+RANKT rank=9 host=atlantica01 comp=1.633902 ver=4.713859 exch=0.353048
+RANKT rank=10 host=atlantica01 comp=1.607703 ver=4.784379 exch=0.308960
+RANKT rank=11 host=atlantica01 comp=1.624075 ver=4.836173 exch=0.240220
+RANKT rank=12 host=atlantica01 comp=1.605582 ver=4.707348 exch=0.388124
+RANKT rank=13 host=atlantica01 comp=1.598639 ver=4.606432 exch=0.486638
+RANKT rank=14 host=atlantica01 comp=1.587930 ver=4.520701 exch=0.592249
+RANKT rank=15 host=atlantica01 comp=1.576478 ver=4.641119 exch=0.474287
+RANKT rank=16 host=atlantica03 comp=1.330029 ver=3.797257 exch=1.574441
+RANKT rank=17 host=atlantica03 comp=1.328779 ver=4.972619 exch=0.399129
+RANKT rank=18 host=atlantica03 comp=1.509760 ver=4.875289 exch=0.315520
+RANKT rank=19 host=atlantica03 comp=1.542257 ver=4.887642 exch=0.270184
+RANKT rank=20 host=atlantica03 comp=1.561307 ver=4.774903 exch=0.364776
+RANKT rank=21 host=atlantica03 comp=1.519697 ver=4.852379 exch=0.319248
+RANKT rank=22 host=atlantica03 comp=1.524309 ver=4.898607 exch=0.277514
+RANKT rank=23 host=atlantica03 comp=1.548477 ver=4.901448 exch=0.241386
+RANKT rank=24 host=atlantica03 comp=1.513599 ver=4.767667 exch=0.419424
+RANKT rank=25 host=atlantica03 comp=1.523597 ver=4.813097 exch=0.363518
+RANKT rank=26 host=atlantica03 comp=1.523558 ver=4.928551 exch=0.248286
+RANKT rank=27 host=atlantica03 comp=1.507687 ver=4.974840 exch=0.217612
+RANKT rank=28 host=atlantica03 comp=1.515736 ver=4.896234 exch=0.288921
+RANKT rank=29 host=atlantica03 comp=1.508850 ver=4.884055 exch=0.298707
+RANKT rank=30 host=atlantica03 comp=1.502426 ver=4.726319 exch=0.471699
+RANKT rank=31 host=atlantica03 comp=1.497389 ver=4.734674 exch=0.459523
+RANKT rank=32 host=atlantica05 comp=1.308988 ver=4.029041 exch=1.364120
+RANKT rank=33 host=atlantica05 comp=1.353518 ver=5.039719 exch=0.307721
+RANKT rank=34 host=atlantica05 comp=1.492123 ver=4.919693 exch=0.289128
+RANKT rank=35 host=atlantica05 comp=1.491747 ver=4.967196 exch=0.241394
+RANKT rank=36 host=atlantica05 comp=1.481498 ver=4.897040 exch=0.322505
+RANKT rank=37 host=atlantica05 comp=1.464326 ver=4.885851 exch=0.341374
+RANKT rank=38 host=atlantica05 comp=1.492703 ver=4.914706 exch=0.293320
+RANKT rank=39 host=atlantica05 comp=1.490876 ver=4.977222 exch=0.223524
+RANKT rank=40 host=atlantica05 comp=1.491728 ver=4.830218 exch=0.379456
+RANKT rank=41 host=atlantica05 comp=1.483863 ver=4.896488 exch=0.320426
+RANKT rank=42 host=atlantica05 comp=1.492630 ver=4.941164 exch=0.267084
+RANKT rank=43 host=atlantica05 comp=1.493091 ver=4.984282 exch=0.222995
+RANKT rank=44 host=atlantica05 comp=1.508872 ver=4.824525 exch=0.367603
+RANKT rank=45 host=atlantica05 comp=1.475191 ver=4.735648 exch=0.481003
+RANKT rank=46 host=atlantica05 comp=1.460754 ver=3.497980 exch=1.742099
+RANKT rank=47 host=atlantica05 comp=1.485307 ver=3.573857 exch=1.632716
+RANKT rank=48 host=atlantica06 comp=1.087840 ver=0.334375 exch=5.279479
+RANKT rank=49 host=atlantica06 comp=1.131401 ver=5.249191 exch=0.319325
+RANKT rank=50 host=atlantica06 comp=1.496182 ver=4.928476 exch=0.275597
+RANKT rank=51 host=atlantica06 comp=1.468988 ver=5.009624 exch=0.221303
+RANKT rank=52 host=atlantica06 comp=1.490129 ver=4.955987 exch=0.254641
+RANKT rank=53 host=atlantica06 comp=1.478119 ver=4.956628 exch=0.256345
+RANKT rank=54 host=atlantica06 comp=1.493335 ver=4.982895 exch=0.223859
+RANKT rank=55 host=atlantica06 comp=1.479777 ver=4.977623 exch=0.233664
+RANKT rank=56 host=atlantica06 comp=1.484670 ver=4.954806 exch=0.260825
+RANKT rank=57 host=atlantica06 comp=1.525501 ver=4.947448 exch=0.227085
+RANKT rank=58 host=atlantica06 comp=1.493804 ver=5.004028 exch=0.202396
+RANKT rank=59 host=atlantica06 comp=1.497146 ver=4.958994 exch=0.243760
+RANKT rank=60 host=atlantica06 comp=1.462230 ver=4.952802 exch=0.285636
+RANKT rank=61 host=atlantica06 comp=1.500110 ver=4.882549 exch=0.308594
+RANKT rank=62 host=atlantica06 comp=1.489289 ver=4.977704 exch=0.233286
+RANKT rank=63 host=atlantica06 comp=1.455904 ver=5.025581 exch=0.210024

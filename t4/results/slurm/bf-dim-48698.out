@@ -1,0 +1,24 @@
+### job=48698 nos=atlantica01 data=2026-11-30T02:05:27-03:00
+### N=2048 WMAX=9 SEED=12345 NREP=10 PROCS='1 2 4 8 16 32 64'
+### gcc (Ubuntu 9.4.0-1ubuntu1~20.04.1) 9.4.0 | CFLAGS ?= $(OPT) -Wall -Wextra -std=gnu11
+### CPU(s):                          16
+### Thread(s) per core:              2
+### Core(s) per socket:              4
+### Socket(s):                       2
+### Model name:                      Intel(R) Xeon(R) CPU           E5520  @ 2.27GHz
+### dimensiona N=1536
+TIME impl=serial total=16.083200 setup=0.052290 loop=16.021459 final=0.009451
+RESULT impl=serial R=1536 C=1536 W=9 seed=12345 iters=3092 sum=10778848775 maxd=8572 poscheck=4921398922803577
+### dimensiona N=2048
+TIME impl=serial total=38.313234 setup=0.089871 loop=38.206541 final=0.016823
+RESULT impl=serial R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### dimensiona N=2560
+TIME impl=serial total=75.409059 setup=0.137519 loop=75.245236 final=0.026303
+RESULT impl=serial R=2560 C=2560 W=9 seed=12345 iters=5161 sum=49787791784 maxd=14253 poscheck=24035889733949175
+### dimensiona N=3072
+TIME impl=serial total=129.474589 setup=0.195033 loop=129.241802 final=0.037755
+RESULT impl=serial R=3072 C=3072 W=9 seed=12345 iters=6198 sum=85670233785 maxd=17022 poscheck=41815199777104801
+### conferencia MPI P=8 x sequencial (N=512)
+RESULT impl=serial R=512 C=512 W=9 seed=12345 iters=1033 sum=408201031 maxd=2902 poscheck=61263945142488
+HOSTS P=8 nos=1 rank0=atlantica01
+RESULT impl=mpi R=512 C=512 W=9 seed=12345 iters=1033 sum=408201031 maxd=2902 poscheck=61263945142488

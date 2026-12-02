@@ -1,0 +1,8 @@
+CC     = cc (Ubuntu 9.4.0-1ubuntu1~20.04.1) 9.4.0
+MPICC  = gcc (Ubuntu 9.4.0-1ubuntu1~20.04.1) 9.4.0
+CFLAGS = -O3 -Wall -Wextra -std=gnu11
+CPU(s):                          16
+Thread(s) per core:              2
+Core(s) per socket:              4
+Socket(s):                       2
+Model name:                      Intel(R) Xeon(R) CPU           E5520  @ 2.27GHz

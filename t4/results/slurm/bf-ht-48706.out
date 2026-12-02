@@ -1,0 +1,296 @@
+### job=48706 nos=atlantica[01,03,05-06] data=2026-11-30T02:53:21-03:00
+### N=2048 WMAX=9 SEED=12345 NREP=10 PROCS='1 2 4 8 16 32 64'
+### gcc (Ubuntu 9.4.0-1ubuntu1~20.04.1) 9.4.0 | CFLAGS ?= $(OPT) -Wall -Wextra -std=gnu11
+### CPU(s):                          16
+### Thread(s) per core:              2
+### Core(s) per socket:              4
+### Socket(s):                       2
+### Model name:                      Intel(R) Xeon(R) CPU           E5520  @ 2.27GHz
+### ht P=16 nos=1 rep=1
+HOSTS P=16 nos=1 rank0=atlantica03
+TIME impl=mpi P=16 total=15.035701
+PHASES P=16 coll=allreduce setup=0.010086 comp_mean=8.144418 comp_min=7.658211 comp_max=9.197449 ver_mean=6.634600 ver_min=5.617591 ver_max=7.168493 exch_mean=0.243710 exch_min=0.195815 exch_max=0.318566 final=0.002285
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### ht P=16 nos=1 rep=2
+HOSTS P=16 nos=1 rank0=atlantica03
+TIME impl=mpi P=16 total=15.038018
+PHASES P=16 coll=allreduce setup=0.010116 comp_mean=8.145615 comp_min=7.636815 comp_max=9.207442 ver_mean=6.638004 ver_min=5.617683 ver_max=7.190045 exch_mean=0.241172 exch_min=0.197767 exch_max=0.311780 final=0.002492
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### ht P=16 nos=1 rep=3
+HOSTS P=16 nos=1 rank0=atlantica03
+TIME impl=mpi P=16 total=15.086863
+PHASES P=16 coll=allreduce setup=0.010073 comp_mean=8.173984 comp_min=7.724441 comp_max=9.184663 ver_mean=6.657366 ver_min=5.686098 ver_max=7.152111 exch_mean=0.242341 exch_min=0.197209 exch_max=0.320518 final=0.002508
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### ht P=16 nos=1 rep=4
+HOSTS P=16 nos=1 rank0=atlantica03
+TIME impl=mpi P=16 total=15.033114
+PHASES P=16 coll=allreduce setup=0.010079 comp_mean=8.131359 comp_min=7.646496 comp_max=9.176620 ver_mean=6.646888 ver_min=5.637706 ver_max=7.175549 exch_mean=0.241663 exch_min=0.197704 exch_max=0.319367 final=0.002561
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### ht P=16 nos=1 rep=5
+HOSTS P=16 nos=1 rank0=atlantica03
+TIME impl=mpi P=16 total=15.012546
+PHASES P=16 coll=allreduce setup=0.010068 comp_mean=8.120987 comp_min=7.610173 comp_max=9.175205 ver_mean=6.635304 ver_min=5.619000 ver_max=7.190076 exch_mean=0.242962 exch_min=0.198836 exch_max=0.319328 final=0.002636
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### ht P=16 nos=1 rep=6
+HOSTS P=16 nos=1 rank0=atlantica03
+TIME impl=mpi P=16 total=15.038700
+PHASES P=16 coll=allreduce setup=0.010095 comp_mean=8.135043 comp_min=7.637623 comp_max=9.171828 ver_mean=6.643995 ver_min=5.648317 ver_max=7.189365 exch_mean=0.246203 exch_min=0.198224 exch_max=0.328852 final=0.002764
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### ht P=16 nos=1 rep=7
+HOSTS P=16 nos=1 rank0=atlantica03
+TIME impl=mpi P=16 total=15.056634
+PHASES P=16 coll=allreduce setup=0.010059 comp_mean=8.139849 comp_min=7.676716 comp_max=9.177678 ver_mean=6.658252 ver_min=5.658498 ver_max=7.168190 exch_mean=0.245461 exch_min=0.198541 exch_max=0.329738 final=0.002385
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### ht P=16 nos=1 rep=8
+HOSTS P=16 nos=1 rank0=atlantica03
+TIME impl=mpi P=16 total=15.044020
+PHASES P=16 coll=allreduce setup=0.010099 comp_mean=8.141912 comp_min=7.661207 comp_max=9.163614 ver_mean=6.644929 ver_min=5.660854 ver_max=7.171565 exch_mean=0.243959 exch_min=0.197966 exch_max=0.321186 final=0.002494
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### ht P=16 nos=1 rep=9
+HOSTS P=16 nos=1 rank0=atlantica03
+TIME impl=mpi P=16 total=15.029613
+PHASES P=16 coll=allreduce setup=0.010076 comp_mean=8.129059 comp_min=7.650153 comp_max=9.176478 ver_mean=6.646189 ver_min=5.633555 ver_max=7.166753 exch_mean=0.241126 exch_min=0.199305 exch_max=0.324035 final=0.002533
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### ht P=16 nos=1 rep=10
+HOSTS P=16 nos=1 rank0=atlantica03
+TIME impl=mpi P=16 total=15.061936
+PHASES P=16 coll=allreduce setup=0.010055 comp_mean=8.152904 comp_min=7.680536 comp_max=9.191323 ver_mean=6.657190 ver_min=5.658561 ver_max=7.154317 exch_mean=0.238719 exch_min=0.198892 exch_max=0.312080 final=0.002499
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### ht P=16 nos=2 rep=1
+HOSTS P=16 nos=2 rank0=atlantica03
+TIME impl=mpi P=16 total=6.776266
+PHASES P=16 coll=allreduce setup=0.005787 comp_mean=3.132484 comp_min=2.861893 comp_max=3.700358 ver_mean=3.287187 ver_min=2.406690 ver_max=3.708429 exch_mean=0.339277 exch_min=0.160215 exch_max=1.479717 final=0.002916
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### ht P=16 nos=2 rep=2
+HOSTS P=16 nos=2 rank0=atlantica03
+TIME impl=mpi P=16 total=6.599881
+PHASES P=16 coll=allreduce setup=0.005780 comp_mean=3.090151 comp_min=2.871957 comp_max=3.543811 ver_mean=3.177668 ver_min=2.389063 ver_max=3.476865 exch_mean=0.314480 exch_min=0.163487 exch_max=1.329455 final=0.003201
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### ht P=16 nos=2 rep=3
+HOSTS P=16 nos=2 rank0=atlantica03
+TIME impl=mpi P=16 total=6.764259
+PHASES P=16 coll=allreduce setup=0.005749 comp_mean=3.150143 comp_min=2.863637 comp_max=3.623256 ver_mean=3.274072 ver_min=2.454752 ver_max=3.658388 exch_mean=0.322636 exch_min=0.168091 exch_max=1.436654 final=0.003027
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### ht P=16 nos=2 rep=4
+HOSTS P=16 nos=2 rank0=atlantica03
+TIME impl=mpi P=16 total=6.732974
+PHASES P=16 coll=allreduce setup=0.005767 comp_mean=3.146768 comp_min=2.882463 comp_max=3.636672 ver_mean=3.241983 ver_min=2.428197 ver_max=3.606805 exch_mean=0.327206 exch_min=0.164822 exch_max=1.413535 final=0.002567
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### ht P=16 nos=2 rep=5
+HOSTS P=16 nos=2 rank0=atlantica03
+TIME impl=mpi P=16 total=6.790944
+PHASES P=16 coll=allreduce setup=0.005786 comp_mean=3.171678 comp_min=2.939868 comp_max=3.670742 ver_mean=3.278613 ver_min=2.437273 ver_max=3.636571 exch_mean=0.323183 exch_min=0.161560 exch_max=1.404362 final=0.003075
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### ht P=16 nos=2 rep=6
+HOSTS P=16 nos=2 rank0=atlantica03
+TIME impl=mpi P=16 total=6.708457
+PHASES P=16 coll=allreduce setup=0.005786 comp_mean=3.144682 comp_min=2.877660 comp_max=3.715363 ver_mean=3.231706 ver_min=2.454994 ver_max=3.593075 exch_mean=0.315223 exch_min=0.165215 exch_max=1.367129 final=0.002520
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### ht P=16 nos=2 rep=7
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1317 [pmixp_coll_tree_reset_if_to] mpi/pmix: ERROR: 0x1509cc028480: collective timeout seq=0
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll.c:281 [pmixp_coll_log] mpi/pmix: ERROR: Dumping collective state
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1333 [pmixp_coll_tree_log] mpi/pmix: ERROR: 0x1509cc028480: COLL_FENCE_TREE state seq=0 contribs: loc=1/prnt=0/child=0
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1338 [pmixp_coll_tree_log] mpi/pmix: ERROR: my peerid: 0:atlantica01
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1341 [pmixp_coll_tree_log] mpi/pmix: ERROR: root host: 0:atlantica01
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1355 [pmixp_coll_tree_log] mpi/pmix: ERROR: child contribs [1]:
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1381 [pmixp_coll_tree_log] mpi/pmix: ERROR: 	 done contrib: -
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1383 [pmixp_coll_tree_log] mpi/pmix: ERROR: 	 wait contrib: atlantica05
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1388 [pmixp_coll_tree_log] mpi/pmix: ERROR: status: coll=COLL_COLLECT upfw=COLL_SND_NONE dfwd=COLL_SND_NONE
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1392 [pmixp_coll_tree_log] mpi/pmix: ERROR: dfwd status: dfwd_cb_cnt=0, dfwd_cb_wait=0
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1394 [pmixp_coll_tree_log] mpi/pmix: ERROR: bufs (offset/size): upfw 86/16415, dfwd 67/16415
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1317 [pmixp_coll_tree_reset_if_to] mpi/pmix: ERROR: 0x15281002e150: collective timeout seq=0
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll.c:281 [pmixp_coll_log] mpi/pmix: ERROR: Dumping collective state
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1333 [pmixp_coll_tree_log] mpi/pmix: ERROR: 0x15281002e150: COLL_FENCE_TREE state seq=0 contribs: loc=1/prnt=0/child=0
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1338 [pmixp_coll_tree_log] mpi/pmix: ERROR: my peerid: 1:atlantica03
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1341 [pmixp_coll_tree_log] mpi/pmix: ERROR: root host: 1:atlantica03
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1344 [pmixp_coll_tree_log] mpi/pmix: ERROR: prnt host: 1:atlantica03
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1346 [pmixp_coll_tree_log] mpi/pmix: ERROR: prnt contrib:
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1347 [pmixp_coll_tree_log] mpi/pmix: ERROR: 	 [1:atlantica03] false
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1388 [pmixp_coll_tree_log] mpi/pmix: ERROR: status: coll=COLL_UPFWD upfw=COLL_SND_ACTIVE dfwd=COLL_SND_NONE
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1392 [pmixp_coll_tree_log] mpi/pmix: ERROR: dfwd status: dfwd_cb_cnt=0, dfwd_cb_wait=0
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1394 [pmixp_coll_tree_log] mpi/pmix: ERROR: bufs (offset/size): upfw 86/16415, dfwd 67/16415
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1317 [pmixp_coll_tree_reset_if_to] mpi/pmix: ERROR: 0x1509cc028480: collective timeout seq=1
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll.c:281 [pmixp_coll_log] mpi/pmix: ERROR: Dumping collective state
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1333 [pmixp_coll_tree_log] mpi/pmix: ERROR: 0x1509cc028480: COLL_FENCE_TREE state seq=1 contribs: loc=1/prnt=0/child=0
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1338 [pmixp_coll_tree_log] mpi/pmix: ERROR: my peerid: 0:atlantica01
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1341 [pmixp_coll_tree_log] mpi/pmix: ERROR: root host: 0:atlantica01
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1355 [pmixp_coll_tree_log] mpi/pmix: ERROR: child contribs [1]:
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1381 [pmixp_coll_tree_log] mpi/pmix: ERROR: 	 done contrib: -
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1383 [pmixp_coll_tree_log] mpi/pmix: ERROR: 	 wait contrib: atlantica05
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1388 [pmixp_coll_tree_log] mpi/pmix: ERROR: status: coll=COLL_COLLECT upfw=COLL_SND_NONE dfwd=COLL_SND_NONE
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1392 [pmixp_coll_tree_log] mpi/pmix: ERROR: dfwd status: dfwd_cb_cnt=0, dfwd_cb_wait=0
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1394 [pmixp_coll_tree_log] mpi/pmix: ERROR: bufs (offset/size): upfw 86/16415, dfwd 67/16415
+HOSTS P=16 nos=2 rank0=atlantica03
+TIME impl=mpi P=16 total=6.810452
+PHASES P=16 coll=allreduce setup=0.005732 comp_mean=3.150373 comp_min=2.920675 comp_max=3.621132 ver_mean=3.312413 ver_min=2.454458 ver_max=3.678396 exch_mean=0.331535 exch_min=0.163472 exch_max=1.395662 final=0.002487
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1317 [pmixp_coll_tree_reset_if_to] mpi/pmix: ERROR: 0x15281002e150: collective timeout seq=1
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll.c:281 [pmixp_coll_log] mpi/pmix: ERROR: Dumping collective state
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1333 [pmixp_coll_tree_log] mpi/pmix: ERROR: 0x15281002e150: COLL_FENCE_TREE state seq=1 contribs: loc=1/prnt=0/child=0
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1338 [pmixp_coll_tree_log] mpi/pmix: ERROR: my peerid: 1:atlantica03
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1341 [pmixp_coll_tree_log] mpi/pmix: ERROR: root host: 1:atlantica03
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1344 [pmixp_coll_tree_log] mpi/pmix: ERROR: prnt host: 1:atlantica03
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1346 [pmixp_coll_tree_log] mpi/pmix: ERROR: prnt contrib:
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1347 [pmixp_coll_tree_log] mpi/pmix: ERROR: 	 [1:atlantica03] false
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1388 [pmixp_coll_tree_log] mpi/pmix: ERROR: status: coll=COLL_UPFWD upfw=COLL_SND_ACTIVE dfwd=COLL_SND_NONE
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1392 [pmixp_coll_tree_log] mpi/pmix: ERROR: dfwd status: dfwd_cb_cnt=0, dfwd_cb_wait=0
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1394 [pmixp_coll_tree_log] mpi/pmix: ERROR: bufs (offset/size): upfw 86/16415, dfwd 67/16415
+### ht P=16 nos=2 rep=8
+HOSTS P=16 nos=2 rank0=atlantica03
+TIME impl=mpi P=16 total=6.690662
+PHASES P=16 coll=allreduce setup=0.005801 comp_mean=3.126173 comp_min=2.951838 comp_max=3.549226 ver_mean=3.234430 ver_min=2.423566 ver_max=3.525414 exch_mean=0.313061 exch_min=0.160836 exch_max=1.306434 final=0.002527
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### ht P=16 nos=2 rep=9
+HOSTS P=16 nos=2 rank0=atlantica03
+TIME impl=mpi P=16 total=6.764370
+PHASES P=16 coll=allreduce setup=0.005760 comp_mean=3.165949 comp_min=2.889285 comp_max=3.647173 ver_mean=3.258964 ver_min=2.492713 ver_max=3.659335 exch_mean=0.322341 exch_min=0.163126 exch_max=1.373433 final=0.002740
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### ht P=16 nos=2 rep=10
+HOSTS P=16 nos=2 rank0=atlantica03
+TIME impl=mpi P=16 total=6.711458
+PHASES P=16 coll=allreduce setup=0.005790 comp_mean=3.136920 comp_min=2.878335 comp_max=3.700259 ver_mean=3.235174 ver_min=2.427564 ver_max=3.589516 exch_mean=0.320824 exch_min=0.160454 exch_max=1.395068 final=0.004178
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### ht P=32 nos=2 rep=1
+HOSTS P=32 nos=2 rank0=atlantica03
+TIME impl=mpi P=32 total=7.077751
+PHASES P=32 coll=allreduce setup=0.004953 comp_mean=3.204111 comp_min=2.823440 comp_max=3.688150 ver_mean=3.552787 ver_min=2.783993 ver_max=3.915172 exch_mean=0.314111 exch_min=0.195763 exch_max=1.463370 final=0.001274
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### ht P=32 nos=2 rep=2
+HOSTS P=32 nos=2 rank0=atlantica03
+TIME impl=mpi P=32 total=7.076878
+PHASES P=32 coll=allreduce setup=0.004932 comp_mean=3.208707 comp_min=2.827484 comp_max=3.724083 ver_mean=3.545957 ver_min=2.763777 ver_max=3.940696 exch_mean=0.315416 exch_min=0.198025 exch_max=1.478692 final=0.001238
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### ht P=32 nos=2 rep=3
+HOSTS P=32 nos=2 rank0=atlantica03
+TIME impl=mpi P=32 total=7.032847
+PHASES P=32 coll=allreduce setup=0.004924 comp_mean=3.190199 comp_min=2.816010 comp_max=3.733829 ver_mean=3.524794 ver_min=2.711185 ver_max=3.921804 exch_mean=0.311163 exch_min=0.190384 exch_max=1.498662 final=0.001233
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### ht P=32 nos=2 rep=4
+HOSTS P=32 nos=2 rank0=atlantica03
+TIME impl=mpi P=32 total=7.067559
+PHASES P=32 coll=allreduce setup=0.004934 comp_mean=3.217754 comp_min=2.834444 comp_max=3.689122 ver_mean=3.538379 ver_min=2.800921 ver_max=3.962083 exch_mean=0.304699 exch_min=0.191322 exch_max=1.421365 final=0.001257
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### ht P=32 nos=2 rep=5
+HOSTS P=32 nos=2 rank0=atlantica03
+TIME impl=mpi P=32 total=7.057532
+PHASES P=32 coll=allreduce setup=0.004935 comp_mean=3.213376 comp_min=2.878316 comp_max=3.673367 ver_mean=3.531984 ver_min=2.729817 ver_max=3.901753 exch_mean=0.305437 exch_min=0.206059 exch_max=1.442402 final=0.001251
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### ht P=32 nos=2 rep=6
+HOSTS P=32 nos=2 rank0=atlantica03
+TIME impl=mpi P=32 total=7.075712
+PHASES P=32 coll=allreduce setup=0.004917 comp_mean=3.204895 comp_min=2.807203 comp_max=3.667449 ver_mean=3.546557 ver_min=2.781549 ver_max=4.000626 exch_mean=0.317464 exch_min=0.197008 exch_max=1.479980 final=0.001255
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### ht P=32 nos=2 rep=7
+HOSTS P=32 nos=2 rank0=atlantica03
+TIME impl=mpi P=32 total=7.048102
+PHASES P=32 coll=allreduce setup=0.004928 comp_mean=3.204057 comp_min=2.846625 comp_max=3.697205 ver_mean=3.531000 ver_min=2.776127 ver_max=3.858545 exch_mean=0.306303 exch_min=0.206754 exch_max=1.418484 final=0.001263
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### ht P=32 nos=2 rep=8
+HOSTS P=32 nos=2 rank0=atlantica03
+TIME impl=mpi P=32 total=7.050813
+PHASES P=32 coll=allreduce setup=0.004953 comp_mean=3.205510 comp_min=2.782002 comp_max=3.764820 ver_mean=3.526220 ver_min=2.794825 ver_max=3.970140 exch_mean=0.312315 exch_min=0.203777 exch_max=1.467087 final=0.001252
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### ht P=32 nos=2 rep=9
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1317 [pmixp_coll_tree_reset_if_to] mpi/pmix: ERROR: 0x14fb1c035870: collective timeout seq=0
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll.c:281 [pmixp_coll_log] mpi/pmix: ERROR: Dumping collective state
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1333 [pmixp_coll_tree_log] mpi/pmix: ERROR: 0x14fb1c035870: COLL_FENCE_TREE state seq=0 contribs: loc=1/prnt=0/child=0
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1338 [pmixp_coll_tree_log] mpi/pmix: ERROR: my peerid: 1:atlantica03
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1341 [pmixp_coll_tree_log] mpi/pmix: ERROR: root host: 1:atlantica03
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1344 [pmixp_coll_tree_log] mpi/pmix: ERROR: prnt host: 1:atlantica03
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1346 [pmixp_coll_tree_log] mpi/pmix: ERROR: prnt contrib:
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1347 [pmixp_coll_tree_log] mpi/pmix: ERROR: 	 [1:atlantica03] false
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1388 [pmixp_coll_tree_log] mpi/pmix: ERROR: status: coll=COLL_UPFWD upfw=COLL_SND_ACTIVE dfwd=COLL_SND_NONE
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1392 [pmixp_coll_tree_log] mpi/pmix: ERROR: dfwd status: dfwd_cb_cnt=0, dfwd_cb_wait=0
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1394 [pmixp_coll_tree_log] mpi/pmix: ERROR: bufs (offset/size): upfw 86/16415, dfwd 67/16415
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1317 [pmixp_coll_tree_reset_if_to] mpi/pmix: ERROR: 0x14bb280354d0: collective timeout seq=0
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll.c:281 [pmixp_coll_log] mpi/pmix: ERROR: Dumping collective state
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1333 [pmixp_coll_tree_log] mpi/pmix: ERROR: 0x14bb280354d0: COLL_FENCE_TREE state seq=0 contribs: loc=1/prnt=0/child=0
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1338 [pmixp_coll_tree_log] mpi/pmix: ERROR: my peerid: 0:atlantica01
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1341 [pmixp_coll_tree_log] mpi/pmix: ERROR: root host: 0:atlantica01
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1355 [pmixp_coll_tree_log] mpi/pmix: ERROR: child contribs [1]:
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1381 [pmixp_coll_tree_log] mpi/pmix: ERROR: 	 done contrib: -
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1383 [pmixp_coll_tree_log] mpi/pmix: ERROR: 	 wait contrib: atlantica05
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1388 [pmixp_coll_tree_log] mpi/pmix: ERROR: status: coll=COLL_COLLECT upfw=COLL_SND_NONE dfwd=COLL_SND_NONE
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1392 [pmixp_coll_tree_log] mpi/pmix: ERROR: dfwd status: dfwd_cb_cnt=0, dfwd_cb_wait=0
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1394 [pmixp_coll_tree_log] mpi/pmix: ERROR: bufs (offset/size): upfw 86/16415, dfwd 67/16415
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1317 [pmixp_coll_tree_reset_if_to] mpi/pmix: ERROR: 0x14bb280354d0: collective timeout seq=1
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll.c:281 [pmixp_coll_log] mpi/pmix: ERROR: Dumping collective state
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1317 [pmixp_coll_tree_reset_if_to] mpi/pmix: ERROR: 0x14fb1c035870: collective timeout seq=1
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1333 [pmixp_coll_tree_log] mpi/pmix: ERROR: 0x14bb280354d0: COLL_FENCE_TREE state seq=1 contribs: loc=1/prnt=0/child=0
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1338 [pmixp_coll_tree_log] mpi/pmix: ERROR: my peerid: 0:atlantica01
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll.c:281 [pmixp_coll_log] mpi/pmix: ERROR: Dumping collective state
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1333 [pmixp_coll_tree_log] mpi/pmix: ERROR: 0x14fb1c035870: COLL_FENCE_TREE state seq=1 contribs: loc=1/prnt=0/child=0
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1341 [pmixp_coll_tree_log] mpi/pmix: ERROR: root host: 0:atlantica01
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1338 [pmixp_coll_tree_log] mpi/pmix: ERROR: my peerid: 1:atlantica03
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1355 [pmixp_coll_tree_log] mpi/pmix: ERROR: child contribs [1]:
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1341 [pmixp_coll_tree_log] mpi/pmix: ERROR: root host: 1:atlantica03
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1381 [pmixp_coll_tree_log] mpi/pmix: ERROR: 	 done contrib: -
+HOSTS P=32 nos=2 rank0=atlantica03
+TIME impl=mpi P=32 total=6.986226
+PHASES P=32 coll=allreduce setup=0.004868 comp_mean=3.177394 comp_min=2.754855 comp_max=3.679577 ver_mean=3.487273 ver_min=2.761773 ver_max=3.939593 exch_mean=0.314239 exch_min=0.181831 exch_max=1.462144 final=0.001953
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1344 [pmixp_coll_tree_log] mpi/pmix: ERROR: prnt host: 1:atlantica03
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1383 [pmixp_coll_tree_log] mpi/pmix: ERROR: 	 wait contrib: atlantica05
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1346 [pmixp_coll_tree_log] mpi/pmix: ERROR: prnt contrib:
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1388 [pmixp_coll_tree_log] mpi/pmix: ERROR: status: coll=COLL_COLLECT upfw=COLL_SND_NONE dfwd=COLL_SND_NONE
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1347 [pmixp_coll_tree_log] mpi/pmix: ERROR: 	 [1:atlantica03] false
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1392 [pmixp_coll_tree_log] mpi/pmix: ERROR: dfwd status: dfwd_cb_cnt=0, dfwd_cb_wait=0
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1388 [pmixp_coll_tree_log] mpi/pmix: ERROR: status: coll=COLL_UPFWD upfw=COLL_SND_ACTIVE dfwd=COLL_SND_NONE
+slurmstepd-atlantica03: error: atlantica03 [0] /pmixp_coll_tree.c:1394 [pmixp_coll_tree_log] mpi/pmix: ERROR: bufs (offset/size): upfw 86/16415, dfwd 67/16415
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1392 [pmixp_coll_tree_log] mpi/pmix: ERROR: dfwd status: dfwd_cb_cnt=0, dfwd_cb_wait=0
+slurmstepd-atlantica05: error: atlantica05 [1] /pmixp_coll_tree.c:1394 [pmixp_coll_tree_log] mpi/pmix: ERROR: bufs (offset/size): upfw 86/16415, dfwd 67/16415
+### ht P=32 nos=2 rep=10
+HOSTS P=32 nos=2 rank0=atlantica03
+TIME impl=mpi P=32 total=6.955792
+PHASES P=32 coll=allreduce setup=0.004917 comp_mean=3.174794 comp_min=2.789395 comp_max=3.654128 ver_mean=3.465799 ver_min=2.703468 ver_max=3.843840 exch_mean=0.308473 exch_min=0.196060 exch_max=1.455957 final=0.001253
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### ht P=32 nos=4 rep=1
+HOSTS P=32 nos=4 rank0=atlantica01
+TIME impl=mpi P=32 total=6.502583
+PHASES P=32 coll=allreduce setup=0.002920 comp_mean=1.229349 comp_min=1.160871 comp_max=1.422466 ver_mean=4.698083 ver_min=0.263206 ver_max=5.142994 exch_mean=0.570766 exch_min=0.168816 exch_max=5.053560 final=0.000868
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### ht P=32 nos=4 rep=2
+HOSTS P=32 nos=4 rank0=atlantica01
+TIME impl=mpi P=32 total=6.525474
+PHASES P=32 coll=allreduce setup=0.002916 comp_mean=1.232110 comp_min=1.164846 comp_max=1.449289 ver_mean=4.720880 ver_min=0.273820 ver_max=5.182773 exch_mean=0.568140 exch_min=0.168088 exch_max=5.048440 final=0.000846
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### ht P=32 nos=4 rep=3
+HOSTS P=32 nos=4 rank0=atlantica01
+TIME impl=mpi P=32 total=6.501490
+PHASES P=32 coll=allreduce setup=0.002905 comp_mean=1.224547 comp_min=1.163258 comp_max=1.393805 ver_mean=4.708691 ver_min=0.244017 ver_max=5.156565 exch_mean=0.563896 exch_min=0.161757 exch_max=5.058318 final=0.000850
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### ht P=32 nos=4 rep=4
+HOSTS P=32 nos=4 rank0=atlantica01
+TIME impl=mpi P=32 total=6.500508
+PHASES P=32 coll=allreduce setup=0.002915 comp_mean=1.228102 comp_min=1.160688 comp_max=1.414691 ver_mean=4.698637 ver_min=0.257834 ver_max=5.157914 exch_mean=0.569348 exch_min=0.154946 exch_max=5.060603 final=0.000896
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### ht P=32 nos=4 rep=5
+HOSTS P=32 nos=4 rank0=atlantica01
+TIME impl=mpi P=32 total=6.502021
+PHASES P=32 coll=allreduce setup=0.002910 comp_mean=1.224167 comp_min=1.160764 comp_max=1.396588 ver_mean=4.708013 ver_min=0.257828 ver_max=5.161329 exch_mean=0.565461 exch_min=0.159106 exch_max=5.061199 final=0.000843
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### ht P=32 nos=4 rep=6
+HOSTS P=32 nos=4 rank0=atlantica01
+TIME impl=mpi P=32 total=6.501566
+PHASES P=32 coll=allreduce setup=0.002918 comp_mean=1.228703 comp_min=1.169108 comp_max=1.406884 ver_mean=4.704174 ver_min=0.262360 ver_max=5.148788 exch_mean=0.564295 exch_min=0.157745 exch_max=5.049133 final=0.000866
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### ht P=32 nos=4 rep=7
+HOSTS P=32 nos=4 rank0=atlantica01
+TIME impl=mpi P=32 total=6.512150
+PHASES P=32 coll=allreduce setup=0.002922 comp_mean=1.228702 comp_min=1.159545 comp_max=1.417293 ver_mean=4.707365 ver_min=0.276757 ver_max=5.152089 exch_mean=0.571715 exch_min=0.159421 exch_max=5.055363 final=0.000901
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### ht P=32 nos=4 rep=8
+HOSTS P=32 nos=4 rank0=atlantica01
+TIME impl=mpi P=32 total=6.504417
+PHASES P=32 coll=allreduce setup=0.002915 comp_mean=1.226601 comp_min=1.162175 comp_max=1.389078 ver_mean=4.702654 ver_min=0.273843 ver_max=5.158736 exch_mean=0.570889 exch_min=0.149368 exch_max=5.046516 final=0.000837
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### ht P=32 nos=4 rep=9
+HOSTS P=32 nos=4 rank0=atlantica01
+TIME impl=mpi P=32 total=6.514543
+PHASES P=32 coll=allreduce setup=0.002914 comp_mean=1.229710 comp_min=1.161745 comp_max=1.407277 ver_mean=4.713650 ver_min=0.251038 ver_max=5.184795 exch_mean=0.566882 exch_min=0.160464 exch_max=5.059704 final=0.000857
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
+### ht P=32 nos=4 rep=10
+HOSTS P=32 nos=4 rank0=atlantica01
+TIME impl=mpi P=32 total=6.515275
+PHASES P=32 coll=allreduce setup=0.002907 comp_mean=1.228648 comp_min=1.165865 comp_max=1.421243 ver_mean=4.709703 ver_min=0.262554 ver_max=5.169398 exch_mean=0.572558 exch_min=0.161017 exch_max=5.064521 final=0.000843
+RESULT impl=mpi R=2048 C=2048 W=9 seed=12345 iters=4116 sum=25533316319 maxd=11429 poscheck=12480118783579651
